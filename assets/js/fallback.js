@@ -103,8 +103,8 @@ window.AI_OFFICE_FALLBACK = {
       "id": "apex",
       "type": "figure",
       "name": "APEX",
-      "role": "총괄 · 전달/관리",
-      "badge": "총괄",
+      "role": "수석비서 · 전달/관리",
+      "badge": "수석비서",
       "status": "작업 중",
       "status_tone": "green",
       "tag": "대표 지시를 작업으로 바꾸고, 툴롱에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드도 APEX가 만들고 있습니다.",
@@ -141,10 +141,10 @@ window.AI_OFFICE_FALLBACK = {
           "tone": "muted"
         },
         {
-          "title": "GitHub Pages 배포 준비",
-          "meta": "GitHub 연결 후 ai-office/ 푸시",
-          "badge": "대기",
-          "tone": "blue"
+          "title": "GitHub Pages 배포 완료",
+          "meta": "prician00-blip.github.io/Ai-office/",
+          "badge": "완료",
+          "tone": "green"
         }
       ],
       "actions": [
@@ -164,8 +164,8 @@ window.AI_OFFICE_FALLBACK = {
       "id": "tulong",
       "type": "figure",
       "name": "툴롱",
-      "role": "제작·업로드",
-      "badge": "제작",
+      "role": "COO · 제작·업로드",
+      "badge": "COO",
       "status": "제작 중",
       "status_tone": "green",
       "tag": "장재혁 님 메인 계정의 개인 비서입니다. 승인된 영상을 만들고 골프카트·내보험사용법에 업로드한 뒤 완성본과 설명란을 보내옵니다.",
