@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "대표 지시 → APEX 전달·관리 → 윈터 제작 → 아이유 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
+  "headline": "대표 지시 → 설윤 전달·관리 → 윈터 제작 → 아이유 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -102,12 +102,12 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "apex",
       "type": "figure",
-      "name": "APEX",
+      "name": "설윤",
       "role": "수석비서 · 전달/관리",
       "badge": "수석비서",
       "status": "작업 중",
       "status_tone": "green",
-      "tag": "대표 지시를 작업으로 바꾸고, 윈터에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드도 APEX가 만들고 있습니다.",
+      "tag": "대표 지시를 작업으로 바꾸고, 윈터에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드도 설윤이 만들고 있습니다.",
       "image": "assets/img/char-apex.webp",
       "stats": [
         {
@@ -156,7 +156,7 @@ window.AI_OFFICE_FALLBACK = {
         {
           "label": "상태 메모 복사",
           "type": "copy",
-          "value": "[APEX] 12-04 13:01 기준\n· 제작 중: 타이거 우즈 복귀전 쇼츠\n· 업로드 대기: 타이거 우즈(17:05) · 아이언 다운블로우 롱폼 · 유현주 1~5편\n· 수령: 유현주 6~8편 / 대기: 9~10편\n· 다음 일정: 15:00 가상매수, 15:18 매도 점검, 17:05 업로드, 12/5 09:00 구글 2차 인증"
+          "value": "[설윤] 12-04 13:01 기준\n· 제작 중: 타이거 우즈 복귀전 쇼츠\n· 업로드 대기: 타이거 우즈(17:05) · 아이언 다운블로우 롱폼 · 유현주 1~5편\n· 수령: 유현주 6~8편 / 대기: 9~10편\n· 다음 일정: 15:00 가상매수, 15:18 매도 점검, 17:05 업로드, 12/5 09:00 구글 2차 인증"
         }
       ]
     },
@@ -415,7 +415,7 @@ window.AI_OFFICE_FALLBACK = {
       "role": "개인 화보·게시물",
       "status": "직접 운영",
       "status_tone": "blue",
-      "tag": "대표님 개인 인스타그램입니다. 게시물은 직접 올리고, 화보용 모델 이미지와 캡션은 APEX가 준비합니다.",
+      "tag": "대표님 개인 인스타그램입니다. 게시물은 직접 올리고, 화보용 모델 이미지와 캡션은 설윤이 준비합니다.",
       "stats": [
         {
           "label": "업로드",
@@ -431,7 +431,7 @@ window.AI_OFFICE_FALLBACK = {
         },
         {
           "label": "캡션",
-          "value": "APEX 작성"
+          "value": "설윤 작성"
         }
       ],
       "items": [
@@ -764,7 +764,7 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "google-2fa",
       "label": "구글 2차 인증 재시도",
-      "owner": "APEX",
+      "owner": "설윤",
       "type": "once",
       "at": "2026-12-05T09:00:00+09:00",
       "note": "유튜브 스튜디오 관리자 계정 · 보안 알림 확인",
@@ -781,8 +781,8 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "step": 2,
-      "title": "APEX 전달·관리",
-      "owner": "APEX",
+      "title": "설윤 전달·관리",
+      "owner": "설윤",
       "desc": "작업으로 나누고 윈터에 전달, 진행 관리",
       "state": "done"
     },
@@ -810,7 +810,7 @@ window.AI_OFFICE_FALLBACK = {
     {
       "step": 6,
       "title": "업로드·완료 보고",
-      "owner": "윈터 · APEX",
+      "owner": "윈터 · 설윤",
       "desc": "채널 업로드 및 완성본·링크를 CEO에게 보고",
       "state": "next"
     }

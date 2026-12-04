@@ -469,7 +469,7 @@
       panel.appendChild(actions);
     }
 
-    var foot = h("p", "panel__foot", "APEX가 정리한 실시간 요약 · " + fmtGenerated(DATA.generated_at) + " KST 기준");
+    var foot = h("p", "panel__foot", "설윤이 정리한 실시간 요약 · " + fmtGenerated(DATA.generated_at) + " KST 기준");
     panel.appendChild(foot);
   }
 
