@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "대표 지시 → 설윤 전달·관리 → 윈터 제작 → 아이유 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
+  "headline": "대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -135,7 +135,7 @@ window.AI_OFFICE_FALLBACK = {
           "tone": "green"
         },
         {
-          "title": "아이유 감사 지정",
+          "title": "안유진 감사 지정",
           "meta": "GitHub Ai-office 기반 교차 점검",
           "badge": "감사",
           "tone": "blue"
@@ -464,7 +464,7 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "instinct",
       "type": "figure",
-      "name": "아이유",
+      "name": "안유진",
       "role": "감사 · 검수",
       "badge": "감사",
       "image": "assets/img/char-instinct.webp",
@@ -512,7 +512,7 @@ window.AI_OFFICE_FALLBACK = {
         {
           "label": "감사 지시 문구 복사",
           "type": "copy",
-          "value": "아이유 감사 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 감사 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
+          "value": "안유진 감사 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 감사 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
         }
       ]
     },
@@ -795,8 +795,8 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "step": 4,
-      "title": "아이유 감사 검수",
-      "owner": "아이유",
+      "title": "안유진 감사 검수",
+      "owner": "안유진",
       "desc": "결과물 오타·오류·채널 규칙 1회 검수",
       "state": "next"
     },
