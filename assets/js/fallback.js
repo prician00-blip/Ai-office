@@ -9,12 +9,40 @@ window.AI_OFFICE_FALLBACK = {
     "label": "CEO"
   },
   "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 에디터 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
-  "summary": {
-    "working": 4,
-    "queued": 1,
-    "channels": 4,
-    "waiting_approvals": 0
-  },
+  "summary": [
+    {
+      "id": "production",
+      "label": "제작 중",
+      "value": "21편",
+      "sub": "골프한입 11 · 골프카트 10",
+      "target": "queue",
+      "tone": "green"
+    },
+    {
+      "id": "upload",
+      "label": "금일 공개",
+      "value": "7편",
+      "sub": "골프카트 오후 업로드 완료",
+      "target": "queue",
+      "tone": "blue"
+    },
+    {
+      "id": "channels",
+      "label": "운영 채널",
+      "value": "4개",
+      "sub": "골프카트 · 골프한입 · 내보험 · 인스타",
+      "target": "scene",
+      "tone": "gold"
+    },
+    {
+      "id": "approval",
+      "label": "승인 대기",
+      "value": "0건",
+      "sub": "즉시 착수 체계 가동",
+      "target": "decisions",
+      "tone": "muted"
+    }
+  ],
   "entities": [
     {
       "id": "boss",
