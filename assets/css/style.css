@@ -647,6 +647,17 @@ main {
   height: clamp(236px, 28.4vw, 360px);
 }
 
+.figure[data-id="miyeon"] .figure__media img {
+  height: clamp(228px, 27.2vw, 344px);
+}
+
+/* six figures on the field: keep the row inside the scene on narrow desktops */
+@media (max-width: 1360px) {
+  .figures {
+    gap: clamp(2px, 1vw, 14px);
+  }
+}
+
 .figure:hover {
   transform: translateY(-4px);
 }
@@ -1942,6 +1953,10 @@ main {
 
   .figure[data-id="karina"] .figure__media img {
     height: clamp(198px, 56.4vw, 296px);
+  }
+
+  .figure[data-id="miyeon"] .figure__media img {
+    height: clamp(192px, 54.4vw, 288px);
   }
 
   .figure__plate {

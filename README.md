@@ -78,3 +78,4 @@ gh api -X POST repos/{owner}/ai-office/pages -f "source[branch]=main" -f "source
 - 캐릭터·배경 이미지는 `images` 명령으로 생성해 `assets/img/`에 저장했습니다.
 - 버튼의 승인/결정 동작은 **문구 복사**까지입니다. 실제 전송은 Pickle 채팅에서 합니다. 정적 Pages만으로는 메시지를 보낼 수 없습니다.
 - 안유진(`instinct`)는 협업 파트너 슬롯입니다. Pickle 계정 연결인지 외부 AI 연동인지 정해지면 `entities`에 캐릭터와 대화 창을 추가합니다.
+- 미연(`miyeon`)은 인턴 슬롯입니다. 리서치 정리·초안 보조를 맡고, 교육을 마치면 실제 작업을 받습니다. 캐릭터 이미지는 `assets/img/char-miyeon.webp`입니다.
