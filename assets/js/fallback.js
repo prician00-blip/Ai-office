@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작 → 인스팅트 감사 검수 → 툴롱 수정·재제작 → 업로드·완료 보고",
+  "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작 → 아이유 감사 검수 → 툴롱 수정·재제작 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -135,7 +135,7 @@ window.AI_OFFICE_FALLBACK = {
           "tone": "green"
         },
         {
-          "title": "인스팅트 감사 지정",
+          "title": "아이유 감사 지정",
           "meta": "GitHub Ai-office 기반 교차 점검",
           "badge": "감사",
           "tone": "blue"
@@ -464,7 +464,7 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "instinct",
       "type": "figure",
-      "name": "인스팅트",
+      "name": "아이유",
       "role": "감사 · 검수",
       "badge": "감사",
       "image": "assets/img/char-instinct.webp",
@@ -715,8 +715,8 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "step": 4,
-      "title": "인스팅트 감사 검수",
-      "owner": "인스팅트",
+      "title": "아이유 감사 검수",
+      "owner": "아이유",
       "desc": "결과물 오타·오류·채널 규칙 1회 검수",
       "state": "next"
     },
