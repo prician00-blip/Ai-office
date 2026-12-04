@@ -643,6 +643,10 @@ main {
   height: clamp(234px, 28vw, 356px);
 }
 
+.figure[data-id="karina"] .figure__media img {
+  height: clamp(236px, 28.4vw, 360px);
+}
+
 .figure:hover {
   transform: translateY(-4px);
 }
@@ -1934,6 +1938,10 @@ main {
 
   .figure[data-id="instinct"] .figure__media img {
     height: clamp(196px, 56vw, 292px);
+  }
+
+  .figure[data-id="karina"] .figure__media img {
+    height: clamp(198px, 56.4vw, 296px);
   }
 
   .figure__plate {

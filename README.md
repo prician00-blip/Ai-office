@@ -1,6 +1,6 @@
 # APEX AI OFFICE
 
-장재혁 님의 팀 대시보드 — 대표 · APEX · 툴롱의 제작/업로드 현황을 한 화면에 보여 주는 정적 웹앱입니다. GitHub Pages에 그대로 올릴 수 있습니다.
+대표님의 팀 대시보드 — 대표 · APEX · 윈터의 제작/업로드 현황을 한 화면에 보여 주는 정적 웹앱입니다. GitHub Pages에 그대로 올릴 수 있습니다.
 
 ## 미리보기
 
@@ -77,4 +77,4 @@ gh api -X POST repos/{owner}/ai-office/pages -f "source[branch]=main" -f "source
 
 - 캐릭터·배경 이미지는 `images` 명령으로 생성해 `assets/img/`에 저장했습니다.
 - 버튼의 승인/결정 동작은 **문구 복사**까지입니다. 실제 전송은 Pickle 채팅에서 합니다. 정적 Pages만으로는 메시지를 보낼 수 없습니다.
-- 인스팅트는 협업 파트너 슬롯입니다. Pickle 계정 연결인지 외부 AI 연동인지 정해지면 `entities`에 캐릭터와 대화 창을 추가합니다.
+- 아이유(`instinct`)는 협업 파트너 슬롯입니다. Pickle 계정 연결인지 외부 AI 연동인지 정해지면 `entities`에 캐릭터와 대화 창을 추가합니다.

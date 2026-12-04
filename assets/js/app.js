@@ -566,7 +566,7 @@
       var foot = h("div", "queue-card__foot");
       var owner = h("span", "queue-card__owner");
       owner.appendChild(document.createTextNode("담당 "));
-      owner.appendChild(h("b", null, item.owner || "툴롱"));
+      owner.appendChild(h("b", null, item.owner || "윈터"));
       foot.appendChild(owner);
 
       var actions = h("div", "queue-card__actions");
