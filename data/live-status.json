@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-04T15:20:00+09:00",
+  "generated_at": "2026-12-04T18:54:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
   "owner": {
@@ -8,40 +8,12 @@
     "label": "CEO"
   },
   "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 에디터 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
-  "summary": [
-    {
-      "id": "production",
-      "label": "제작 중",
-      "value": "1편",
-      "sub": "대기 4편 · 오늘 5건 관리",
-      "target": "queue",
-      "tone": "green"
-    },
-    {
-      "id": "upload",
-      "label": "업로드 대기",
-      "value": "3건",
-      "sub": "17:05 1순위 · 한도 17:00 초기화",
-      "target": "queue",
-      "tone": "gold"
-    },
-    {
-      "id": "channels",
-      "label": "운영 채널",
-      "value": "2개",
-      "sub": "골프카트 · 내보험사용법 + 인스타",
-      "target": "shortcuts",
-      "tone": "blue"
-    },
-    {
-      "id": "decisions",
-      "label": "승인 대기",
-      "value": "2건",
-      "sub": "대표 결정이 필요합니다",
-      "target": "decisions",
-      "tone": "rose"
-    }
-  ],
+  "summary": {
+    "working": 2,
+    "queued": 2,
+    "channels": 3,
+    "waiting_approvals": 0
+  },
   "entities": [
     {
       "id": "boss",
@@ -646,75 +618,60 @@
   ],
   "queue": [
     {
-      "id": "tiger",
+      "id": "onebite-tiger05",
       "priority": 1,
-      "title": "타이거 우즈 복귀전",
+      "title": "타이거 우즈 05 마스터즈 칩인 (A안)",
+      "kind": "쇼츠 · 해짜",
+      "channel": "골프한입",
+      "stage": "제작 중",
+      "stage_key": "working",
+      "progress": null,
+      "due": "2026-12-04T21:00:00+09:00",
+      "due_label": "안유진 에디터 검수 예정",
+      "note": "나이키 광고 비하인드 톤 · 저작권 2차 변형 반영",
+      "owner": "윈터"
+    },
+    {
+      "id": "kimseoa-5",
+      "priority": 2,
+      "title": "김서아 스윙·연습 쇼츠 5편",
       "kind": "쇼츠",
       "channel": "골프카트",
       "stage": "제작 중",
       "stage_key": "working",
       "progress": null,
-      "due": "2026-12-04T17:05:00+09:00",
-      "due_label": "오늘 17:05 업로드",
-      "note": "17:00 일일 한도 초기화 확인 후 1순위 업로드",
-      "owner": "윈터",
-      "approve_text": "[승인] 타이거 우즈 복귀전 쇼츠 — 오늘 17:05 골프카트 1순위 업로드로 진행해 주세요."
+      "due": "2026-12-04T21:30:00+09:00",
+      "due_label": "1차 제작 후 검수 예정",
+      "note": "기존 드라이버 편과 비중복 소스 5편",
+      "owner": "윈터"
     },
     {
       "id": "cartoon",
-      "priority": 2,
-      "title": "아이언 다운블로우 카툰",
-      "kind": "롱폼 3분 49초",
-      "channel": "골프카트",
-      "stage": "업로드 대기",
-      "stage_key": "ready",
-      "progress": 100,
-      "due_label": "2순위 · 타이거 우즈 다음",
-      "note": "완성본 수령 완료 · 설명란 스크립트 포함",
-      "owner": "윈터",
-      "approve_text": "[승인] 아이언 다운블로우 카툰 롱폼 — 타이거 우즈 쇼츠 다음 2순위로 업로드해 주세요."
-    },
-    {
-      "id": "hyunju-1-5",
       "priority": 3,
-      "title": "유현주 프로 티샷 1~5편",
-      "kind": "쇼츠 5편",
+      "title": "아이언 다운블로우 카툰",
+      "kind": "롱폼",
+      "channel": "골프카트",
+      "stage": "업로드 중",
+      "stage_key": "queued",
+      "progress": null,
+      "due": "2026-12-04T19:00:00+09:00",
+      "due_label": "순차 업로드 중",
+      "note": "17:09 한도 해제 후 2순위 업로드 진행 중",
+      "owner": "윈터"
+    },
+    {
+      "id": "yoo-1-5",
+      "priority": 4,
+      "title": "유현주 티샷 1~5편",
+      "kind": "쇼츠",
       "channel": "골프카트",
       "stage": "업로드 대기",
-      "stage_key": "ready",
-      "progress": 100,
-      "due_label": "3순위 · 한도 안에서 순차 업로드",
-      "note": "5편 완성 · 일일 한도 안에서 순차 업로드",
-      "owner": "윈터",
-      "approve_text": "[승인] 유현주 프로 티샷 1~5편 — 3순위로 2편씩 순차 업로드해 주세요."
-    },
-    {
-      "id": "hyunju-6-8",
-      "priority": 4,
-      "title": "유현주 프로 티샷 6~8편",
-      "kind": "쇼츠 3편",
-      "channel": "골프카트",
-      "stage": "검토 대기",
-      "stage_key": "received",
-      "progress": 100,
-      "due_label": "수령 완료 · 대표 검토",
-      "note": "도착한 3편 검토 후 9~10편 진행 여부 결정",
-      "owner": "윈터",
-      "approve_text": "[승인] 유현주 프로 티샷 6~8편 검토 완료 — 9~10편 제작을 진행해 주세요."
-    },
-    {
-      "id": "hyunju-9-10",
-      "priority": 5,
-      "title": "유현주 프로 티샷 9~10편",
-      "kind": "쇼츠 2편",
-      "channel": "골프카트",
-      "stage": "대기",
-      "stage_key": "waiting",
-      "progress": 0,
-      "due_label": "6~8편 검토 후 진행",
-      "note": "아직 제작 지시 전 · 대표 결정 대기",
-      "owner": "윈터",
-      "approve_text": "[지시] 유현주 프로 티샷 9~10편 제작을 진행해 주세요."
+      "stage_key": "queued",
+      "progress": null,
+      "due": "2026-12-04T19:30:00+09:00",
+      "due_label": "3순위 업로드",
+      "note": "카툰 롱폼 다음 순차 업로드",
+      "owner": "윈터"
     }
   ],
   "upload_plan": {
