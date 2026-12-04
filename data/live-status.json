@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-04T18:54:00+09:00",
+  "generated_at": "2026-12-04T19:22:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
   "owner": {
@@ -10,7 +10,7 @@
   "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 에디터 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
   "summary": {
     "working": 2,
-    "queued": 2,
+    "queued": 0,
     "channels": 3,
     "waiting_approvals": 0
   },
@@ -623,11 +623,11 @@
       "title": "타이거 우즈 05 마스터즈 칩인 (A안)",
       "kind": "쇼츠 · 해짜",
       "channel": "골프한입",
-      "stage": "제작 중",
+      "stage": "제작 대기",
       "stage_key": "working",
       "progress": null,
       "due": "2026-12-04T21:00:00+09:00",
-      "due_label": "안유진 에디터 검수 예정",
+      "due_label": "착수 확인 중",
       "note": "나이키 광고 비하인드 톤 · 저작권 2차 변형 반영",
       "owner": "윈터"
     },
@@ -637,40 +637,12 @@
       "title": "김서아 스윙·연습 쇼츠 5편",
       "kind": "쇼츠",
       "channel": "골프카트",
-      "stage": "제작 중",
+      "stage": "제작 대기",
       "stage_key": "working",
       "progress": null,
       "due": "2026-12-04T21:30:00+09:00",
-      "due_label": "1차 제작 후 검수 예정",
+      "due_label": "착수 확인 중",
       "note": "기존 드라이버 편과 비중복 소스 5편",
-      "owner": "윈터"
-    },
-    {
-      "id": "cartoon",
-      "priority": 3,
-      "title": "아이언 다운블로우 카툰",
-      "kind": "롱폼",
-      "channel": "골프카트",
-      "stage": "업로드 중",
-      "stage_key": "queued",
-      "progress": null,
-      "due": "2026-12-04T19:00:00+09:00",
-      "due_label": "순차 업로드 중",
-      "note": "17:09 한도 해제 후 2순위 업로드 진행 중",
-      "owner": "윈터"
-    },
-    {
-      "id": "yoo-1-5",
-      "priority": 4,
-      "title": "유현주 티샷 1~5편",
-      "kind": "쇼츠",
-      "channel": "골프카트",
-      "stage": "업로드 대기",
-      "stage_key": "queued",
-      "progress": null,
-      "due": "2026-12-04T19:30:00+09:00",
-      "due_label": "3순위 업로드",
-      "note": "카툰 롱폼 다음 순차 업로드",
       "owner": "윈터"
     }
   ],
