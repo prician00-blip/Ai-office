@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
+  "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 에디터 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -135,9 +135,9 @@ window.AI_OFFICE_FALLBACK = {
           "tone": "green"
         },
         {
-          "title": "안유진 감사 지정",
+          "title": "안유진 에디터 지정",
           "meta": "GitHub Ai-office 기반 교차 점검",
-          "badge": "감사",
+          "badge": "에디터",
           "tone": "blue"
         },
         {
@@ -526,16 +526,16 @@ window.AI_OFFICE_FALLBACK = {
       "id": "instinct",
       "type": "figure",
       "name": "안유진",
-      "role": "감사 · 검수",
-      "badge": "감사",
+      "role": "에디터 · 검수",
+      "badge": "에디터",
       "image": "assets/img/char-instinct.webp",
       "status": "감사 지정",
       "status_tone": "blue",
-      "tag": "팀의 감사 역할을 맡습니다. GitHub 저장소(prician00-blip/Ai-office)를 통해 제작물·대시보드·일정을 교차 점검하고 이슈·PR로 소통합니다.",
+      "tag": "팀의 에디터 역할을 맡습니다. GitHub 저장소(prician00-blip/Ai-office)를 통해 제작물·대시보드·일정을 교차 점검하고 이슈·PR로 소통합니다.",
       "stats": [
         {
           "label": "역할",
-          "value": "감사"
+          "value": "에디터"
         },
         {
           "label": "연결",
@@ -553,8 +553,8 @@ window.AI_OFFICE_FALLBACK = {
       "items": [
         {
           "title": "감사 역할 지정 완료",
-          "meta": "CEO 지시로 감사 담당 배정",
-          "badge": "감사",
+          "meta": "CEO 지시로 에디터 담당 배정",
+          "badge": "에디터",
           "tone": "blue"
         },
         {
@@ -573,7 +573,7 @@ window.AI_OFFICE_FALLBACK = {
         {
           "label": "감사 지시 문구 복사",
           "type": "copy",
-          "value": "안유진 감사 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 감사 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
+          "value": "안유진 에디터 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 에디터 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
         }
       ]
     }
@@ -802,7 +802,7 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "step": 5,
-      "title": "안유진 감사 검수",
+      "title": "안유진 에디터 검수",
       "owner": "안유진",
       "desc": "결과물 오타·오류·채널 규칙 1회 검수",
       "state": "next"
@@ -811,7 +811,7 @@ window.AI_OFFICE_FALLBACK = {
       "step": 6,
       "title": "윈터 수정·재제작",
       "owner": "윈터",
-      "desc": "감사 검수 내용에 따라 수정·재제작",
+      "desc": "에디터 검수 내용에 따라 수정·재제작",
       "state": "next"
     },
     {
