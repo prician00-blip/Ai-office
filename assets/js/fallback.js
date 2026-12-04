@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
+  "headline": "카리나 이슈 탐색 → 대표 지시 → 설윤 전달·관리 → 윈터 제작 → 안유진 감사 검수 → 윈터 수정·재제작 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -157,6 +157,67 @@ window.AI_OFFICE_FALLBACK = {
           "label": "상태 메모 복사",
           "type": "copy",
           "value": "[설윤] 12-04 13:01 기준\n· 제작 중: 타이거 우즈 복귀전 쇼츠\n· 업로드 대기: 타이거 우즈(17:05) · 아이언 다운블로우 롱폼 · 유현주 1~5편\n· 수령: 유현주 6~8편 / 대기: 9~10편\n· 다음 일정: 15:00 가상매수, 15:18 매도 점검, 17:05 업로드, 12/5 09:00 구글 2차 인증"
+        }
+      ]
+    },
+    {
+      "id": "karina",
+      "type": "figure",
+      "name": "카리나",
+      "role": "리서처 · 이슈 탐색",
+      "badge": "리서처",
+      "status": "09:00 대기",
+      "status_tone": "blue",
+      "tag": "매일 아침 9시에 국내외 이슈와 트렌드를 검색해 정리하는 리서처입니다. 골프카트·내보험사용법에 쓸 소재와 키워드, 출처 링크를 모아 아침 브리핑으로 전달합니다.",
+      "image": "assets/img/char-karina.webp",
+      "stats": [
+        {
+          "label": "검색 주기",
+          "value": "매일 09:00"
+        },
+        {
+          "label": "담당",
+          "value": "이슈·트렌드"
+        },
+        {
+          "label": "오늘 수집",
+          "value": "0건"
+        },
+        {
+          "label": "다음 검색",
+          "value": "12/5 09:00"
+        }
+      ],
+      "items": [
+        {
+          "title": "프로 골프 이슈 스캔",
+          "meta": "대회·선수·스윙 화제 · 매일 09:00",
+          "badge": "자동",
+          "tone": "blue"
+        },
+        {
+          "title": "쇼츠 트렌드 키워드",
+          "meta": "떠오르는 골프 포맷·채널",
+          "badge": "자동",
+          "tone": "blue"
+        },
+        {
+          "title": "보험·보상 뉴스",
+          "meta": "내보험사용법 소재 후보",
+          "badge": "자동",
+          "tone": "green"
+        }
+      ],
+      "actions": [
+        {
+          "label": "아침 이슈 검색 지시 복사",
+          "type": "copy",
+          "value": "카리나, 매일 09:00에 골프카트·내보험사용법에 쓸 이슈를 검색해 주세요.\n· 프로 골프 대회·선수 이슈, 스윙·레슨 화제\n· 유튜브 쇼츠에서 뜨는 골프 포맷·키워드\n· 보험·보상 뉴스 중 쇼츠로 만들 만한 것\n· 각 항목에 출처 링크와 3줄 요약"
+        },
+        {
+          "label": "일정 열기",
+          "type": "scroll",
+          "value": "schedule"
         }
       ]
     },
@@ -515,67 +576,6 @@ window.AI_OFFICE_FALLBACK = {
           "value": "안유진 감사 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 감사 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
         }
       ]
-    },
-    {
-      "id": "karina",
-      "type": "figure",
-      "name": "카리나",
-      "role": "리서처 · 이슈 탐색",
-      "badge": "리서처",
-      "status": "09:00 대기",
-      "status_tone": "blue",
-      "tag": "매일 아침 9시에 국내외 이슈와 트렌드를 검색해 정리하는 리서처입니다. 골프카트·내보험사용법에 쓸 소재와 키워드, 출처 링크를 모아 아침 브리핑으로 전달합니다.",
-      "image": "assets/img/char-karina.webp",
-      "stats": [
-        {
-          "label": "검색 주기",
-          "value": "매일 09:00"
-        },
-        {
-          "label": "담당",
-          "value": "이슈·트렌드"
-        },
-        {
-          "label": "오늘 수집",
-          "value": "0건"
-        },
-        {
-          "label": "다음 검색",
-          "value": "12/5 09:00"
-        }
-      ],
-      "items": [
-        {
-          "title": "프로 골프 이슈 스캔",
-          "meta": "대회·선수·스윙 화제 · 매일 09:00",
-          "badge": "자동",
-          "tone": "blue"
-        },
-        {
-          "title": "쇼츠 트렌드 키워드",
-          "meta": "떠오르는 골프 포맷·채널",
-          "badge": "자동",
-          "tone": "blue"
-        },
-        {
-          "title": "보험·보상 뉴스",
-          "meta": "내보험사용법 소재 후보",
-          "badge": "자동",
-          "tone": "green"
-        }
-      ],
-      "actions": [
-        {
-          "label": "아침 이슈 검색 지시 복사",
-          "type": "copy",
-          "value": "카리나, 매일 09:00에 골프카트·내보험사용법에 쓸 이슈를 검색해 주세요.\n· 프로 골프 대회·선수 이슈, 스윙·레슨 화제\n· 유튜브 쇼츠에서 뜨는 골프 포맷·키워드\n· 보험·보상 뉴스 중 쇼츠로 만들 만한 것\n· 각 항목에 출처 링크와 3줄 요약"
-        },
-        {
-          "label": "일정 열기",
-          "type": "scroll",
-          "value": "schedule"
-        }
-      ]
     }
   ],
   "queue": [
@@ -774,41 +774,48 @@ window.AI_OFFICE_FALLBACK = {
   "pipeline": [
     {
       "step": 1,
+      "title": "카리나 이슈 탐색",
+      "owner": "카리나",
+      "desc": "매일 09:00 이슈·트렌드 검색 및 소재 발굴",
+      "state": "done"
+    },
+    {
+      "step": 2,
       "title": "대표 지시",
       "owner": "CEO",
       "desc": "소재·일정·업로드 여부를 결정",
       "state": "done"
     },
     {
-      "step": 2,
+      "step": 3,
       "title": "설윤 전달·관리",
       "owner": "설윤",
       "desc": "작업으로 나누고 윈터에 전달, 진행 관리",
       "state": "done"
     },
     {
-      "step": 3,
+      "step": 4,
       "title": "윈터 제작",
       "owner": "윈터",
-      "desc": "쇼츠·롱폼 완성본 제작",
+      "desc": "쇼츠·롱폼 1차 완성본 제작",
       "state": "active"
     },
     {
-      "step": 4,
+      "step": 5,
       "title": "안유진 감사 검수",
       "owner": "안유진",
       "desc": "결과물 오타·오류·채널 규칙 1회 검수",
       "state": "next"
     },
     {
-      "step": 5,
+      "step": 6,
       "title": "윈터 수정·재제작",
       "owner": "윈터",
       "desc": "감사 검수 내용에 따라 수정·재제작",
       "state": "next"
     },
     {
-      "step": 6,
+      "step": 7,
       "title": "업로드·완료 보고",
       "owner": "윈터 · 설윤",
       "desc": "채널 업로드 및 완성본·링크를 CEO에게 보고",
