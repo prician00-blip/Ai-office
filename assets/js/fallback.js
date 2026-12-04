@@ -135,10 +135,10 @@ window.AI_OFFICE_FALLBACK = {
           "tone": "green"
         },
         {
-          "title": "인스팅트 연결 방식 확인",
-          "meta": "Pickle 계정인지 외부 AI인지 대표 확인 중",
-          "badge": "확인",
-          "tone": "muted"
+          "title": "인스팅트 감사 지정",
+          "meta": "GitHub Ai-office 기반 교차 점검",
+          "badge": "감사",
+          "tone": "blue"
         },
         {
           "title": "GitHub Pages 배포 완료",
@@ -464,49 +464,54 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "instinct",
       "type": "booth",
-      "icon": "🧩",
+      "icon": "🔍",
       "name": "인스팅트",
-      "role": "협업 파트너",
-      "status": "연결 대기",
-      "status_tone": "muted",
-      "tag": "제작·업로드 협업을 함께 할 파트너 자리입니다. Pickle 계정으로 연결할지, 외부 AI로 붙일지 정해지면 이 자리에 캐릭터와 대화 창을 추가합니다.",
+      "role": "감사",
+      "status": "감사 지정",
+      "status_tone": "blue",
+      "tag": "팀의 감사 역할을 맡습니다. GitHub 저장소(prician00-blip/Ai-office)를 통해 제작물·대시보드·일정을 교차 점검하고 이슈·PR로 소통합니다.",
       "stats": [
         {
-          "label": "연결",
-          "value": "대기"
-        },
-        {
-          "label": "방식",
-          "value": "확인 중"
-        },
-        {
           "label": "역할",
-          "value": "미정"
+          "value": "감사"
         },
         {
-          "label": "대화",
-          "value": "준비"
+          "label": "연결",
+          "value": "GitHub"
+        },
+        {
+          "label": "소통",
+          "value": "이슈·PR"
+        },
+        {
+          "label": "상태",
+          "value": "가동"
         }
       ],
       "items": [
         {
-          "title": "연결 방식 확인",
-          "meta": "Pickle 계정 연결 / 외부 AI 연동 중 선택",
-          "badge": "확인",
-          "tone": "muted"
+          "title": "감사 역할 지정 완료",
+          "meta": "CEO 지시로 감사 담당 배정",
+          "badge": "감사",
+          "tone": "blue"
         },
         {
-          "title": "대시보드 슬롯",
-          "meta": "연결되면 캐릭터와 대화 창이 추가됩니다",
-          "badge": "준비",
-          "tone": "blue"
+          "title": "GitHub 협업 채널",
+          "meta": "prician00-blip/Ai-office 이슈·PR 대기",
+          "badge": "연결",
+          "tone": "green"
         }
       ],
       "actions": [
         {
-          "label": "연결 메모 복사",
+          "label": "GitHub 저장소 열기",
+          "type": "link",
+          "value": "https://github.com/prician00-blip/Ai-office"
+        },
+        {
+          "label": "감사 지시 문구 복사",
           "type": "copy",
-          "value": "인스팅트 연결 메모\n· 역할: 제작·업로드 협업 파트너\n· 연결 방식: Pickle 계정 대화 / 외부 AI 연동 중 선택 필요\n· 연결되면 AI Office 대시보드에 캐릭터와 대화 창 추가"
+          "value": "인스팅트 감사 요청\n· 대상: prician00-blip/Ai-office\n· 역할: 감사 (제작물·일정·대시보드 교차 점검)\n· 의견은 GitHub Issue 또는 PR로 남겨 주세요."
         }
       ]
     }
