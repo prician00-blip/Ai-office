@@ -5,8 +5,8 @@ window.AI_OFFICE_FALLBACK = {
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
   "owner": {
-    "name": "장재혁",
-    "label": "대표"
+    "name": "CEO",
+    "label": "CEO"
   },
   "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작·업로드 → 완료 보고",
   "summary": [
@@ -47,9 +47,9 @@ window.AI_OFFICE_FALLBACK = {
     {
       "id": "boss",
       "type": "figure",
-      "name": "장재혁",
-      "role": "대표 · 최종 승인",
-      "badge": "대표",
+      "name": "CEO",
+      "role": "CEO · 최종 승인",
+      "badge": "CEO",
       "status": "승인 대기 2건",
       "status_tone": "gold",
       "tag": "모든 업로드와 결제의 최종 결정권자입니다. 결정이 필요한 안건만 이 화면에 모입니다.",
@@ -689,7 +689,7 @@ window.AI_OFFICE_FALLBACK = {
     {
       "step": 1,
       "title": "대표 지시",
-      "owner": "장재혁",
+      "owner": "CEO",
       "desc": "소재·일정·업로드 여부를 결정",
       "state": "done"
     },
