@@ -8,7 +8,7 @@ window.AI_OFFICE_FALLBACK = {
     "name": "CEO",
     "label": "CEO"
   },
-  "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작·업로드 → 완료 보고",
+  "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작 → 인스팅트 감사 검수 → 업로드·완료 보고",
   "summary": [
     {
       "id": "production",
@@ -463,10 +463,11 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "id": "instinct",
-      "type": "booth",
-      "icon": "🔍",
+      "type": "figure",
       "name": "인스팅트",
-      "role": "감사",
+      "role": "감사 · 검수",
+      "badge": "감사",
+      "image": "assets/img/char-instinct.webp",
       "status": "감사 지정",
       "status_tone": "blue",
       "tag": "팀의 감사 역할을 맡습니다. GitHub 저장소(prician00-blip/Ai-office)를 통해 제작물·대시보드·일정을 교차 점검하고 이슈·PR로 소통합니다.",
@@ -707,16 +708,23 @@ window.AI_OFFICE_FALLBACK = {
     },
     {
       "step": 3,
-      "title": "툴롱 제작·업로드",
+      "title": "툴롱 제작",
       "owner": "툴롱",
-      "desc": "쇼츠·롱폼 제작 후 채널에 업로드",
+      "desc": "쇼츠·롱폼 완성본 제작",
       "state": "active"
     },
     {
       "step": 4,
-      "title": "완료 보고",
-      "owner": "APEX",
-      "desc": "완성본·링크·설명란을 대표에게 보고",
+      "title": "인스팅트 감사 검수",
+      "owner": "인스팅트",
+      "desc": "결과물 오타·오류·채널 규칙 교차 검수",
+      "state": "next"
+    },
+    {
+      "step": 5,
+      "title": "업로드·완료 보고",
+      "owner": "툴롱 · APEX",
+      "desc": "채널 업로드 및 완성본·링크를 CEO에게 보고",
       "state": "next"
     }
   ],

@@ -340,12 +340,9 @@
     img.src = entity.image;
     img.alt = entity.name + " 캐릭터";
     img.loading = entity.id === "apex" ? "eager" : "lazy";
-    img.width = 640;
-    img.height = 853;
+    img.width = 264;
+    img.height = 1000;
     media.appendChild(img);
-
-    var badge = h("span", "figure__badge", entity.badge || "");
-    media.appendChild(badge);
 
     if (entity.status) {
       var now = h("span", "figure__now t-" + (entity.status_tone || "green"));
@@ -354,12 +351,14 @@
       media.appendChild(now);
     }
 
+    btn.appendChild(media);
+
     var plate = h("span", "figure__plate");
+    if (entity.badge && entity.badge !== entity.name) plate.appendChild(h("span", "figure__badge", entity.badge));
     plate.appendChild(h("span", "figure__name", entity.name));
     plate.appendChild(h("span", "figure__role", entity.role));
-    media.appendChild(plate);
+    btn.appendChild(plate);
 
-    btn.appendChild(media);
     return btn;
   }
 
