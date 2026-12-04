@@ -1,0 +1,766 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-04T13:01:00+09:00",
+  "timezone": "Asia/Seoul",
+  "title": "APEX AI OFFICE",
+  "owner": {
+    "name": "장재혁",
+    "label": "대표"
+  },
+  "headline": "대표 지시 → APEX 전달·관리 → 툴롱 제작·업로드 → 완료 보고",
+  "summary": [
+    {
+      "id": "production",
+      "label": "제작 중",
+      "value": "1편",
+      "sub": "대기 4편 · 오늘 5건 관리",
+      "target": "queue",
+      "tone": "green"
+    },
+    {
+      "id": "upload",
+      "label": "업로드 대기",
+      "value": "3건",
+      "sub": "17:05 1순위 · 한도 17:00 초기화",
+      "target": "queue",
+      "tone": "gold"
+    },
+    {
+      "id": "channels",
+      "label": "운영 채널",
+      "value": "2개",
+      "sub": "골프카트 · 내보험사용법 + 인스타",
+      "target": "shortcuts",
+      "tone": "blue"
+    },
+    {
+      "id": "decisions",
+      "label": "승인 대기",
+      "value": "2건",
+      "sub": "대표 결정이 필요합니다",
+      "target": "decisions",
+      "tone": "rose"
+    }
+  ],
+  "entities": [
+    {
+      "id": "boss",
+      "type": "figure",
+      "name": "장재혁",
+      "role": "대표 · 최종 승인",
+      "badge": "대표",
+      "status": "승인 대기 2건",
+      "status_tone": "gold",
+      "tag": "모든 업로드와 결제의 최종 결정권자입니다. 결정이 필요한 안건만 이 화면에 모입니다.",
+      "image": "assets/img/char-boss.webp",
+      "stats": [
+        {
+          "label": "최종 승인",
+          "value": "대표"
+        },
+        {
+          "label": "승인 대기",
+          "value": "2건"
+        },
+        {
+          "label": "제작 중",
+          "value": "1편"
+        },
+        {
+          "label": "업로드 대기",
+          "value": "3건"
+        }
+      ],
+      "items": [
+        {
+          "title": "타이거 우즈 복귀전 쇼츠",
+          "meta": "오늘 17:05 업로드 1순위",
+          "badge": "승인 대기",
+          "tone": "gold"
+        },
+        {
+          "title": "유현주 티샷 6~8편",
+          "meta": "9~10편 진행 여부 결정",
+          "badge": "검토 대기",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "대표 결정 열기",
+          "type": "scroll",
+          "value": "decisions"
+        },
+        {
+          "label": "오늘 브리핑 복사",
+          "type": "copy",
+          "value": "대표님, 12-04 13:01 기준입니다.\n제작 중 1편(타이거 우즈 복귀전), 업로드 대기 3건(쇼츠 1·롱폼 1·유현주 1~5편), 승인 대기 2건입니다.\n17:00 골프카트 일일 업로드 한도 초기화 후 17:05에 1순위 업로드를 예정하고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "apex",
+      "type": "figure",
+      "name": "APEX",
+      "role": "총괄 · 전달/관리",
+      "badge": "총괄",
+      "status": "작업 중",
+      "status_tone": "green",
+      "tag": "대표 지시를 작업으로 바꾸고, 툴롱에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드도 APEX가 만들고 있습니다.",
+      "image": "assets/img/char-apex.webp",
+      "stats": [
+        {
+          "label": "관리 중 작업",
+          "value": "5건"
+        },
+        {
+          "label": "오늘 일정",
+          "value": "4개"
+        },
+        {
+          "label": "다음 일정",
+          "value": "15:00"
+        },
+        {
+          "label": "데이터 기준",
+          "value": "13:01"
+        }
+      ],
+      "items": [
+        {
+          "title": "골프카트 업로드 큐 정리",
+          "meta": "17:00 한도 초기화 → 17:05 1순위",
+          "badge": "진행",
+          "tone": "green"
+        },
+        {
+          "title": "인스팅트 연결 방식 확인",
+          "meta": "Pickle 계정인지 외부 AI인지 대표 확인 중",
+          "badge": "확인",
+          "tone": "muted"
+        },
+        {
+          "title": "GitHub Pages 배포 준비",
+          "meta": "GitHub 연결 후 ai-office/ 푸시",
+          "badge": "대기",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "제작 현황 열기",
+          "type": "scroll",
+          "value": "queue"
+        },
+        {
+          "label": "상태 메모 복사",
+          "type": "copy",
+          "value": "[APEX] 12-04 13:01 기준\n· 제작 중: 타이거 우즈 복귀전 쇼츠\n· 업로드 대기: 타이거 우즈(17:05) · 아이언 다운블로우 롱폼 · 유현주 1~5편\n· 수령: 유현주 6~8편 / 대기: 9~10편\n· 다음 일정: 15:00 가상매수, 15:18 매도 점검, 17:05 업로드, 12/5 09:00 구글 2차 인증"
+        }
+      ]
+    },
+    {
+      "id": "tulong",
+      "type": "figure",
+      "name": "툴롱",
+      "role": "제작·업로드",
+      "badge": "제작",
+      "status": "제작 중",
+      "status_tone": "green",
+      "tag": "장재혁 님 메인 계정의 개인 비서입니다. 승인된 영상을 만들고 골프카트·내보험사용법에 업로드한 뒤 완성본과 설명란을 보내옵니다.",
+      "image": "assets/img/char-tulong.webp",
+      "stats": [
+        {
+          "label": "제작 중",
+          "value": "1편"
+        },
+        {
+          "label": "업로드 대기",
+          "value": "3건"
+        },
+        {
+          "label": "수령 완료",
+          "value": "3편"
+        },
+        {
+          "label": "다음 업로드",
+          "value": "17:05"
+        }
+      ],
+      "items": [
+        {
+          "title": "타이거 우즈 복귀전",
+          "meta": "쇼츠 · 17:05 1순위",
+          "badge": "제작 중",
+          "tone": "green"
+        },
+        {
+          "title": "아이언 다운블로우 카툰",
+          "meta": "롱폼 3분 49초 · 2순위",
+          "badge": "완성",
+          "tone": "gold"
+        },
+        {
+          "title": "유현주 프로 티샷 1~5편",
+          "meta": "쇼츠 5편 · 3순위",
+          "badge": "완성",
+          "tone": "gold"
+        },
+        {
+          "title": "유현주 프로 티샷 6~8편",
+          "meta": "쇼츠 3편 도착 · 검토 대기",
+          "badge": "수령",
+          "tone": "blue"
+        },
+        {
+          "title": "유현주 프로 티샷 9~10편",
+          "meta": "6~8편 검토 후 진행",
+          "badge": "대기",
+          "tone": "muted"
+        }
+      ],
+      "actions": [
+        {
+          "label": "업로드 큐 열기",
+          "type": "scroll",
+          "value": "queue"
+        },
+        {
+          "label": "툴롱에 보낼 메모 복사",
+          "type": "copy",
+          "value": "툴롱, 17:00에 골프카트 일일 업로드 한도가 초기화되는지 확인한 뒤 17:05에 타이거 우즈 복귀전 쇼츠를 1순위로 올려 주세요.\n이어서 아이언 다운블로우 카툰 롱폼, 유현주 티샷 1~5편 순서입니다."
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "type": "booth",
+      "icon": "📈",
+      "name": "주식 트래커",
+      "role": "가상매매 시뮬레이션",
+      "status": "대기",
+      "status_tone": "green",
+      "tag": "국내 대형주 10종목의 T1·T2·T3 신호를 계산하고 30만 원 예수금으로 가상매매를 검증합니다.",
+      "stats": [
+        {
+          "label": "예수금",
+          "value": "300,000원"
+        },
+        {
+          "label": "가상추적",
+          "value": "0건"
+        },
+        {
+          "label": "관심종목",
+          "value": "10개"
+        },
+        {
+          "label": "다음 매수",
+          "value": "15:00"
+        }
+      ],
+      "items": [
+        {
+          "title": "현대차 T1_반등",
+          "meta": "12-03 종가 기준 · 유일 신호",
+          "badge": "신호",
+          "tone": "green"
+        },
+        {
+          "title": "평일 15:00 가상매수",
+          "meta": "신호 강한 2~3종목 분산",
+          "badge": "자동",
+          "tone": "blue"
+        },
+        {
+          "title": "평일 15:18 매도 점검",
+          "meta": "+10% 익절 · -7% 손절",
+          "badge": "자동",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "시그널 메모 복사",
+          "type": "copy",
+          "value": "[주식] 12-04 15:00 가상매수 자동화\n· 예수금 300,000원 · 가상추적 0건\n· 12-03 종가 기준 현대차 T1_반등 1건\n· 매수 우선순위: 동시 신호 수 > T3 > T2 > T1 > 거래량"
+        },
+        {
+          "label": "Pickle 앱에서 열기",
+          "type": "miniapp",
+          "value": "pickle://mini-app?id=8810f673-764a-44ee-931a-69ea836db888"
+        }
+      ]
+    },
+    {
+      "id": "golfcart",
+      "type": "booth",
+      "icon": "🎬",
+      "name": "골프카트",
+      "role": "YouTube 쇼츠 채널",
+      "status": "업로드 대기",
+      "status_tone": "gold",
+      "tag": "골프·골프카트 판결과 뉴스, 스윙·레슨을 다루는 9:16 쇼츠 채널입니다.",
+      "stats": [
+        {
+          "label": "12-03 공개",
+          "value": "9편"
+        },
+        {
+          "label": "업로드 대기",
+          "value": "3건"
+        },
+        {
+          "label": "한도 초기화",
+          "value": "17:00"
+        },
+        {
+          "label": "형식",
+          "value": "9:16"
+        }
+      ],
+      "items": [
+        {
+          "title": "타이거 우즈 복귀전",
+          "meta": "쇼츠 · 제작 중",
+          "badge": "1순위",
+          "tone": "green"
+        },
+        {
+          "title": "아이언 다운블로우 카툰",
+          "meta": "롱폼 · 완성",
+          "badge": "2순위",
+          "tone": "gold"
+        },
+        {
+          "title": "유현주 프로 티샷 1~5편",
+          "meta": "쇼츠 5편 · 완성",
+          "badge": "3순위",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "최근 공개 영상 열기",
+          "type": "link",
+          "value": "https://youtube.com/shorts/gSUg2x_5B9U"
+        },
+        {
+          "label": "업로드 체크리스트 복사",
+          "type": "copy",
+          "value": "골프카트 업로드 체크\n① 17:00 일일 업로드 한도 초기화 확인\n② 17:05 타이거 우즈 복귀전 쇼츠\n③ 아이언 다운블로우 카툰 롱폼\n④ 유현주 티샷 1~5편\n⑤ 설명란에 스크립트 전문\n⑥ 마지막 음절 뒤 1초 이상 여유"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "type": "booth",
+      "icon": "🛡️",
+      "name": "내보험사용법",
+      "role": "YouTube 쇼츠 채널",
+      "status": "정상 운영",
+      "status_tone": "green",
+      "tag": "보상·보험의 핵심을 정리하는 9:16 쇼츠 채널입니다. 노란 후드·우산 마스코트를 사용합니다.",
+      "stats": [
+        {
+          "label": "12-03 공개",
+          "value": "4편"
+        },
+        {
+          "label": "업로드 대기",
+          "value": "0건"
+        },
+        {
+          "label": "형식",
+          "value": "9:16"
+        },
+        {
+          "label": "마스코트",
+          "value": "안경 3-ref"
+        }
+      ],
+      "items": [
+        {
+          "title": "유상운송보험 의무화",
+          "meta": "12-03 공개 · 배달 부업 예외 없음",
+          "badge": "공개",
+          "tone": "green"
+        },
+        {
+          "title": "흉추12번 압박골절 후유장해",
+          "meta": "12-03 공개 · 지급률 30% vs 15%",
+          "badge": "공개",
+          "tone": "green"
+        }
+      ],
+      "actions": [
+        {
+          "label": "최근 공개 영상 열기",
+          "type": "link",
+          "value": "https://youtube.com/shorts/Eu8MAIcYQuw"
+        },
+        {
+          "label": "채널 규칙 복사",
+          "type": "copy",
+          "value": "내보험사용법 규칙\n· 9:16 쇼츠 · 보상·보험 핵심 정리\n· 노란 후드·우산 마스코트는 안경 쓴 3-ref_glasses.png 기준\n· 이메일 주소·안내 문구, 타사 로고, 개인 연락처·배지 문구 금지\n· 설명란에 스크립트 전문"
+        }
+      ]
+    },
+    {
+      "id": "insta",
+      "type": "booth",
+      "icon": "📸",
+      "name": "인스타그램",
+      "role": "개인 화보·게시물",
+      "status": "직접 운영",
+      "status_tone": "blue",
+      "tag": "장재혁 님 개인 인스타그램입니다. 게시물은 직접 올리고, 화보용 모델 이미지와 캡션은 APEX가 준비합니다.",
+      "stats": [
+        {
+          "label": "업로드",
+          "value": "직접"
+        },
+        {
+          "label": "콘텐츠",
+          "value": "화보·모델"
+        },
+        {
+          "label": "이미지",
+          "value": "AI 생성"
+        },
+        {
+          "label": "캡션",
+          "value": "APEX 작성"
+        }
+      ],
+      "items": [
+        {
+          "title": "모델 화보 이미지",
+          "meta": "레퍼런스 기반 생성 · 필요할 때 요청",
+          "badge": "준비",
+          "tone": "blue"
+        },
+        {
+          "title": "게시물 캡션·해시태그",
+          "meta": "짧은 본문 + 해시태그 세트",
+          "badge": "준비",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "인스타그램 열기",
+          "type": "link",
+          "value": "https://www.instagram.com/"
+        },
+        {
+          "label": "화보 요청 문구 복사",
+          "type": "copy",
+          "value": "인스타 화보용 모델 이미지 1장과 게시물 본문·해시태그를 만들어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "instinct",
+      "type": "booth",
+      "icon": "🧩",
+      "name": "인스팅트",
+      "role": "협업 파트너",
+      "status": "연결 대기",
+      "status_tone": "muted",
+      "tag": "제작·업로드 협업을 함께 할 파트너 자리입니다. Pickle 계정으로 연결할지, 외부 AI로 붙일지 정해지면 이 자리에 캐릭터와 대화 창을 추가합니다.",
+      "stats": [
+        {
+          "label": "연결",
+          "value": "대기"
+        },
+        {
+          "label": "방식",
+          "value": "확인 중"
+        },
+        {
+          "label": "역할",
+          "value": "미정"
+        },
+        {
+          "label": "대화",
+          "value": "준비"
+        }
+      ],
+      "items": [
+        {
+          "title": "연결 방식 확인",
+          "meta": "Pickle 계정 연결 / 외부 AI 연동 중 선택",
+          "badge": "확인",
+          "tone": "muted"
+        },
+        {
+          "title": "대시보드 슬롯",
+          "meta": "연결되면 캐릭터와 대화 창이 추가됩니다",
+          "badge": "준비",
+          "tone": "blue"
+        }
+      ],
+      "actions": [
+        {
+          "label": "연결 메모 복사",
+          "type": "copy",
+          "value": "인스팅트 연결 메모\n· 역할: 제작·업로드 협업 파트너\n· 연결 방식: Pickle 계정 대화 / 외부 AI 연동 중 선택 필요\n· 연결되면 AI Office 대시보드에 캐릭터와 대화 창 추가"
+        }
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "id": "tiger",
+      "priority": 1,
+      "title": "타이거 우즈 복귀전",
+      "kind": "쇼츠",
+      "channel": "골프카트",
+      "stage": "제작 중",
+      "stage_key": "working",
+      "progress": null,
+      "due": "2026-12-04T17:05:00+09:00",
+      "due_label": "오늘 17:05 업로드",
+      "note": "17:00 일일 한도 초기화 확인 후 1순위 업로드",
+      "owner": "툴롱",
+      "approve_text": "[승인] 타이거 우즈 복귀전 쇼츠 — 오늘 17:05 골프카트 1순위 업로드로 진행해 주세요."
+    },
+    {
+      "id": "cartoon",
+      "priority": 2,
+      "title": "아이언 다운블로우 카툰",
+      "kind": "롱폼 3분 49초",
+      "channel": "골프카트",
+      "stage": "업로드 대기",
+      "stage_key": "ready",
+      "progress": 100,
+      "due_label": "2순위 · 타이거 우즈 다음",
+      "note": "완성본 수령 완료 · 설명란 스크립트 포함",
+      "owner": "툴롱",
+      "approve_text": "[승인] 아이언 다운블로우 카툰 롱폼 — 타이거 우즈 쇼츠 다음 2순위로 업로드해 주세요."
+    },
+    {
+      "id": "hyunju-1-5",
+      "priority": 3,
+      "title": "유현주 프로 티샷 1~5편",
+      "kind": "쇼츠 5편",
+      "channel": "골프카트",
+      "stage": "업로드 대기",
+      "stage_key": "ready",
+      "progress": 100,
+      "due_label": "3순위 · 한도 안에서 순차 업로드",
+      "note": "5편 완성 · 일일 한도 안에서 순차 업로드",
+      "owner": "툴롱",
+      "approve_text": "[승인] 유현주 프로 티샷 1~5편 — 3순위로 2편씩 순차 업로드해 주세요."
+    },
+    {
+      "id": "hyunju-6-8",
+      "priority": 4,
+      "title": "유현주 프로 티샷 6~8편",
+      "kind": "쇼츠 3편",
+      "channel": "골프카트",
+      "stage": "검토 대기",
+      "stage_key": "received",
+      "progress": 100,
+      "due_label": "수령 완료 · 대표 검토",
+      "note": "도착한 3편 검토 후 9~10편 진행 여부 결정",
+      "owner": "툴롱",
+      "approve_text": "[승인] 유현주 프로 티샷 6~8편 검토 완료 — 9~10편 제작을 진행해 주세요."
+    },
+    {
+      "id": "hyunju-9-10",
+      "priority": 5,
+      "title": "유현주 프로 티샷 9~10편",
+      "kind": "쇼츠 2편",
+      "channel": "골프카트",
+      "stage": "대기",
+      "stage_key": "waiting",
+      "progress": 0,
+      "due_label": "6~8편 검토 후 진행",
+      "note": "아직 제작 지시 전 · 대표 결정 대기",
+      "owner": "툴롱",
+      "approve_text": "[지시] 유현주 프로 티샷 9~10편 제작을 진행해 주세요."
+    }
+  ],
+  "upload_plan": {
+    "title": "오늘 업로드 순서",
+    "channel": "골프카트",
+    "steps": [
+      {
+        "time": "17:00",
+        "label": "일일 한도 초기화 확인"
+      },
+      {
+        "time": "17:05",
+        "label": "타이거 우즈 복귀전 (1순위)"
+      },
+      {
+        "time": "이어서",
+        "label": "아이언 다운블로우 롱폼 (2순위)"
+      },
+      {
+        "time": "이어서",
+        "label": "유현주 티샷 1~5편 (3순위)"
+      }
+    ],
+    "note": "설명란에 스크립트 전문 · 마지막 음절 뒤 1초 이상 여유"
+  },
+  "decisions": [
+    {
+      "id": "upload-method",
+      "title": "타이거 우즈 복귀전 — 오늘 17:05 업로드",
+      "desc": "17:00에 골프카트 일일 업로드 한도가 초기화됩니다. 한도를 확인한 뒤 1순위로 올리는 방식과, 자동 예약 업로드 중 어느 쪽으로 할지 정해 주세요.",
+      "meta": "대표 승인 · 툴롱 실행",
+      "tone": "gold",
+      "options": [
+        "17:05 자동 예약 업로드로 진행",
+        "17:00 한도 확인 후 수동 업로드",
+        "내일로 미루기"
+      ]
+    },
+    {
+      "id": "hyunju-next",
+      "title": "유현주 티샷 6~8편 검토 → 9~10편 진행",
+      "desc": "6~8편 3개가 도착했습니다. 검토 후 9~10편 제작을 이어갈지 결정해 주세요. 보류하면 1~5편 업로드까지만 진행합니다.",
+      "meta": "대표 검토 · 툴롱 제작",
+      "tone": "blue",
+      "options": [
+        "승인 · 9~10편 진행",
+        "수정 후 진행",
+        "보류"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "id": "buy",
+      "label": "국내 대형주 가상매수",
+      "owner": "주식 자동화",
+      "type": "weekly",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "15:00",
+      "note": "예수금 300,000원 · 신호 강한 2~3종목 분산",
+      "tone": "green"
+    },
+    {
+      "id": "sell",
+      "label": "보유 포지션 점검·매도",
+      "owner": "주식 자동화",
+      "type": "weekly",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "time": "15:18",
+      "note": "+10% 익절 · -7% 손절",
+      "tone": "green"
+    },
+    {
+      "id": "upload",
+      "label": "골프카트 업로드 1순위",
+      "owner": "툴롱",
+      "type": "once",
+      "at": "2026-12-04T17:05:00+09:00",
+      "note": "타이거 우즈 복귀전 · 한도 초기화 17:00",
+      "tone": "gold"
+    },
+    {
+      "id": "google-2fa",
+      "label": "구글 2차 인증 재시도",
+      "owner": "APEX",
+      "type": "once",
+      "at": "2026-12-05T09:00:00+09:00",
+      "note": "유튜브 스튜디오 관리자 계정 · 보안 알림 확인",
+      "tone": "blue"
+    }
+  ],
+  "pipeline": [
+    {
+      "step": 1,
+      "title": "대표 지시",
+      "owner": "장재혁",
+      "desc": "소재·일정·업로드 여부를 결정",
+      "state": "done"
+    },
+    {
+      "step": 2,
+      "title": "APEX 전달·관리",
+      "owner": "APEX",
+      "desc": "작업으로 나누고 툴롱에 전달, 진행 관리",
+      "state": "done"
+    },
+    {
+      "step": 3,
+      "title": "툴롱 제작·업로드",
+      "owner": "툴롱",
+      "desc": "쇼츠·롱폼 제작 후 채널에 업로드",
+      "state": "active"
+    },
+    {
+      "step": 4,
+      "title": "완료 보고",
+      "owner": "APEX",
+      "desc": "완성본·링크·설명란을 대표에게 보고",
+      "state": "next"
+    }
+  ],
+  "shortcuts": [
+    {
+      "label": "골프카트",
+      "sub": "최근 공개 영상",
+      "icon": "🎬",
+      "href": "https://youtube.com/shorts/gSUg2x_5B9U",
+      "external": true
+    },
+    {
+      "label": "내보험사용법",
+      "sub": "최근 공개 영상",
+      "icon": "🛡️",
+      "href": "https://youtube.com/shorts/Eu8MAIcYQuw",
+      "external": true
+    },
+    {
+      "label": "유튜브 스튜디오",
+      "sub": "관리자 계정",
+      "icon": "▶️",
+      "href": "https://studio.youtube.com/",
+      "external": true
+    },
+    {
+      "label": "인스타그램",
+      "sub": "개인 계정 · 직접 업로드",
+      "icon": "📸",
+      "href": "https://www.instagram.com/",
+      "external": true
+    },
+    {
+      "label": "주식 트래커",
+      "sub": "Pickle 앱에서 열기",
+      "icon": "📈",
+      "href": "pickle://mini-app?id=8810f673-764a-44ee-931a-69ea836db888",
+      "external": false
+    },
+    {
+      "label": "구글 계정",
+      "sub": "2차 인증 · 보안",
+      "icon": "🔐",
+      "href": "https://myaccount.google.com/security",
+      "external": true
+    }
+  ],
+  "notes": {
+    "disclosure": "공개 브랜드·채널·작업 상태만 담았습니다. 전화번호·이메일 원문·주소·계좌는 넣지 않습니다.",
+    "source": "워크스페이스 기록과 12-03 공개 영상 기준",
+    "next_update": "data/live-status.json만 갱신하면 화면 전체가 따라옵니다."
+  }
+}

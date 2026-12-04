@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>APEX AI OFFICE · 장재혁 팀 대시보드</title>
+    <meta
+      name="description"
+      content="대표 장재혁 · APEX · 툴롱의 AI Office 대시보드. 제작·업로드 현황, 승인 대기, 다음 일정 카운트다운을 한 화면에서 봅니다."
+    />
+    <meta name="theme-color" content="#060b09" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="APEX AI OFFICE · 장재혁 팀 대시보드" />
+    <meta
+      property="og:description"
+      content="제작 중 1편 · 업로드 대기 3건 · 다음 일정 15:00 가상매수. 대표 지시부터 툴롱 업로드까지 한 화면."
+    />
+    <meta property="og:image" content="assets/img/og.jpg" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e9f6e'/%3E%3Cpath d='M22 50V14' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M24 16h20l-6 9 6 9H24z' fill='white'/%3E%3C/svg%3E" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ai-office-theme");
+          var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="./" aria-label="APEX AI OFFICE 홈">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 52V13" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+              <path d="M24 14h21l-6.5 10L45 34H24V14Z" fill="currentColor" />
+              <path d="M14 52c4-3 8-3 12 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>APEX AI OFFICE</strong>
+            <small id="brand-sub">장재혁 님의 팀 대시보드</small>
+          </span>
+        </a>
+
+        <div class="statusbar">
+          <span class="live" id="live-badge" data-state="loading" aria-live="polite">
+            <i aria-hidden="true"></i><b>LIVE</b>
+          </span>
+          <span class="statusbar__item statusbar__item--generated" id="generated-at">마지막 갱신 —</span>
+          <span class="statusbar__item statusbar__clock" id="kst-clock" aria-label="한국 표준시 현재 시각">--:--:-- KST</span>
+          <button class="iconbtn" id="theme-toggle" type="button" aria-label="밝은 화면으로 전환" aria-pressed="false">
+            <span class="iconbtn__sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <circle cx="12" cy="12" r="4.2" />
+                <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" />
+              </svg>
+            </span>
+            <span class="iconbtn__moon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a8.6 8.6 0 1 0 10.6 10.6Z" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="wrap statuspills" id="status-pills" aria-label="오늘의 요약"></div>
+    </header>
+
+    <main id="main">
+      <div class="wrap">
+        <!-- main scene + detail panel -->
+        <section class="hero" aria-label="AI Office 메인 씬">
+          <div class="scene">
+            <img
+              class="scene__bg"
+              src="assets/img/course.webp"
+              alt="해질녘 골프장 페어웨이와 그린"
+              width="1920"
+              height="1081"
+              fetchpriority="high"
+            />
+            <div class="scene__veil" aria-hidden="true"></div>
+
+            <div class="scene__head">
+              <span class="scene__eyebrow">AI OFFICE · <span id="scene-date">2026-12-04</span></span>
+              <p class="scene__hint">캐릭터·부스를 누르면 상세가 열립니다 · 보고가 없으면 스윙 연습 중</p>
+            </div>
+
+            <div class="booths" id="booths" aria-label="부스"></div>
+            <div class="figures" id="figures" aria-label="팀 캐릭터"></div>
+
+            <div class="scene__foot">
+              <span id="scene-note">데이터 기준 — KST</span>
+              <span>APEX 관리 · 툴롱 제작</span>
+            </div>
+          </div>
+
+          <aside class="panel" id="panel" aria-live="polite" aria-label="선택한 캐릭터·부스 상세"></aside>
+        </section>
+
+        <!-- shortcuts -->
+        <nav class="strip" id="shortcuts" aria-label="바로가기"></nav>
+
+        <!-- 4 summary cards -->
+        <section class="section" id="summary" aria-labelledby="summary-title">
+          <div class="section__head">
+            <div>
+              <span class="section__eyebrow">Overview</span>
+              <h2 id="summary-title">4대 요약</h2>
+            </div>
+            <span class="section__meta" id="summary-meta">2026-12-04 13:01 KST 기준</span>
+          </div>
+          <div class="summary-grid" id="summary-grid"></div>
+        </section>
+
+        <!-- production queue -->
+        <section class="section" id="queue" aria-labelledby="queue-title">
+          <div class="section__head">
+            <div>
+              <span class="section__eyebrow">Production &amp; Upload</span>
+              <h2 id="queue-title">제작·업로드 현황</h2>
+            </div>
+            <span class="section__meta">골프카트 일일 한도 초기화 17:00 → 17:05 1순위</span>
+          </div>
+          <div class="queue-grid" id="queue-grid"></div>
+          <p class="section__note">버튼을 누르면 툴롱에게 전달할 문구가 복사됩니다. 실제 전송은 채팅에서 합니다.</p>
+        </section>
+
+        <!-- decisions -->
+        <section class="section" id="decisions" aria-labelledby="decisions-title">
+          <div class="section__head">
+            <div>
+              <span class="section__eyebrow">Waiting for you</span>
+              <h2 id="decisions-title">대표 결정이 필요한 2건</h2>
+            </div>
+            <span class="section__meta">결정을 고르면 전달 문구가 복사됩니다</span>
+          </div>
+          <div class="decision-grid" id="decision-grid"></div>
+        </section>
+
+        <!-- schedule -->
+        <section class="section" id="schedule" aria-labelledby="schedule-title">
+          <div class="section__head">
+            <div>
+              <span class="section__eyebrow">Next up</span>
+              <h2 id="schedule-title">다음 스케줄 카운트다운</h2>
+            </div>
+            <span class="section__meta">한국 표준시 · 매일 반복분은 다음 회차를 자동 계산</span>
+          </div>
+          <div class="schedule-grid" id="schedule-grid"></div>
+        </section>
+
+        <!-- pipeline -->
+        <section class="section" id="pipeline" aria-labelledby="pipeline-title">
+          <div class="section__head">
+            <div>
+              <span class="section__eyebrow">Workflow</span>
+              <h2 id="pipeline-title">한 건이 흐르는 길</h2>
+            </div>
+            <span class="section__meta">대표 지시 → APEX → 툴롱 → 완료 보고</span>
+          </div>
+          <div class="pipeline" id="pipeline-grid"></div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__left">
+            <strong id="footer-version">APEX AI OFFICE v1.0.0</strong> · <span id="footer-generated">데이터 기준 —</span><br />
+            <span id="footer-disclosure">공개 브랜드·채널·작업 상태만 담았습니다.</span><br />
+            <span id="footer-source"></span>
+          </div>
+          <div class="footer__actions">
+            <button class="btn btn--sm" type="button" id="refresh-btn">데이터 새로고침</button>
+            <a class="btn btn--sm" href="data/live-status.json" target="_blank" rel="noopener">live-status.json</a>
+            <a class="btn btn--sm" href="#main">맨 위로</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <noscript>
+      <div class="wrap" style="padding: 16px 0 40px; color: var(--muted)">
+        이 대시보드는 <code>data/live-status.json</code>을 읽어 화면을 그립니다. JavaScript를 켜면 캐릭터·부스·카운트다운이 보입니다.
+      </div>
+    </noscript>
+
+    <script src="assets/js/fallback.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

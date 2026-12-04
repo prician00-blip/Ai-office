@@ -1,0 +1,80 @@
+# APEX AI OFFICE
+
+장재혁 님의 팀 대시보드 — 대표 · APEX · 툴롱의 제작/업로드 현황을 한 화면에 보여 주는 정적 웹앱입니다. GitHub Pages에 그대로 올릴 수 있습니다.
+
+## 미리보기
+
+```bash
+cd ai-office
+python3 -m http.server 8000
+# http://localhost:8000
+```
+
+`index.html`을 파일로 바로 열어도 내장 스냅샷(`assets/js/fallback.js`)으로 화면이 뜹니다.
+
+## 구성
+
+```
+ai-office/
+├─ index.html                  화면 뼈대
+├─ assets/
+│  ├─ css/style.css            다크/라이트 테마, 반응형
+│  ├─ js/app.js                렌더링·카운트다운·복사 동작
+│  ├─ js/fallback.js           live-status.json에서 생성한 내장 스냅샷
+│  └─ img/                     골프장 배경, 캐릭터, OG 이미지
+├─ data/live-status.json       화면의 모든 데이터 (단일 소스)
+├─ tools/build_fallback.py     JSON → fallback.js 변환
+└─ .nojekyll                   GitHub Pages에서 assets 경로 그대로 서빙
+```
+
+## 데이터 갱신
+
+1. `data/live-status.json`의 값(요약·제작 큐·결정·일정·`generated_at`)을 고칩니다.
+2. `python3 ai-office/tools/build_fallback.py`를 실행합니다.
+3. 커밋·푸시하면 페이지가 새 데이터를 읽습니다.
+
+`generated_at`은 KST ISO 문자열(`2026-12-04T13:01:00+09:00`)로 적습니다. 일정은 두 종류를 지원합니다.
+
+- 반복: `"type": "weekly"`, `"days": [1,2,3,4,5]` (1=월 … 5=금), `"time": "15:00"`
+- 한 번: `"type": "once"`, `"at": "2026-12-04T17:05:00+09:00"`
+
+한 번 일정이 지나면 카드에 **지난 일정 · 확인 필요**로 표시됩니다. 카운트다운과 시계는 모두 `Asia/Seoul` 기준으로 계산합니다.
+
+## GitHub Pages 배포
+
+```bash
+cd ai-office
+git init -b main
+git add .
+git commit -m "APEX AI OFFICE dashboard"
+git remote add origin https://github.com/<사용자>/ai-office.git
+git push -u origin main
+```
+
+GitHub 저장소 → **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root)** 를 고르면
+`https://<사용자>.github.io/ai-office/` 에서 열립니다.
+
+`gh` CLI로 한 번에 하려면:
+
+```bash
+cd ai-office
+git init -b main && git add . && git commit -m "APEX AI OFFICE dashboard"
+gh repo create ai-office --public --source=. --remote=origin --push
+gh api -X POST repos/{owner}/ai-office/pages -f "source[branch]=main" -f "source[path]=/"
+```
+
+> 무료 계정은 공개 저장소에서 Pages를 쓸 수 있습니다. 저장소가 공개되므로 아래 공개 원칙을 지켜 주세요.
+
+## 검색 노출
+
+`index.html`의 `<meta name="robots" content="noindex, nofollow" />` 때문에 검색엔진에는 잡히지 않고, 주소를 아는 사람만 열 수 있습니다. 공개 쇼케이스로 쓰려면 이 줄을 지우세요.
+
+## 공개 원칙
+
+이 페이지에는 공개 브랜드·채널·작업 상태만 담습니다. 전화번호, 이메일 원문, 주소, 계좌, 가족·개인 일정, 토큰·API 키는 넣지 않습니다. `data/live-status.json`도 배포되는 파일이므로 같은 기준을 적용합니다.
+
+## 참고
+
+- 캐릭터·배경 이미지는 `images` 명령으로 생성해 `assets/img/`에 저장했습니다.
+- 버튼의 승인/결정 동작은 **문구 복사**까지입니다. 실제 전송은 Pickle 채팅에서 합니다. 정적 Pages만으로는 메시지를 보낼 수 없습니다.
+- 인스팅트는 협업 파트너 슬롯입니다. Pickle 계정 연결인지 외부 AI 연동인지 정해지면 `entities`에 캐릭터와 대화 창을 추가합니다.
