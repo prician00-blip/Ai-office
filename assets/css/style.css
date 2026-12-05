@@ -1728,6 +1728,88 @@ main {
   opacity: 0.82;
 }
 
+/* ---------- standing rules ---------- */
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.rule {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 17px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--card);
+  backdrop-filter: var(--glass);
+  -webkit-backdrop-filter: var(--glass);
+  box-shadow: var(--shadow-soft);
+}
+
+.rule::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 2px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--accent);
+  opacity: 0.55;
+}
+
+.rule[data-tone="gold"]::before {
+  background: var(--gold);
+}
+
+.rule[data-tone="blue"]::before {
+  background: var(--blue, var(--accent));
+}
+
+.rule__top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rule__num {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  border: 1px solid var(--line-strong);
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.rule h3 {
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.rule p {
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.rule__owner {
+  margin-top: auto;
+  font-size: 10px;
+  color: var(--faint);
+}
+
+@media (max-width: 900px) {
+  .rules-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- footer ---------- */
 .footer {
   margin-top: clamp(40px, 5vw, 64px);

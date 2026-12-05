@@ -570,10 +570,12 @@
       foot.appendChild(owner);
 
       var actions = h("div", "queue-card__actions");
-      var approve = h("button", "btn btn--sm btn--primary", "승인 문구 복사");
+      var approveLabel = item.action_label || "승인 문구 복사";
+      var approveText = item.action_text || item.approve_text;
+      var approve = h("button", "btn btn--sm btn--primary", approveLabel);
       approve.type = "button";
       approve.addEventListener("click", function () {
-        copyText(item.approve_text, "승인 문구가 복사되었습니다 · 채팅에 붙여넣어 주세요");
+        copyText(approveText, "문구가 복사되었습니다 · 채팅에 붙여넣어 주세요");
       });
       actions.appendChild(approve);
       foot.appendChild(actions);
@@ -723,6 +725,28 @@
     });
   }
 
+  /* ---------- render: standing rules ---------- */
+  function renderRules(data) {
+    var grid = $("#rules-grid");
+    if (!grid) return;
+    grid.replaceChildren();
+
+    (data.rules || []).forEach(function (rule) {
+      var card = h("article", "rule");
+      card.dataset.tone = rule.tone || "green";
+
+      var top = h("div", "rule__top");
+      top.appendChild(h("span", "rule__num", String(rule.order || "")));
+      top.appendChild(h("span", "chip chip--" + (rule.tone || "green"), rule.badge || "규칙"));
+      card.appendChild(top);
+
+      card.appendChild(h("h3", null, rule.title));
+      card.appendChild(h("p", null, rule.desc));
+      if (rule.owner) card.appendChild(h("span", "rule__owner", rule.owner));
+      grid.appendChild(card);
+    });
+  }
+
   /* ---------- helpers ---------- */
   function scrollToId(id) {
     if (!id) return;
@@ -740,6 +764,7 @@
     renderDecisions(data);
     renderSchedule(data);
     renderPipeline(data);
+    renderRules(data);
   }
 
   /* ---------- data loading ---------- */
