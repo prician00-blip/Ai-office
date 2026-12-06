@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generated_at": "2026-12-06T08:35:00+09:00",
+  "generated_at": "2026-12-07T08:43:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
   "owner": {
@@ -158,7 +158,7 @@
         },
         {
           "label": "데이터 기준",
-          "value": "08:35"
+          "value": "08:43"
         }
       ],
       "items": [
