@@ -583,7 +583,10 @@
       progress.appendChild(bar);
       var plabel = h("div", "progress__label");
       plabel.appendChild(h("span", null, item.due_label || ""));
-      plabel.appendChild(h("span", null, indeterminate ? "진행 중" : (item.progress || 0) + "%"));
+      var progressText = indeterminate
+        ? (item.stage_key === "waiting" ? "대기" : "진행 중")
+        : (item.progress || 0) + "%";
+      plabel.appendChild(h("span", null, progressText));
       progress.appendChild(plabel);
       card.appendChild(progress);
 
@@ -676,7 +679,9 @@
     if (live.issues) {
       var c = liveCounts();
       view.value = "최근 " + LIVE_ACTIVE_HOURS + "시간 " + c.active + "건";
-      view.sub = "전체 열린 " + c.total + "건 · 검수 " + c.review + " · 소재 " + c.source + " · 공유 " + c.share;
+      view.sub =
+        "불러온 " + c.total + "건 · 검수 " + c.review + " · 소재 " + c.source + " · 공유 " + c.share +
+        (live.error ? " · 연결 재시도 중" : "");
     } else if (live.error) {
       view.value = "연결 오류";
       view.sub = "스냅샷 기준 표시 중 · 3분 뒤 자동 재시도";
@@ -686,19 +691,20 @@
 
   function renderLivePill() {
     var live = state.live;
+    if (live.error) {
+      var err = h("span", "pill pill--rose");
+      err.appendChild(h("i", "dot"));
+      err.appendChild(document.createTextNode("GitHub 이슈 연결 오류"));
+      err.appendChild(h("strong", null, live.issues ? " · 마지막 정상 " + relativeFrom(live.at) : " · 스냅샷 기준"));
+      return err;
+    }
     if (live.issues) {
       var c = liveCounts();
       var pill = h("span", "pill pill--gold");
       pill.appendChild(h("i", "dot"));
-      pill.appendChild(document.createTextNode("열린 이슈(누적) "));
+      pill.appendChild(document.createTextNode("불러온 열린 이슈 "));
       pill.appendChild(h("strong", null, "검수 " + c.review + " · 소재 " + c.source + " · 공유 " + c.share));
       return pill;
-    }
-    if (live.error) {
-      var err = h("span", "pill pill--rose");
-      err.appendChild(h("i", "dot"));
-      err.appendChild(document.createTextNode("GitHub 이슈 연결 오류 · 스냅샷 기준"));
-      return err;
     }
     return null;
   }
@@ -710,7 +716,19 @@
     var head = h("div", "queue-livehead");
     var title = h("span", "queue-livehead__title");
     title.appendChild(h("span", "live-tag", "LIVE"));
-    if (live.issues) {
+    if (live.error) {
+      title.appendChild(document.createTextNode("GitHub 이슈 연결 오류"));
+      head.appendChild(title);
+      head.appendChild(
+        h(
+          "span",
+          "queue-livehead__meta",
+          live.issues
+            ? "마지막 정상 목록을 표시합니다 (" + relativeFrom(live.at) + "). 3분 뒤 자동 재시도."
+            : "이슈를 불러오지 못해 저장된 스냅샷을 표시합니다. 3분 뒤 자동으로 다시 시도합니다."
+        )
+      );
+    } else {
       title.appendChild(document.createTextNode("GitHub 이슈 실시간"));
       head.appendChild(title);
       head.appendChild(
@@ -719,12 +737,6 @@
           "queue-livehead__meta",
           liveIssues().length + "건 불러옴 · 최근 " + LIVE_ACTIVE_HOURS + "시간 " + liveCounts().active + "건 갱신 · " + relativeFrom(live.at)
         )
-      );
-    } else {
-      title.appendChild(document.createTextNode("GitHub 이슈 연결 오류"));
-      head.appendChild(title);
-      head.appendChild(
-        h("span", "queue-livehead__meta", "이슈를 불러오지 못해 저장된 스냅샷을 표시합니다. 3분 뒤 자동으로 다시 시도합니다.")
       );
     }
     grid.appendChild(head);
@@ -763,11 +775,12 @@
 
   function issueNote(issue) {
     var kind = issueKind(issue.title);
-    if (kind.key === "review") return "검수 요청 이슈 · 댓글 " + (issue.comments || 0) + "개 · 열린 상태";
-    if (kind.key === "source") return "소재 이슈 · 제작 발주 대기 · 열린 상태";
-    if (kind.key === "share") return "공유 이슈 · 팀 공지 · 열린 상태";
-    if (kind.key === "notice") return "공지·기준 이슈 · 상시 참고 · 열린 상태";
-    return "GitHub 이슈 · 열린 상태";
+    var comments = issue.comments || 0;
+    if (kind.key === "review") return "검수 요청 · 댓글 " + comments + "개";
+    if (kind.key === "source") return "소재 후보 · 발주 대기";
+    if (kind.key === "share") return "팀 공유 글";
+    if (kind.key === "notice") return "공지·제작 기준";
+    return "GitHub 이슈";
   }
 
   function updateQueueMeta() {
