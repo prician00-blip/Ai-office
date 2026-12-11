@@ -12,8 +12,24 @@
     selected: "apex",
     fetched: false,
     fetchFailed: false,
-    toastTimer: 0
+    toastTimer: 0,
+    live: {
+      issues: null,
+      at: null,
+      error: null,
+      etag: null,
+      inflight: false
+    }
   };
+
+  /* ---------- live GitHub issues ---------- */
+  var GH_REPO_SLUG = "prician00-blip/Ai-office";
+  var GH_ISSUES_URL =
+    "https://api.github.com/repos/" + GH_REPO_SLUG +
+    "/issues?state=open&per_page=50&sort=updated&direction=desc";
+  var LIVE_REFRESH_MS = 3 * 60 * 1000;
+  var LIVE_ACTIVE_HOURS = 24;
+  var LIVE_QUEUE_LIMIT = 8;
 
   var $ = function (sel, root) {
     return (root || document).querySelector(sel);
@@ -257,12 +273,16 @@
     wrap.replaceChildren();
 
     (data.summary || []).forEach(function (item) {
+      var view = summaryView(item);
       var pill = h("span", "pill" + (item.tone ? " pill--" + item.tone : ""));
       pill.appendChild(h("i", "dot"));
       pill.appendChild(document.createTextNode(item.label + " "));
-      pill.appendChild(h("strong", null, item.value));
+      pill.appendChild(h("strong", null, view.value));
       wrap.appendChild(pill);
     });
+
+    var livePill = renderLivePill();
+    if (livePill) wrap.appendChild(livePill);
 
     var next = nextSchedule(data);
     if (next) {
@@ -500,17 +520,19 @@
     if (!grid) return;
     grid.replaceChildren();
     (data.summary || []).forEach(function (item) {
+      var view = summaryView(item);
       var btn = h("button", "summary-card");
       btn.type = "button";
       btn.dataset.tone = item.tone || "green";
-      btn.setAttribute("aria-label", item.label + " " + item.value + " · " + item.sub + " · 관련 항목으로 이동");
+      if (item.id) btn.dataset.id = item.id;
+      btn.setAttribute("aria-label", item.label + " " + view.value + " · " + view.sub + " · 관련 항목으로 이동");
 
       var label = h("span", "summary-card__label");
       label.appendChild(h("i"));
       label.appendChild(document.createTextNode(item.label));
       btn.appendChild(label);
-      btn.appendChild(h("span", "summary-card__value", item.value));
-      btn.appendChild(h("span", "summary-card__sub", item.sub));
+      btn.appendChild(h("span", "summary-card__value", view.value));
+      btn.appendChild(h("span", "summary-card__sub", view.sub));
       btn.appendChild(h("span", "summary-card__arrow", "→"));
 
       btn.addEventListener("click", function () {
@@ -525,6 +547,8 @@
     var grid = $("#queue-grid");
     if (!grid) return;
     grid.replaceChildren();
+
+    renderLiveIssues(grid);
 
     (data.queue || []).forEach(function (item) {
       var card = h("article", "queue-card");
@@ -585,6 +609,7 @@
     });
 
     if (data.upload_plan) grid.appendChild(buildUploadPlan(data.upload_plan));
+    updateQueueMeta();
   }
 
   function buildUploadPlan(plan) {
@@ -608,10 +633,152 @@
   }
 
   function toneOfStage(stage) {
-    if (stage === "working") return "green";
+    if (stage === "working" || stage === "published") return "green";
     if (stage === "ready") return "gold";
     if (stage === "received") return "blue";
     return "muted";
+  }
+
+  /* ---------- live GitHub issue helpers ---------- */
+  function issueKind(title) {
+    var t = String(title || "");
+    if (/검수\s*요청/.test(t)) return { key: "review", label: "검수", tone: "gold" };
+    if (/^\[?\s*소재/.test(t)) return { key: "source", label: "소재", tone: "green" };
+    if (/^\[?\s*공유/.test(t)) return { key: "share", label: "공유", tone: "blue" };
+    if (/공지|운영규칙|기준|리서치\s*요청/.test(t)) return { key: "notice", label: "공지", tone: "muted" };
+    return { key: "other", label: "기타", tone: "muted" };
+  }
+
+  function issueTitleText(title) {
+    return String(title || "").replace(/^\s*\[[^\]]*\]\s*/, "").trim();
+  }
+
+  function liveIssues() {
+    return (state.live.issues || []).slice();
+  }
+
+  function liveCounts() {
+    var counts = { total: 0, review: 0, source: 0, share: 0, notice: 0, other: 0, active: 0 };
+    var cutoff = Date.now() - LIVE_ACTIVE_HOURS * 3600000;
+    liveIssues().forEach(function (issue) {
+      counts.total += 1;
+      var kind = issueKind(issue.title).key;
+      counts[kind] = (counts[kind] || 0) + 1;
+      if (Date.parse(issue.updated_at) >= cutoff) counts.active += 1;
+    });
+    return counts;
+  }
+
+  function summaryView(item) {
+    var view = { value: item.value, sub: item.sub };
+    if (item.id !== "issues") return view;
+    var live = state.live;
+    if (live.issues) {
+      var c = liveCounts();
+      view.value = "최근 " + LIVE_ACTIVE_HOURS + "시간 " + c.active + "건";
+      view.sub = "전체 열린 " + c.total + "건 · 검수 " + c.review + " · 소재 " + c.source + " · 공유 " + c.share;
+    } else if (live.error) {
+      view.value = "연결 오류";
+      view.sub = "스냅샷 기준 표시 중 · 3분 뒤 자동 재시도";
+    }
+    return view;
+  }
+
+  function renderLivePill() {
+    var live = state.live;
+    if (live.issues) {
+      var c = liveCounts();
+      var pill = h("span", "pill pill--gold");
+      pill.appendChild(h("i", "dot"));
+      pill.appendChild(document.createTextNode("열린 이슈(누적) "));
+      pill.appendChild(h("strong", null, "검수 " + c.review + " · 소재 " + c.source + " · 공유 " + c.share));
+      return pill;
+    }
+    if (live.error) {
+      var err = h("span", "pill pill--rose");
+      err.appendChild(h("i", "dot"));
+      err.appendChild(document.createTextNode("GitHub 이슈 연결 오류 · 스냅샷 기준"));
+      return err;
+    }
+    return null;
+  }
+
+  function renderLiveIssues(grid) {
+    var live = state.live;
+    if (!live.issues &&!live.error) return;
+
+    var head = h("div", "queue-livehead");
+    var title = h("span", "queue-livehead__title");
+    title.appendChild(h("span", "live-tag", "LIVE"));
+    if (live.issues) {
+      title.appendChild(document.createTextNode("GitHub 이슈 실시간"));
+      head.appendChild(title);
+      head.appendChild(
+        h(
+          "span",
+          "queue-livehead__meta",
+          liveIssues().length + "건 불러옴 · 최근 " + LIVE_ACTIVE_HOURS + "시간 " + liveCounts().active + "건 갱신 · " + relativeFrom(live.at)
+        )
+      );
+    } else {
+      title.appendChild(document.createTextNode("GitHub 이슈 연결 오류"));
+      head.appendChild(title);
+      head.appendChild(
+        h("span", "queue-livehead__meta", "이슈를 불러오지 못해 저장된 스냅샷을 표시합니다. 3분 뒤 자동으로 다시 시도합니다.")
+      );
+    }
+    grid.appendChild(head);
+
+    if (!live.issues) return;
+
+    liveIssues().slice(0, LIVE_QUEUE_LIMIT).forEach(function (issue) {
+      var kind = issueKind(issue.title);
+      var card = h("a", "queue-card queue-card--issue");
+      card.href = issue.html_url;
+      card.target = "_blank";
+      card.rel = "noopener";
+      card.setAttribute("aria-label", "GitHub 이슈 #" + issue.number + " " + issueTitleText(issue.title) + " · 새 창에서 열기");
+
+      var top = h("div", "queue-card__top");
+      top.appendChild(h("span", "queue-card__prio", "#" + issue.number));
+      top.appendChild(h("span", "chip chip--" + kind.tone, kind.label));
+      if ((issue.comments || 0) > 0) top.appendChild(h("span", "chip chip--muted", "댓글 " + issue.comments));
+      card.appendChild(top);
+
+      card.appendChild(h("h3", null, issueTitleText(issue.title)));
+
+      var meta = h("div", "queue-card__meta");
+      meta.appendChild(h("span", null, "GitHub 이슈"));
+      meta.appendChild(h("span", "sep", "·"));
+      meta.appendChild(h("span", null, fmtGenerated(issue.updated_at) + " 갱신"));
+      meta.appendChild(h("span", "sep", "·"));
+      meta.appendChild(h("span", null, relativeFrom(issue.updated_at)));
+      card.appendChild(meta);
+
+      card.appendChild(h("p", "queue-card__note", issueNote(issue)));
+      card.appendChild(h("span", "queue-card__link", "GitHub에서 열기 ↗"));
+      grid.appendChild(card);
+    });
+  }
+
+  function issueNote(issue) {
+    var kind = issueKind(issue.title);
+    if (kind.key === "review") return "검수 요청 이슈 · 댓글 " + (issue.comments || 0) + "개 · 열린 상태";
+    if (kind.key === "source") return "소재 이슈 · 제작 발주 대기 · 열린 상태";
+    if (kind.key === "share") return "공유 이슈 · 팀 공지 · 열린 상태";
+    if (kind.key === "notice") return "공지·기준 이슈 · 상시 참고 · 열린 상태";
+    return "GitHub 이슈 · 열린 상태";
+  }
+
+  function updateQueueMeta() {
+    var meta = $("#queue-meta");
+    if (!meta) return;
+    var live = state.live;
+    if (live.issues) {
+      meta.textContent = "GitHub 실시간 · " + fmtGenerated(live.at) + " 갱신 · 최근 " + LIVE_ACTIVE_HOURS + "시간 " + liveCounts().active + "건";
+    } else if (live.error) {
+      meta.textContent = "GitHub 이슈 연결 오류 · 스냅샷 기준 표시 중";
+    }
   }
 
   /* ---------- render: decisions ---------- */
@@ -797,7 +964,9 @@
     if (mode === "live") {
       badge.dataset.state = "live";
       label.textContent = "LIVE";
-      badge.title = "data/live-status.json을 읽었습니다";
+      badge.title = state.live.issues
+        ? "GitHub 이슈 실시간 연동 · " + liveIssues().length + "건 · data/live-status.json 읽음"
+        : "data/live-status.json을 읽었습니다";
     } else if (mode === "fallback") {
       badge.dataset.state = "fallback";
       label.textContent = "SNAPSHOT";
@@ -822,12 +991,81 @@
       }
     });
 
-    var refresh = $("#refresh-btn");
-    if (refresh) {
+    document.querySelectorAll("#refresh-btn").forEach(function (refresh) {
       refresh.addEventListener("click", function () {
         loadData(true);
+        refreshLive(true);
       });
+    });
+  }
+
+  /* ---------- live GitHub fetch ---------- */
+  function refreshLive(manual) {
+    if (state.live.inflight) return Promise.resolve();
+    state.live.inflight = true;
+
+    var controller = null;
+    var timer = 0;
+    var options = {
+      cache: "no-store",
+      headers: { Accept: "application/vnd.github+json" }
+    };
+    if (state.live.etag) options.headers["If-None-Match"] = state.live.etag;
+    if (typeof AbortController === "function") {
+      controller = new AbortController();
+      options.signal = controller.signal;
+      timer = window.setTimeout(function () {
+        controller.abort();
+      }, 9000);
     }
+
+    return window
+      .fetch(GH_ISSUES_URL, options)
+      .then(function (res) {
+        window.clearTimeout(timer);
+        if (res.status === 304) return { notModified: true };
+        if (!res.ok) {
+          var err = new Error("HTTP " + res.status);
+          err.status = res.status;
+          throw err;
+        }
+        var etag = res.headers.get("ETag");
+        if (etag) state.live.etag = etag;
+        return res.json().then(function (list) {
+          return { list: list };
+        });
+      })
+      .then(function (out) {
+        state.live.inflight = false;
+        if (out.list) {
+          state.live.issues = out.list.filter(function (issue) {
+            return issue && issue.html_url && !issue.pull_request;
+          });
+        }
+        state.live.at = new Date().toISOString();
+        state.live.error = null;
+        renderLiveSurfaces();
+        setBadge("live");
+        if (manual) toast("GitHub 이슈 " + liveIssues().length + "건을 다시 읽었습니다");
+      })
+      .catch(function (err) {
+        window.clearTimeout(timer);
+        state.live.inflight = false;
+        state.live.error = err && err.status ? "HTTP " + err.status : "network";
+        renderLiveSurfaces();
+        setBadge(state.fetchFailed ? "fallback" : "live");
+        if (manual) {
+          toast("GitHub 이슈를 불러오지 못했습니다 · 저장된 스냅샷을 표시합니다");
+        }
+      });
+  }
+
+  function renderLiveSurfaces() {
+    if (!DATA) return;
+    renderPills(DATA);
+    renderSummary(DATA);
+    renderQueue(DATA);
+    updateQueueMeta();
   }
 
   /* ---------- boot ---------- */
@@ -860,6 +1098,7 @@
     renderAll(DATA);
     setBadge("loading");
     loadData(false);
+    refreshLive(false);
 
     window.setInterval(function () {
       var clock = $("#kst-clock");
@@ -869,6 +1108,16 @@
       if (gen && DATA) gen.textContent = "기준 " + fmtGenerated(DATA.generated_at) + " KST · " + relativeFrom(DATA.generated_at);
     }, 1000);
 
+    window.setInterval(function () {
+      if (document.visibilityState === "visible") refreshLive(false);
+    }, LIVE_REFRESH_MS);
+
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState !== "visible") return;
+      if (!state.live.at || Date.now() - Date.parse(state.live.at) > LIVE_REFRESH_MS) {
+        refreshLive(false);
+      }
+    });
   }
 
   if (document.readyState === "loading") {
