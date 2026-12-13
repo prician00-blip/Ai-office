@@ -2,6 +2,7 @@
 window.AI_OFFICE_FALLBACK = {
   "version": "1.2.5",
   "generated_at": "2026-12-12T15:37:00+09:00",
+  "scene_date": "2026-12-13T08:30:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
   "owner": {
@@ -774,7 +775,7 @@ window.AI_OFFICE_FALLBACK = {
         6
       ],
       "time": "08:30",
-      "note": "매일 08:30 · 12/12 알프스 생모리츠 설산 선덱 & 애프터스키 테라스 교체 완료",
+      "note": "매일 08:30 · 12/13 청담동 프라이빗 윈터 홀리데이 재즈 살롱 & 파이어플레이스 라운지 교체 완료",
       "tone": "blue"
     },
     {

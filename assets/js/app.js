@@ -242,7 +242,7 @@
 
     var sceneDate = $("#scene-date");
     if (sceneDate) {
-      var wall = wallFromISO(data.generated_at);
+      var wall = wallFromISO(data.scene_date || data.generated_at);
       if (!isNaN(wall)) {
         var d = new Date(wall);
         sceneDate.textContent = pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate());
