@@ -357,7 +357,9 @@
 
     var media = h("span", "figure__media");
     var img = h("img");
-    img.src = entity.image;
+    img.src =
+      entity.image +
+      (entity.image.indexOf("?") < 0 && DATA && DATA.version ? "?v=" + DATA.version : "");
     img.alt = entity.name + " 캐릭터";
     img.loading = entity.id === "apex" ? "eager" : "lazy";
     img.width = 264;
