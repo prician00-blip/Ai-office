@@ -120,7 +120,7 @@ window.AI_OFFICE_FALLBACK = {
         },
         {
           "title": "EP.365~394 30편 재생 검증 완료",
-          "meta": "oEmbed 30건 200 · playabilityStatus OK 30/30 · 길이 0:10~0:12 · 임시본 1편은 비공개 보존 확인",
+          "meta": "oEmbed 30건 200 · playabilityStatus OK 30/30 · 길이 0:10~0:12 · EP.365·EP.394 실제 재생 확인(9:16 720×1280)",
           "badge": "완료",
           "tone": "green"
         },
@@ -175,7 +175,7 @@ window.AI_OFFICE_FALLBACK = {
       "items": [
         {
           "title": "12/15 EP.365~394 30편 공개 기록",
-          "meta": "44차 배치 · upload_data.md · oEmbed 30건 200·채널 귀속·publishDate 13:52~17:23 KST",
+          "meta": "44차 배치 · upload_data.md · oEmbed 30건 200·채널 귀속·publishDate 13:52~17:23 KST·EP.365·EP.394 실제 재생 확인",
           "badge": "완료",
           "tone": "green"
         },
