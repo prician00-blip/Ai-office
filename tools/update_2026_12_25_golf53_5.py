@@ -171,7 +171,7 @@ karina = E["karina"]
 karina["items"] = [
     {
         "title": "EP.485~514 원포인트 소재(50차 완료) + EP.515~544 51차 30편 완결 · EP.545~574 52차 30편 완결 · EP.575~593 53차 19편 공개",
-        "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~593 공개(53차 19/30편 진행, @suzumao_golf·@miyu_akiyama·@mibuki__.39·@usacafegolf·@_fjkchan_·@amunoc·@wtglgolf·@osaruchan_golfmemo·@_alice.golf·@yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753) · 오늘분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
+        "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~593 공개(53차 19/30편 진행, @suzumao_golf · @miyu_akiyama · @mibuki__.39 · @usacafegolf · @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf · @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753) · 오늘분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
         "badge": "완료",
         "tone": "green",
     }
@@ -190,7 +190,7 @@ tulong["stats"] = [
 tulong["items"] = [
     {
         "title": "골프카트 EP.584~593 10편 공개 (53차 배치 5회차 · 회당 10편 상향 첫 회차 · 12/25 19:07:18~19:44:17 공개)",
-        "meta": "스튜디오 직접 게시 19:07:18·19:12:09·19:16:23·19:20:19·19:24:25·19:28:19·19:31:56·19:36:04·19:40:17·19:44:17 · 9:16 세로 · EP.588 0:11(10.741초, 기준 충족)·EP.584 0:09(9.241초)·EP.585 0:09(8.981초)·EP.586 0:09(8.641초)·EP.587 0:08(8.281초)·EP.589 0:09(9.361초)·EP.590 0:09(9.121초)·EP.591 0:09(8.801초)·EP.592 0:10(9.501초)·EP.593 0:09(8.801초) 미달 · oEmbed 200·재생 OK 10/10(720×1280) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 10편 모두 · 채널 동영상 628개·구독자 65명·조회수 220,165회 · 도입부 원본 계정 핸들 표시(GOLF @yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · 외국어 문구 있음 2편(EP.588 도입부 영문 'POV : my current swing though' · EP.589 전 구간 일본어 '来週から日本女子ミッド 頑張ってきます 🇯🇵') · EP.587 핸들 옆 컬러 이모지 전 구간",
+        "meta": "스튜디오 직접 게시 19:07:18·19:12:09·19:16:23·19:20:19·19:24:25·19:28:19·19:31:56·19:36:04·19:40:17·19:44:17 · 9:16 세로 · EP.588 0:11(10.741초, 기준 충족)·EP.584 0:09(9.241초)·EP.585 0:09(8.981초)·EP.586 0:09(8.641초)·EP.587 0:08(8.281초)·EP.589 0:09(9.361초)·EP.590 0:09(9.121초)·EP.591 0:09(8.801초)·EP.592 0:10(9.501초)·EP.593 0:09(8.801초) 미달 · oEmbed 200·재생 OK 10/10(720×1280) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 10편 모두 · 채널 동영상 628개·구독자 65명·조회수 220,165회 · 도입부 원본 계정 핸들 표시(GOLF @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · 외국어 문구 있음 2편(EP.588 도입부 영문 'POV : my current swing though' · EP.589 전 구간 일본어 '来週から日本女子ミッド 頑張ってきます 🇯🇵') · EP.587 핸들 옆 컬러 이모지 전 구간",
         "badge": "공개",
         "tone": "green",
     },
@@ -202,7 +202,7 @@ tulong["items"] = [
     },
     {
         "title": "골프카트 EP.579~583 5편 공개 유지 (53차 배치 4회차 · 12/25 16:38~16:52 공개)",
-        "meta": "스튜디오 직접 게시 16:38:38~16:52:06 · 9:16 세로 · EP.581 0:11(실측 10.741초, 기준 충족)·4편 미달 · oEmbed 200·재생 OK 5/5(608×1080·720×1280) · 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 도입부 GOLF @_fjkchan_·@amunoc·@wtglgolf·@osaruchan_golfmemo·@_alice.golf 핸들 · EP.583 원본 영문 문구 'My thoughts before every swing' 전 구간 노출",
+        "meta": "스튜디오 직접 게시 16:38:38~16:52:06 · 9:16 세로 · EP.581 0:11(실측 10.741초, 기준 충족)·4편 미달 · oEmbed 200·재생 OK 5/5(608×1080·720×1280) · 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 도입부 GOLF @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf 핸들 · EP.583 원본 영문 문구 'My thoughts before every swing' 전 구간 노출",
         "badge": "유지",
         "tone": "blue",
     },
@@ -239,7 +239,7 @@ gc["stats"] = [
 gc["items"] = [
     {
         "title": "EP.584~593 10편 공개 (53차 배치 5회차 · 12/25 19:00 회차 · 회당 10편 상향 첫 회차 · 53차 19/30편)",
-        "meta": "19:07:18~19:44:17 · 9:16 세로 · EP.588 0:11(10.741초, 기준 충족)·9편 미달(9.241·8.981·8.641·8.281·9.361·9.121·8.801·9.501·8.801초) · 재생 OK 10/10(720×1280) · 채널 동영상 628개·구독자 65명·조회수 220,165회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 도입부 GOLF 핸들(@yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · 외국어 문구 있음 2편(EP.588 도입부 영문 · EP.589 전 구간 일본어)",
+        "meta": "19:07:18~19:44:17 · 9:16 세로 · EP.588 0:11(10.741초, 기준 충족)·9편 미달(9.241·8.981·8.641·8.281·9.361·9.121·8.801·9.501·8.801초) · 재생 OK 10/10(720×1280) · 채널 동영상 628개·구독자 65명·조회수 220,165회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 도입부 GOLF 핸들(@yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · 외국어 문구 있음 2편(EP.588 도입부 영문 · EP.589 전 구간 일본어)",
         "badge": "공개",
         "tone": "green",
     },
@@ -319,7 +319,7 @@ ep584_q = {
         "중복 ID 0건(285개 ID 대조) · 채널 누적 628편(618+10)·구독자 65명·조회수 220,165회(19:49~19:56 확인) · 52차 30/30편 완결 유지 · "
         "업로드 설정: 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 10편 모두 · 카테고리(공개 microformat Sports) · "
         "자동 챕터·AI 표기·유료 프로모션·저작권 등 스튜디오 설정은 공개 페이지로 확인 불가(미확인) · "
-        "설명란 글자 수 173·172·170·193·179·175·191·188·184·184자 · 출처 instagram/@yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753 · "
+        "설명란 글자 수 173·172·170·193·179·175·191·188·184·184자 · 출처 instagram/@yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753 · "
         "영상 내 특이 표시: 도입부 GOLF 핸들 오버레이 10편, 상단 노란 제목 자막 10편, 후반 GolfCart 채널 로고 · "
         "외국어 문구 있음 2편: EP.588 도입부 영문 'POV : my current swing though'(0.05초 프레임) · EP.589 전 구간 일본어 '来週から日本女子ミッド 頑張ってきます 🇯🇵' · EP.587 핸들 옆 컬러 이모지 전 구간 · 그 외 EP.584~586·590~593 외국어 문구 없음 · 타사 스폰서 배너·구독 유도 없음 · 영상 잘림 없음"
     ),
@@ -404,7 +404,7 @@ d["upload_plan"] = {
         "EP.588만 10~13초 기준 충족 · 249개국·isFamilySafe true 10편 모두 · "
         "채널 페이지 동영상 628개(618+10)·구독자 65명·조회수 220,165회 · 중복 ID 0건(285개 ID 대조) · "
         "해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자 10편 모두 확인 · "
-        "도입부 원본 계정 핸들 표시(GOLF @yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · "
+        "도입부 원본 계정 핸들 표시(GOLF @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753) · 상단 노란 제목 자막 10편 · 후반 GolfCart 채널 로고 · "
         "외국어 문구 있음 2편: EP.588 도입부 영문 'POV : my current swing though' · EP.589 전 구간 일본어 '来週から日本女子ミッド 頑張ってきます 🇯🇵' · EP.587 핸들 옆 컬러 이모지 전 구간 · 타사 스폰서 배너·구독 유도 없음 · "
         "스튜디오 전용 설정(저작권·자동 챕터·AI 변경된 콘텐츠 표기·유료 프로모션)은 공개 페이지로 확인 불가(미확인) · "
         "53차 배치 5회차(53차 19/30편 진행, EP.575~593) = 회당 10편 상향(하루 6회, 한도 도달 시 당일 중단, 최대 60편) 첫 10편 회차 → 다음 회차(21:30 예정)에서 EP.594~603(10편) 이어 진행(EP.594~694 총 101편 남음) · "
@@ -425,9 +425,9 @@ d["notes"]["source"] = (
     "2026-12-25 19:48~20:00 KST 확인(골프카트 EP.584~593 19:07:18~19:44:17 KST 공개, oEmbed 200 10/10·채널 귀속·제목 일치·"
     "playabilityStatus OK 10/10(EP.584~586 모바일 UA·EP.587~593 데스크톱 UA)·lengthSeconds 9·9·9·8·11·9·9·9·10·9초·실제 재생 10/10(9.241·8.981·8.641·8.281·10.741·9.361·9.121·8.801·9.501·8.801초 · 9:16 · 720×1280 · loop=true), 지역 249개국·isFamilySafe true, "
     "설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자 10편 모두, 카테고리 microformat Sports, "
-    "도입부 원본 계정 핸들 표시(GOLF @yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753)·상단 노란 제목 자막 10편·후반 GolfCart 채널 로고·"
+    "도입부 원본 계정 핸들 표시(GOLF @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753)·상단 노란 제목 자막 10편·후반 GolfCart 채널 로고·"
     "외국어 문구 있음 2편: EP.588 도입부 영문 'POV : my current swing though' · EP.589 전 구간 일본어 '来週から日本女子ミッド 頑張ってきます 🇯🇵' · EP.587 핸들 옆 컬러 이모지 전 구간 · 타사 스폰서 배너·구독 유도 없음, "
-    "설명란 173·172·170·193·179·175·191·188·184·184자·출처 instagram/@yuka____golf·@sakura_yokomine·@kanapi__golf·@xxrui_93·@vai_hck·@minaaachin·@ayumi4_5·@kotonochan.golf·@78nawachan·@t_n753, "
+    "설명란 173·172·170·193·179·175·191·188·184·184자·출처 instagram/@yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753, "
     "골프카트 채널 동영상 628개·구독자 65명·조회수 220,165회(평문 HTTP about 200·브라우저 about 다이얼로그 일치, 가입일 2026. 11. 30.), "
     "53차 배치 5회차(53차 19/30편 진행 EP.575~593)·회당 10편 상향 첫 회차(하루 6회·한도 도달 시 당일 중단·최대 60편)·12/25 공개 17편(골프 17 + 내보험 0)·19:00 회차 예정 대비 19:07:18 공개 · "
     "다음 회차(12/25 21:30 예정)에서 EP.594~603(10편) 이어 진행(EP.594~694 총 101편 남음) · "
