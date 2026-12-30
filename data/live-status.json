@@ -1,6 +1,6 @@
 {
-  "version": "1.2.76",
-  "generated_at": "2026-12-30T21:40:00+09:00",
+  "version": "1.2.77",
+  "generated_at": "2026-12-30T22:55:00+09:00",
   "scene_date": "2026-12-30T08:30:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
@@ -13,16 +13,16 @@
     {
       "id": "today",
       "label": "12/30 공개",
-      "value": "31편",
-      "sub": "골프카트 31편(55차 2회차 EP.641~643 3편 + 3회차 EP.644~653 10편 + 4회차 EP.654~662 9편 + 추가 회차 EP.663~671 9편 · 09:22:46~21:10:47 KST · 실측 8.361~10.181초, 오전 3편 중 충족 1편(EP.643) / 미달 2편, 나머지 28편 미달) + 내보험사용법 0편 · 55차 30/30편 완결 · 56차 7/30편 진행 · 54차 28/30편 마감 유지 · 53차 30/30편 완결 유지 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 다음 21:30 회차 EP.672~681 예정 · 12/29 최종 공개 12편은 이력 유지",
+      "value": "41편",
+      "sub": "골프카트 41편(55차 2회차 EP.641~643 3편 + 3회차 EP.644~653 10편 + 4회차 EP.654~662 9편 + 추가 회차 EP.663~671 9편 + 56차 2회차 EP.672~681 10편 · 09:22:46~22:34:13 KST · 실측 8.361~10.181초, 오전 3편 중 충족 1편(EP.643) / 미달 2편, 나머지 38편 미달) + 내보험사용법 0편 · 56차 17/30편 진행 · 55차 30/30편 완결 유지 · 54차 28/30편 마감 유지 · 53차 30/30편 완결 유지 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 다음 12/31 09:00 회차 EP.682~691 예정 · 12/29 최종 공개 12편은 이력 유지",
       "target": "queue",
       "tone": "green"
     },
     {
       "id": "total",
       "label": "골프카트 누적",
-      "value": "704편",
-      "sub": "채널 페이지 동영상 704개(700편 돌파) · 구독자 65명 · 조회수 221,120회 · 50차 28/28편 완료 + 51차 EP.515~544 30/30편 완결 + 52차 EP.545~574 30/30편 완결 + 53차 EP.575~604 30/30편 완결 + 54차 EP.606~634 중 EP.605·EP.630 제외 28/30편 마감 + 55차 EP.635~664 30/30편 완결 + 56차 EP.665~671 7편 진행(7/30편) · 내보험사용법 공개 21/40편 · 40/40편 제작/검수 완료(19편 EP.22~40 + 긴급 #134 업로드 대기)",
+      "value": "714편",
+      "sub": "채널 페이지 동영상 714개 · 구독자 65명 · 조회수 221,120회 · 50차 28/28편 완료 + 51차 EP.515~544 30/30편 완결 + 52차 EP.545~574 30/30편 완결 + 53차 EP.575~604 30/30편 완결 + 54차 EP.606~634 중 EP.605·EP.630 제외 28/30편 마감 + 55차 EP.635~664 30/30편 완결 + 56차 EP.665~681 17편 진행(17/30편) · 내보험사용법 공개 21/40편 · 40/40편 제작/검수 완료(19편 EP.22~40 + 긴급 #134 업로드 대기)",
       "target": "queue",
       "tone": "blue"
     },
@@ -37,8 +37,8 @@
     {
       "id": "exceptions",
       "label": "재생 검증",
-      "value": "227/227",
-      "sub": "playabilityStatus OK · 재생 불가 0편 · 골프카트 215편(EP.455~671, EP.605·EP.630 제외) + 내보험사용법 12편(EP.10~21) 공개 페이지 검증",
+      "value": "237/237",
+      "sub": "playabilityStatus OK · 재생 불가 0편 · 골프카트 225편(EP.455~681, EP.605·EP.630 제외) + 내보험사용법 12편(EP.10~21) 공개 페이지 검증",
       "target": "decisions",
       "tone": "green"
     }
@@ -57,7 +57,7 @@
       "id": "women-pro",
       "order": 2,
       "title": "여자 프로·아마추어·인스타 소재",
-      "desc": "EP.138~ 여자 프로 중심으로 전환. LPGA·KLPGA·JLPGA·LET 공식 영상과 국내 인스타(@handle) 릴스를 쓰고, 설명란에 원본 출처와 계정 링크를 표기합니다. EP.155~184 30편은 박송이·이시온·정유진·김동휘·공미정·장원주 프로 원포인트 스윙, EP.185~274·EP.305~484 각 배치 30편·EP.485~486 2편·EP.487~514 28편(50차 완료)과 EP.515~544 30편(51차 완결)·EP.545~574 30편(52차 완결)·EP.575~604 30편(53차 완결)·EP.606~634 28편(54차 마감·EP.605·EP.630 제외)·EP.635~640 6편·EP.641~643 3편·EP.644~653 10편·EP.654~662 9편(55차 완결)·EP.663~671 9편(56차 진행) 및 EP.276~304 29편은 국내 인스타 여자 프로·아마추어 릴스 원포인트 스윙입니다.",
+      "desc": "EP.138~ 여자 프로 중심으로 전환. LPGA·KLPGA·JLPGA·LET 공식 영상과 국내 인스타(@handle) 릴스를 쓰고, 설명란에 원본 출처와 계정 링크를 표기합니다. EP.155~184 30편은 박송이·이시온·정유진·김동휘·공미정·장원주 프로 원포인트 스윙, EP.185~274·EP.305~484 각 배치 30편·EP.485~486 2편·EP.487~514 28편(50차 완료)과 EP.515~544 30편(51차 완결)·EP.545~574 30편(52차 완결)·EP.575~604 30편(53차 완결)·EP.606~634 28편(54차 마감·EP.605·EP.630 제외)·EP.635~640 6편·EP.641~643 3편·EP.644~653 10편·EP.654~662 9편(55차 완결)·EP.663~671 9편·EP.672~681 10편(56차 진행) 및 EP.276~304 29편은 국내 인스타 여자 프로·아마추어 릴스 원포인트 스윙입니다.",
       "badge": "소재 기준",
       "tone": "green",
       "owner": "카리나 발굴 · 윈터 제작"
@@ -88,18 +88,18 @@
       "name": "CEO",
       "role": "CEO · 최종 승인",
       "badge": "CEO",
-      "status": "12/30 골프 31편 공개 · 골프 누적 704편 · 55차 30/30편 완결 · 56차 7/30편 진행 · 재생 검증 227/227",
+      "status": "12/30 골프 41편 공개 · 골프 누적 714편 · 56차 17/30편 진행 · 재생 검증 237/237",
       "status_tone": "green",
       "tag": "모든 업로드와 결제의 최종 결정권자입니다. 검수 끝난 편은 확인 없이 올라가고, 포맷·정책처럼 되돌리기 어려운 건만 이 화면에 모입니다.",
       "image": "assets/img/char-boss.webp",
       "stats": [
         {
           "label": "12/30 공개",
-          "value": "31편"
+          "value": "41편"
         },
         {
           "label": "채널 누적",
-          "value": "704편"
+          "value": "714편"
         },
         {
           "label": "내보험 공개",
@@ -107,15 +107,21 @@
         },
         {
           "label": "56차",
-          "value": "7/30편"
+          "value": "17/30편"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.663~671 9편 공개·검증 완료 (55차 5회차 마무리 + 56차 1회차 · 12/30 20:30:30~21:10:47 KST 공개 · 55차 30/30편 완결 · 56차 7/30편 진행)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 9/9(9:16 · loop=true) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 → 충족 0편 / 미달 9편) · EP.663~671 20:30:30~21:10:47 공개(12/30 20:18~21:10 추가 회차·장재혁 님 직접 지시) · 55차 30/30편 완결(EP.635~664) · 56차 7/30편 진행(EP.665~671) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(368개 ID 대조) · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이 · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 31편 · 다음 21:30 회차 EP.672~681",
+          "title": "골프카트 EP.672~681 10편 공개·검증 완료 (56차 배치 2회차 · 12/30 21:46:09~22:34:13 KST 공개 · 56차 17/30편 진행)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true) · 실측 8.421~9.541초(EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초 → 충족 0편 / 미달 10편) · EP.672~681 21:46:09~22:34:13 공개(12/30 21:30 회차·실제 21:46:09~22:34:13) · 56차 17/30편 진행(EP.665~681) · 55차 30/30편 완결 유지 · 채널 동영상 714개·구독자 65명·조회수 221,120회(4회 연속 동일) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(377개 ID 대조) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시(공개 페이지 22:16:15 공개·재생 OK) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 41편 · 다음 12/31 09:00 회차 EP.682~691",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.663~671 9편 공개 유지 (55차 배치 5회차 마무리 + 56차 배치 1회차 · 12/30 20:30:30~21:10:47 KST)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 9/9(9:16 · loop=true) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 → 충족 0편 / 미달 9편) · EP.663~671 20:30:30~21:10:47 공개(12/30 20:18~21:10 추가 회차·장재혁 님 직접 지시) · 55차 30/30편 완결(EP.635~664) · 56차 7/30편 진행(EP.665~671) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(368개 ID 대조) · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이 · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 31편 · 다음 21:30 회차 EP.672~681",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.654~662 9편 공개 유지 (55차 배치 4회차 · 12/30 19:00 회차 · 12/30 19:23:44~20:24:56 KST)",
@@ -145,7 +151,7 @@
         {
           "label": "오늘 브리핑 복사",
           "type": "copy",
-          "value": "대표님, 12-30 21:40 기준입니다.\n· 골프카트 추가 회차 EP.663~671 9편 공개 완료 (20:30:30~21:10:47 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 9/9(9:16) · 실측 8.361~9.421초) → 55차 30/30편 완결 · 56차 7/30편 진행\n· 채널 동영상 704개(695+9, 700편 돌파)·구독자 65명·조회수 221,120회 · 오늘 누적 공개 31편(골프 31 + 내보험 0)\n· 길이: 충족 0편 / 미달 9편 — EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초\n· 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지\n· 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(368개 ID 대조)\n· 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이, 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715', EP.667 골프백 'QUANTUM', EP.670 티 마커 'CME Group'\n· 55차 EP.635~664 30/30편 완결 · 56차 EP.665~671 7/30편 진행(잔여 23편 EP.672~694) · 다음 21:30 회차 EP.672~681 예정\n· 50차 28/28편·51차 30/30편·52차 30/30편·53차 30/30편 완결 유지 · 내보험사용법 공개 21/40편 · 40/40편 제작·검수 완료\n· 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 미확인\n· 재생 불가 0편 · 재생 검증 227/227 (골프카트 215편 EP.455~671·EP.605·EP.630 제외 + 내보험사용법 12편 EP.10~21)"
+          "value": "대표님, 12-30 22:55 기준입니다.\n· 골프카트 21:30 회차 EP.672~681 10편 공개 완료 (21:46:09~22:34:13 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 10/10(9:16) · 실측 8.421~9.541초) → 56차 17/30편 진행\n· 채널 동영상 714개(704+10)·구독자 65명·조회수 221,120회(4회 연속 동일) · 오늘 누적 공개 41편(골프 41 + 내보험 0)\n· 길이: 충족 0편 / 미달 10편 — EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초\n· EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시(공개 페이지 22:16:15 공개·재생 OK 확인)\n· 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지\n· 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(377개 ID 대조)\n· 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf), GolfCart 로고 7편(EP.672·676·677·678·679·680·681) · EP.674 영문 문구 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 일본어 'UTの調子が良かった日'·EP.677 한자 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고\n· 56차 EP.665~681 17/30편 진행(잔여 13편 EP.682~694) · 다음 12/31 09:00 회차 EP.682~691 예정 · 55차 30/30편 완결 유지\n· 50차 28/28편·51차 30/30편·52차 30/30편·53차 30/30편 완결 유지 · 내보험사용법 공개 21/40편 · 40/40편 제작·검수 완료\n· 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 미확인\n· 재생 불가 0편 · 재생 검증 237/237 (골프카트 225편 EP.455~681·EP.605·EP.630 제외 + 내보험사용법 12편 EP.10~21)"
         }
       ]
     },
@@ -155,34 +161,40 @@
       "name": "설윤",
       "role": "수석비서 · 전달/관리",
       "badge": "수석비서",
-      "status": "EP.663~671 검증 · 227/227 · 55차 30/30편 완결 · 56차 7/30편 진행 · 다음 21:30 회차",
+      "status": "EP.672~681 검증 · 237/237 · 56차 17/30편 진행 · 다음 12/31 09:00 회차",
       "status_tone": "green",
       "tag": "대표 지시를 작업으로 바꾸고, 윈터에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드의 실시간 이슈 연동도 설윤이 만들고 있습니다.",
       "image": "assets/img/char-apex.webp",
       "stats": [
         {
           "label": "재생 검증",
-          "value": "227/227"
+          "value": "237/237"
         },
         {
           "label": "채널 누적",
-          "value": "704편"
+          "value": "714편"
         },
         {
           "label": "56차",
-          "value": "7/30편"
+          "value": "17/30편"
         },
         {
           "label": "데이터 기준",
-          "value": "21:40"
+          "value": "22:55"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.663~671 9편 검증 · 55차 30/30편 완결 · 56차 7/30편 진행 (700편 돌파 · 보존 초안 4건 비공개 유지 확인)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 9/9(9:16 · loop=true) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 · 충족 0편 / 미달 9편) · EP.663~671 20:30:30~21:10:47 공개 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(368개 ID 대조) · 채널 Shorts 최상단 노출(EP.671→670→…→663→662→…, 보존 초안 없음) · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이 · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · verify_ep663_671.json",
+          "title": "골프카트 EP.672~681 10편 검증 · 56차 17/30편 진행 (보존 초안 4건 비공개 유지 확인)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true) · 실측 8.421~9.541초(EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초 · 충족 0편 / 미달 10편) · EP.672~681 21:46:09~22:34:13 공개 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(377개 ID 대조) · 채널 Shorts 최상단 노출(EP.681→680→…→672→671→…, 보존 초안 없음) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · EP.677은 상대 보고 기준 처리 지연 후 초안 저장→재진입 정상 게시(공개 페이지 22:16:15 공개·재생 OK, 브라우저 첫 로드 정지→새로고침 후 정상 재생 확인) · EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 채널 동영상 714개·구독자 65명·조회수 221,120회 · verify_ep672_681.json",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.663~671 9편 검증 · 55차 30/30편 완결 · 56차 7/30편 진행 (700편 돌파 · 보존 초안 4건 비공개 유지 확인)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 9/9(9:16 · loop=true) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 · 충족 0편 / 미달 9편) · EP.663~671 20:30:30~21:10:47 공개 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(368개 ID 대조) · 채널 Shorts 최상단 노출(EP.671→670→…→663→662→…, 보존 초안 없음) · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이 · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · verify_ep663_671.json",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.654~662 검증 유지 · 55차 4회차 (12/30 19:00 회차)",
@@ -203,14 +215,14 @@
           "tone": "green"
         },
         {
-          "title": "upload_data.md 55차 5회차 마무리 + 56차 1회차 기록",
-          "meta": "EP.663~671 9편 · 20:30:30~21:10:47 공개 · 실측 8.361~9.421초(충족 0편·미달 9편) · 55차 30/30편 완결 · 56차 7/30편 진행 · 보존 초안 4건(EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지 명시 · 채널 누적 704편·구독자 65명·조회수 221,120회 · 중복 ID 0건(368개 ID 대조) · keywords 92개·492자 · 스튜디오 전용 설정 미확인 메모 · 12/30 공개 31편·재생 검증 227/227 메모 · 2256~2282행",
+          "title": "upload_data.md 56차 배치 2회차 기록",
+          "meta": "EP.672~681 10편 · 21:46:09~22:34:13 공개 · 실측 8.421~9.541초(충족 0편·미달 10편) · 56차 17/30편 진행 · 보존 초안 4건(EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지 명시 · 채널 누적 714편·구독자 65명·조회수 221,120회 · 중복 ID 0건(377개 ID 대조) · keywords 92개·492자 · 스튜디오 전용 설정 미확인 메모 · 12/30 공개 41편·재생 검증 237/237 메모 · 2286~2313행",
           "badge": "완료",
           "tone": "green"
         },
         {
-          "title": "다음: 12/30 21:30 회차 EP.672~681 (56차 7/30편 진행 · 잔여 23편) · 내보험 40/40편 제작·검수 완료(공개 21/40편)",
-          "meta": "56차 7/30편 진행(EP.665~671 공개, 잔여 23편 EP.672~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지 · 12/30 20:18~21:10 추가 회차에서 EP.663~671 9편 공개 · 12/30 21:30 회차에서 EP.672~681 10편 예정 · 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료, 공개 21/40편·업로드 대기 19편(EP.22~40) + 긴급 #134",
+          "title": "다음: 12/31 09:00 회차 EP.682~691 (56차 17/30편 진행 · 잔여 13편) · 내보험 40/40편 제작·검수 완료(공개 21/40편)",
+          "meta": "56차 17/30편 진행(EP.665~681 공개, 잔여 13편 EP.682~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지 · 12/30 21:30 회차에서 EP.672~681 10편 공개 · 12/31 09:00 회차에서 EP.682~691 10편 예정 · 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료, 공개 21/40편·업로드 대기 19편(EP.22~40) + 긴급 #134",
           "badge": "진행 중",
           "tone": "gold"
         }
@@ -224,7 +236,7 @@
         {
           "label": "상태 메모 복사",
           "type": "copy",
-          "value": "[설윤] 12-30 21:40 기준\n· 골프카트 EP.663~671 9편 공개 (20:30:30~21:10:47 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 9/9(9:16 · 8.361~9.421초)) → 채널 누적 704편(동영상 704개·구독자 65명·조회수 221,120회 · 700편 돌파)\n· 55차 30/30편 완결(EP.635~664) · 56차 7/30편 진행(EP.665~671) · 54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 53차 30/30편 완결(EP.575~604) 유지 · 12/30 공개 31편(골프 31 + 내보험 0) · 50차 28/28편·51차 30/30편·52차 30/30편 완결\n· 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED)\n· 길이: 충족 0편 / 미달 9편(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초) · 해시태그 5개 세트·하단 태그(keywords) 92개·492/500자 · 중복 ID 0건(368개 ID 대조) · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이, 9편 모두 GolfCart 로고, EP.668 원본 Instagram 프로필 태그 'hirutami715' · 스튜디오 전용 설정은 공개 페이지로 확인 불가\n· 오늘 누적 공개 31편 · 다음 21:30 회차: EP.672~681 10편 예정(56차 잔여 23편 EP.672~694)\n· 재생 불가 0편 · 재생 검증 227/227(골프 215 + 내보험 12) · 내보험사용법 40/40편 제작·검수 완료·공개 21/40편 유지·대기 19편(EP.22~40)+긴급 #134"
+          "value": "[설윤] 12-30 22:55 기준\n· 골프카트 EP.672~681 10편 공개 (21:46:09~22:34:13 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 10/10(9:16 · 8.421~9.541초)) → 채널 누적 714편(동영상 714개·구독자 65명·조회수 221,120회 · 4회 연속 동일)\n· 56차 17/30편 진행(EP.665~681) · 55차 30/30편 완결(EP.635~664) 유지 · 54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 53차 30/30편 완결(EP.575~604) 유지 · 12/30 공개 41편(골프 41 + 내보험 0) · 50차 28/28편·51차 30/30편·52차 30/30편 완결\n· 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED)\n· 길이: 충족 0편 / 미달 10편(EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초) · 해시태그 5개 세트·하단 태그(keywords) 92개·492/500자 · 중복 ID 0건(377개 ID 대조) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이, GolfCart 로고 7편(EP.672·676·677·678·679·680·681), EP.674 영문 문구·EP.675 일본어 문구·EP.677 한자 이름·EP.679 이름 자막·EP.680 워터마크·EP.681 방송 그래픽(원본) · 스튜디오 전용 설정은 공개 페이지로 확인 불가\n· EP.677은 처리 지연으로 초안 저장 후 재진입해 정상 게시(22:16:15 공개·재생 OK) · 오늘 누적 공개 41편 · 다음 12/31 09:00 회차: EP.682~691 10편 예정(56차 잔여 13편 EP.682~694)\n· 재생 불가 0편 · 재생 검증 237/237(골프 225 + 내보험 12) · 내보험사용법 40/40편 제작·검수 완료·공개 21/40편 유지·대기 19편(EP.22~40)+긴급 #134"
         }
       ]
     },
@@ -258,8 +270,8 @@
       ],
       "items": [
         {
-          "title": "EP.485~514 원포인트 소재(50차 완료) + EP.515~544 51차 완결 · EP.545~574 52차 완결 · EP.575~604 53차 완결 · EP.606~640 54차 28/30 마감 · 55차 30/30 완결 · 56차 7/30",
-          "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~604 공개(53차 30/30편 완결, @suzumao_golf · @miyu_akiyama · @mibuki__.39 · @usacafegolf · @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf · @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753 · @eunjinn.swing · @chirina_golf · @karen_miyamoto1 · @angelgolfz · @ishii_sara_32 · @nattiegolf · @remi.golf · @mikiko_shiota · @haruca_0707 · @l_ina_0511 · @sayo_swing) · EP.606~615 10편 공개(54차 1회차, @a.ya.ka0301 · @pikaru_3 · @yabuuchi.yui · @naru_8221 · @taylorsrixon · @yuuna_sakaguchi · @ggyuuu_gooolf · @maaya_official87 · @fuma_natsuki_ · @aynnnnnn14) · EP.616~625 10편 공개(54차 2회차, @_aisumi_ · @katiee.luu · @saaya98__golf · @bebegolf36 · @akane18akane · @llim_215 · @aki_stagolf · @golf_chankana · @golfswing._.yeonjoo · @nam.kaa) · EP.626~627 2편 공개(54차 3회차, @im_ddo_ · @jinyu_golf) · EP.628~629 2편 공개(54차 4회차, @seohyeon._.golf · @swinglog_golf) · EP.631~640 10편 공개(54차 잔여·55차 1회차, @jessica_golflife · @jihoon_design · @yurigolfer · @jangpro_golf · @b_k9510 · @j.golf_ · @tibia_sa · @s.eon.a · @ht_sshin · @limhaeun___) · EP.641~643 3편 공개(55차 2회차, @seoheeeeeeeya_ · @hyeyooi · @gaexn__golf) · EP.644~653 10편 공개(55차 3회차, @hyeondoong · @jae_hee__choi · @peachraena · @h_golf__ · @scy_gollin2 · @j_._golf · @goldxbi · @parldong · @golf.leah · @ann_0_2_) · EP.654~662 9편 공개(55차 4회차, @suyeon_pro · @golfxmi · @kang.sangyoon · @eunah_onthegreen · @yyangbuddy · @__tladusdn__ · @jiankim_325 · @chxe_xxo · @kim1j_golf) · EP.663~671 9편 공개(55차 5회차 마무리·56차 1회차, @chaewoo_golf · @kwang_golf_ · @1_rikako · @callawaygolf · @golfplusth · @footjoy.japan · @cdahyunlee · @ryan.broderick.pga · @womensgolfday) · 12/26분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
+          "title": "EP.485~514 원포인트 소재(50차 완료) + EP.515~544 51차 완결 · EP.545~574 52차 완결 · EP.575~604 53차 완결 · EP.606~640 54차 28/30 마감 · 55차 30/30 완결 · 56차 17/30",
+          "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~604 공개(53차 30/30편 완결, @suzumao_golf · @miyu_akiyama · @mibuki__.39 · @usacafegolf · @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf · @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753 · @eunjinn.swing · @chirina_golf · @karen_miyamoto1 · @angelgolfz · @ishii_sara_32 · @nattiegolf · @remi.golf · @mikiko_shiota · @haruca_0707 · @l_ina_0511 · @sayo_swing) · EP.606~615 10편 공개(54차 1회차, @a.ya.ka0301 · @pikaru_3 · @yabuuchi.yui · @naru_8221 · @taylorsrixon · @yuuna_sakaguchi · @ggyuuu_gooolf · @maaya_official87 · @fuma_natsuki_ · @aynnnnnn14) · EP.616~625 10편 공개(54차 2회차, @_aisumi_ · @katiee.luu · @saaya98__golf · @bebegolf36 · @akane18akane · @llim_215 · @aki_stagolf · @golf_chankana · @golfswing._.yeonjoo · @nam.kaa) · EP.626~627 2편 공개(54차 3회차, @im_ddo_ · @jinyu_golf) · EP.628~629 2편 공개(54차 4회차, @seohyeon._.golf · @swinglog_golf) · EP.631~640 10편 공개(54차 잔여·55차 1회차, @jessica_golflife · @jihoon_design · @yurigolfer · @jangpro_golf · @b_k9510 · @j.golf_ · @tibia_sa · @s.eon.a · @ht_sshin · @limhaeun___) · EP.641~643 3편 공개(55차 2회차, @seoheeeeeeeya_ · @hyeyooi · @gaexn__golf) · EP.644~653 10편 공개(55차 3회차, @hyeondoong · @jae_hee__choi · @peachraena · @h_golf__ · @scy_gollin2 · @j_._golf · @goldxbi · @parldong · @golf.leah · @ann_0_2_) · EP.654~662 9편 공개(55차 4회차, @suyeon_pro · @golfxmi · @kang.sangyoon · @eunah_onthegreen · @yyangbuddy · @__tladusdn__ · @jiankim_325 · @chxe_xxo · @kim1j_golf) · EP.663~671 9편 공개(55차 5회차 마무리·56차 1회차, @chaewoo_golf · @kwang_golf_ · @1_rikako · @callawaygolf · @golfplusth · @footjoy.japan · @cdahyunlee · @ryan.broderick.pga · @womensgolfday) · EP.672~681 10편 공개(56차 2회차, @ginaadityya · @suimi_3776 · @pettygolf · @malama_sty · @lpga_korea · @_golferman_ · @sayu_pinscher · @jlpga_stepuptour · @mygolfjourneytv · @mooki.golf) · 12/26분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
           "badge": "완료",
           "tone": "green"
         },
@@ -295,18 +307,18 @@
       "name": "윈터",
       "role": "PD · 제작·업로드",
       "badge": "PD",
-      "status": "12/30 골프 31편 공개 · 골프 누적 704편 · 55차 30/30편 완결 · 56차 7/30편 진행",
+      "status": "12/30 골프 41편 공개 · 골프 누적 714편 · 56차 17/30편 진행",
       "status_tone": "green",
       "tag": "대표님 메인 계정의 개인 비서입니다. 승인된 영상을 만들고, 검수·수정이 끝난 편은 골프카트에 바로 자동 업로드한 뒤 완성본과 링크를 보내옵니다.",
       "image": "assets/img/char-tulong.webp",
       "stats": [
         {
           "label": "12/30 공개",
-          "value": "31편"
+          "value": "41편"
         },
         {
           "label": "채널 누적",
-          "value": "704편"
+          "value": "714편"
         },
         {
           "label": "내보험 공개",
@@ -314,21 +326,27 @@
         },
         {
           "label": "56차",
-          "value": "7/30편"
+          "value": "17/30편"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.663~671 9편 공개 · 55차 30/30편 완결 · 56차 7/30편 진행 (12/30 20:18~21:10 추가 회차 · 20:30:30~21:10:47 공개)",
-          "meta": "스튜디오 직접 게시 20:30:30~21:10:47 · 9:16 세로 · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초·공개 표기 EP.669·671만 0:08) → 충족 0편 / 미달 9편 · oEmbed 200·재생 OK 9/9(9:16 · loop=true) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715' · 출처 instagram/@chaewoo_golf·@kwang_golf_·@1_rikako·@callawaygolf·@golfplusth·@footjoy.japan·@cdahyunlee·@ryan.broderick.pga·@womensgolfday",
+          "title": "골프카트 EP.672~681 10편 공개 · 56차 17/30편 진행 (12/30 21:30 회차 · 21:46:09~22:34:13 공개)",
+          "meta": "스튜디오 직접 게시 21:46:09~22:34:13 · 9:16 세로 · 실측 8.421~9.541초(EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초·공개 표기 EP.674·681만 0:08, EP.676·679 0:10→lengthSeconds 10, 나머지 6편 0:09) → 충족 0편 / 미달 10편 · oEmbed 200·재생 OK 10/10(9:16 · loop=true) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 714개·구독자 65명·조회수 221,120회 · EP.677은 처리 지연으로 초안 저장 후 재진입해 정상 게시 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · 출처 instagram/@ginaadityya·@suimi_3776·@pettygolf·@malama_sty·@lpga_korea·@_golferman_·@sayu_pinscher·@jlpga_stepuptour·@mygolfjourneytv·@mooki.golf",
           "badge": "공개",
           "tone": "green"
         },
         {
-          "title": "다음: 12/30 21:30 회차 EP.672~681 10편 예정 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지",
-          "meta": "보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 상대 보고: 12/30 20:18~21:10 추가 회차 EP.662~671 10편 전부 공개(EP.662는 20:24:56 공개·직전 v1.2.75 반영), 전편 oEmbed 200·카테고리 스포츠·해시태그 5개·하단 태그 92개(492/500자)·자동 챕터 꺼짐·AI 표기 미선택·유료 프로모션 아니요(태그 입력 후 재확인)·검토 '발견된 문제가 없습니다.'·본인 인증 창·일일 한도 경고 없음 · 다음 12/30 21:30 회차: EP.672~681 10편 예정(56차 7/30편 진행 · 잔여 23편 EP.672~694) · 오늘 누적 공개 31편",
+          "title": "다음: 12/31 09:00 회차 EP.682~691 10편 예정 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지",
+          "meta": "보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 상대 보고: 12/30 21:30 회차 EP.672~681 10편 전부 공개(21:41~22:34 · EP.677은 처리 지연으로 초안 저장 후 재진입·유료 프로모션 재선택 확인), 전편 oEmbed 200·카테고리 스포츠·해시태그 5개·하단 태그 92개(492/500자)·자동 챕터 꺼짐·AI 표기 미선택·유료 프로모션 아니요·검토 '발견된 문제가 없습니다.'·본인 인증 창·일일 한도 경고 없음 · 다음 12/31 09:00 회차: EP.682~691 10편 예정(56차 17/30편 진행 · 잔여 13편 EP.682~694) · 오늘 누적 공개 41편",
           "badge": "진행 중",
           "tone": "gold"
+        },
+        {
+          "title": "골프카트 EP.663~671 9편 공개 · 55차 30/30편 완결 · 56차 7/30편 진행 유지 (12/30 20:18~21:10 추가 회차 · 20:30:30~21:10:47 공개)",
+          "meta": "스튜디오 직접 게시 20:30:30~21:10:47 · 9:16 세로 · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초·공개 표기 EP.669·671만 0:08) → 충족 0편 / 미달 9편 · oEmbed 200·재생 OK 9/9(9:16 · loop=true) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715' · 출처 instagram/@chaewoo_golf·@kwang_golf_·@1_rikako·@callawaygolf·@golfplusth·@footjoy.japan·@cdahyunlee·@ryan.broderick.pga·@womensgolfday",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.654~662 9편 공개 유지 (55차 배치 4회차 · 12/30 19:00 회차 · 19:23:44~20:24:56 공개)",
@@ -358,7 +376,7 @@
         {
           "label": "윈터에 보낼 메모 복사",
           "type": "copy",
-          "value": "윈터, 12/30 추가 회차 골프카트 EP.663~671 9편 공개 확인했습니다.\n· EP.663 https://youtube.com/shorts/vy0HZqIyeXc (20:30:30 · 0:09 · 실측 8.801초)\n· EP.664 https://youtube.com/shorts/paALlBrz3os (20:35:12 · 0:09 · 실측 8.801초)\n· EP.665 https://youtube.com/shorts/bGY8vu7HQUM (20:39:52 · 0:09 · 실측 8.801초)\n· EP.666 https://youtube.com/shorts/nFLpgDWaxps (20:48:17 · 0:09 · 실측 9.421초)\n· EP.667 https://youtube.com/shorts/QR2cKvVgLyY (20:52:52 · 0:09 · 실측 9.281초)\n· EP.668 https://youtube.com/shorts/BUv1yipidUY (20:57:32 · 0:09 · 실측 8.641초)\n· EP.669 https://youtube.com/shorts/y0IPjd6wmRU (21:01:32 · 0:08 · 실측 8.361초)\n· EP.670 https://youtube.com/shorts/VUa_4xmeH6k (21:05:49 · 0:09 · 실측 8.641초)\n· EP.671 https://youtube.com/shorts/hcK5thwij5U (21:10:47 · 0:08 · 실측 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 9/9(9:16 · loop=true)·채널 페이지 동영상 704개(695+9, 700편 돌파)·구독자 65명·조회수 221,120회 확인, upload_data.md에 55차 배치 5회차 마무리 + 56차 배치 1회차로 기록하고 대시보드 v1.2.76(12/30 공개 31편·골프카트 누적 704편·55차 30/30편 완결·56차 7/30편 진행·재생 검증 227/227)로 반영했습니다.\n해시태그 5개 세트·하단 태그 92개(492/500자)·카테고리 Sports 확인됐고, 길이는 충족 0편 / 미달 9편(8.361~9.421초, EP.669·671만 0:08)이었습니다. 확인 프레임 기준 9편 모두 도입부 영문 핸들 오버레이와 상단 노란 제목 자막, GolfCart 로고가 보였고, EP.668은 원본 Instagram 프로필 태그 'hirutami715'가 함께 보였습니다. 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 공개 페이지로 확인할 수 없어 미확인으로 남겼습니다.\n보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)는 비공개 보존 유지 확인했습니다. EP.662(jfvbc2NWl80)는 직전 v1.2.75에 반영된 것 그대로이며 중복 없이 처리했습니다. 21:30 회차는 EP.672~681 10편으로 진행 부탁드립니다(56차 잔여 23편 EP.672~694)."
+          "value": "윈터, 12/30 21:30 회차 골프카트 EP.672~681 10편 공개 확인했습니다.\n· EP.672 https://youtube.com/shorts/qPvmmbOwFRQ (21:46:09 · 0:09 · 실측 8.681초)\n· EP.673 https://youtube.com/shorts/K36MjGNMwpY (21:51:28 · 0:09 · 실측 8.641초)\n· EP.674 https://youtube.com/shorts/50S5v49ccJM (21:56:05 · 0:08 · 실측 8.421초)\n· EP.675 https://youtube.com/shorts/EO8ruF-rXJM (22:00:33 · 0:09 · 실측 8.501초)\n· EP.676 https://youtube.com/shorts/X536lqopPgQ (22:05:45 · 0:10 · 실측 9.541초)\n· EP.677 https://youtube.com/shorts/c6nEp1msEQ0 (22:16:15 · 0:09 · 실측 8.801초 · 처리 지연 후 초안 저장→재진입 정상 게시 확인)\n· EP.678 https://youtube.com/shorts/iSBQvoRvkeU (22:20:45 · 0:09 · 실측 9.121초)\n· EP.679 https://youtube.com/shorts/Fu4-O_KSMI4 (22:25:21 · 0:10 · 실측 9.541초)\n· EP.680 https://youtube.com/shorts/_aFSOpyRS3E (22:29:49 · 0:09 · 실측 9.121초)\n· EP.681 https://youtube.com/shorts/VMdO6dy83mo (22:34:13 · 0:08 · 실측 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(9:16 · loop=true)·채널 페이지 동영상 714개(704+10)·구독자 65명·조회수 221,120회 확인, upload_data.md에 56차 배치 2회차로 기록하고 대시보드 v1.2.77(12/30 공개 41편·골프카트 누적 714편·56차 17/30편 진행·재생 검증 237/237)로 반영했습니다.\n해시태그 5개 세트·하단 태그 92개(492/500자)·카테고리 Sports 확인됐고, 길이는 충족 0편 / 미달 10편(8.421~9.541초, EP.676·679 0:10·EP.674·681 0:08)이었습니다. 확인 프레임 기준 10편 모두 도입부 영문 핸들 오버레이와 상단 노란 제목 자막이 보였고, GolfCart 로고는 7편(EP.672·676·677·678·679·680·681)에서 확인됐습니다. EP.674 영문 문구 'IN THIS TOWN, NOBODY IS LOCKED IN', EP.675 일본어 'UTの調子が良かった日', EP.677 한자 이름 '都玲華', EP.679 '辻 梨恵 Rio TSUJI', EP.680 'mygolfjourneytv' 워터마크, EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고가 원본 측 화면에 함께 보였습니다. 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 공개 페이지로 확인할 수 없어 미확인으로 남겼습니다.\n보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)는 비공개 보존 유지 확인했습니다. 내일 12/31 09:00 회차는 EP.682~691 10편으로 진행 부탁드립니다(56차 잔여 13편 EP.682~694)."
         }
       ]
     },
@@ -428,33 +446,39 @@
       "icon": "🎬",
       "name": "골프카트",
       "role": "YouTube 쇼츠 채널",
-      "status": "55차 EP.635~664 30/30편 완결 · 56차 EP.665~671 7/30편 진행 · 누적 704편 · 54차 28/30편 마감",
+      "status": "56차 EP.665~681 17/30편 진행 · 55차 EP.635~664 30/30편 완결 · 누적 714편 · 54차 28/30편 마감",
       "status_tone": "green",
       "tag": "여자 프로·아마추어 스윙과 골프 레슨·레전드 장면을 9:16 쇼츠로 만드는 메인 채널입니다. EP.155부터 9:16 풀스크린 원포인트 스윙 포맷(10~13초)으로 운영합니다.",
       "stats": [
         {
           "label": "채널 누적",
-          "value": "704편"
+          "value": "714편"
         },
         {
           "label": "12/30 공개",
-          "value": "31편"
+          "value": "41편"
         },
         {
           "label": "56차",
-          "value": "7/30편"
+          "value": "17/30편"
         },
         {
           "label": "재생 검증",
-          "value": "227/227"
+          "value": "237/237"
         }
       ],
       "items": [
         {
-          "title": "EP.663~671 9편 공개 (55차 5회차 마무리 + 56차 1회차 · 12/30 20:18~21:10 추가 회차 · 55차 30/30편 완결 · 56차 7/30편 진행)",
-          "meta": "20:30:30~21:10:47 · 9:16 세로 · 충족 0편 / 미달 9편 — EP.666 9.421초 · EP.667 9.281초 · EP.663·664·665 8.801초 · EP.668·670 8.641초 · EP.671 8.421초 · EP.669 8.361초(공개 표기 EP.669·671만 0:08, 나머지 7편 0:09) · 재생 OK 9/9(9:16 · loop=true) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 출처 instagram/@chaewoo_golf·@kwang_golf_·@1_rikako·@callawaygolf·@golfplusth·@footjoy.japan·@cdahyunlee·@ryan.broderick.pga·@womensgolfday",
+          "title": "EP.672~681 10편 공개 (56차 배치 2회차 · 12/30 21:30 회차 · 56차 17/30편 진행)",
+          "meta": "21:46:09~22:34:13 · 9:16 세로 · 충족 0편 / 미달 10편 — EP.676·679 9.541초 · EP.678·680 9.121초 · EP.677 8.801초 · EP.672 8.681초 · EP.673 8.641초 · EP.675 8.501초 · EP.674·681 8.421초(공개 표기 EP.674·681만 0:08, EP.676·679 0:10, 나머지 6편 0:09) · 재생 OK 10/10(9:16 · loop=true) · 채널 동영상 714개·구독자 65명·조회수 221,120회(4회 연속 동일) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · EP.677은 처리 지연으로 초안 저장 후 재진입해 정상 게시 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 출처 instagram/@ginaadityya·@suimi_3776·@pettygolf·@malama_sty·@lpga_korea·@_golferman_·@sayu_pinscher·@jlpga_stepuptour·@mygolfjourneytv·@mooki.golf",
           "badge": "공개",
           "tone": "green"
+        },
+        {
+          "title": "EP.663~671 9편 공개 유지 (55차 5회차 마무리 + 56차 1회차 · 12/30 20:18~21:10 추가 회차 · 55차 30/30편 완결 · 56차 7/30편 진행)",
+          "meta": "20:30:30~21:10:47 · 9:16 세로 · 충족 0편 / 미달 9편 — EP.666 9.421초 · EP.667 9.281초 · EP.663·664·665 8.801초 · EP.668·670 8.641초 · EP.671 8.421초 · EP.669 8.361초(공개 표기 EP.669·671만 0:08, 나머지 7편 0:09) · 재생 OK 9/9(9:16 · loop=true) · 채널 동영상 704개·구독자 65명·조회수 221,120회 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 출처 instagram/@chaewoo_golf·@kwang_golf_·@1_rikako·@callawaygolf·@golfplusth·@footjoy.japan·@cdahyunlee·@ryan.broderick.pga·@womensgolfday",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "EP.654~662 9편 공개 유지 (55차 배치 4회차 · 12/30 19:00 회차 · 55차 28/30편 시점)",
@@ -479,7 +503,7 @@
         {
           "label": "최근 공개 영상 열기",
           "type": "link",
-          "value": "https://youtube.com/shorts/hcK5thwij5U"
+          "value": "https://youtube.com/shorts/VMdO6dy83mo"
         },
         {
           "label": "업로드 규칙 복사",
@@ -626,7 +650,7 @@
       "role": "에디터 · 검수",
       "badge": "에디터",
       "image": "assets/img/char-instinct.webp",
-      "status": "검수 완료 · 업로드 예외 0건 · 재생 검증 227/227 · 55차 30/30편 완결 · 56차 7/30편 진행",
+      "status": "검수 완료 · 업로드 예외 0건 · 재생 검증 237/237 · 56차 17/30편 진행",
       "status_tone": "green",
       "tag": "완성본을 업로드하기 전에 사실관계, 표현 강도, 채널 규칙, 저작권·2차 변형 기준까지 최종 1회 확인하는 에디터입니다.",
       "stats": [
@@ -649,10 +673,16 @@
       ],
       "items": [
         {
-          "title": "골프카트 EP.663~671 재생 확인 · 55차 30/30편 완결 · 56차 7/30편 진행",
-          "meta": "12/30 · playabilityStatus OK 9/9 · 실제 재생 9/9(9:16) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 · 공개 표기 EP.669·671만 0:08 · 충족 0편 / 미달 9편) · loop=true · 예외 0편 · 해시태그 5개 세트 확인 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715' · 채널 동영상 704개 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존",
+          "title": "골프카트 EP.672~681 재생 확인 · 56차 17/30편 진행",
+          "meta": "12/30 · playabilityStatus OK 10/10 · 실제 재생 10/10(9:16) · 실측 8.421~9.541초(EP.676·679 9.541초·EP.678·680 9.121초·EP.677 8.801초·EP.672 8.681초·EP.673 8.641초·EP.675 8.501초·EP.674·681 8.421초 · 공개 표기 EP.674·681만 0:08 · 충족 0편 / 미달 10편) · loop=true · 예외 0편 · 해시태그 5개 세트 확인 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · EP.677 처리 지연 후 초안 저장→재진입 정상 게시 · 채널 동영상 714개 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.663~671 재생 확인 · 55차 30/30편 완결 · 56차 7/30편 진행",
+          "meta": "12/30 · playabilityStatus OK 9/9 · 실제 재생 9/9(9:16) · 실측 8.361~9.421초(EP.666 9.421초·EP.667 9.281초·EP.663·664·665 8.801초·EP.668·670 8.641초·EP.671 8.421초·EP.669 8.361초 · 공개 표기 EP.669·671만 0:08 · 충족 0편 / 미달 9편) · loop=true · 예외 0편 · 해시태그 5개 세트 확인 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715' · 채널 동영상 704개 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.654~662 재생 확인 유지 · 55차 4회차",
@@ -673,8 +703,8 @@
           "tone": "green"
         },
         {
-          "title": "다음: 12/30 21:30 회차 EP.672~681 예정 · 56차 7/30편 진행",
-          "meta": "56차 7/30편 진행(EP.665~671 공개, 잔여 23편 EP.672~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 보존 · 12/30 20:18~21:10 추가 회차에서 EP.663~671 9편 공개 · 12/30 21:30 회차에서 EP.672~681 10편 예정 · 공개분부터 재생 확인 · 오늘 누적 공개 31편",
+          "title": "다음: 12/31 09:00 회차 EP.682~691 예정 · 56차 17/30편 진행",
+          "meta": "56차 17/30편 진행(EP.665~681 공개, 잔여 13편 EP.682~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 보존 · 12/30 21:30 회차에서 EP.672~681 10편 공개 · 12/31 09:00 회차에서 EP.682~691 10편 예정 · 공개분부터 재생 확인 · 오늘 누적 공개 41편",
           "badge": "진행 중",
           "tone": "gold"
         },
@@ -756,8 +786,24 @@
   ],
   "queue": [
     {
-      "id": "ep663-671",
+      "id": "ep672-681",
       "priority": 1,
+      "title": "EP.672~681 10편 공개 완료 (56차 배치 2회차 · 56차 17/30편 진행 · 12/30 21:30 회차)",
+      "kind": "쇼츠 · 원포인트 스윙",
+      "channel": "골프카트",
+      "stage": "공개 완료",
+      "stage_key": "published",
+      "progress": 100,
+      "due": "2026-12-30T21:46:09+09:00",
+      "due_label": "12/30 21:46:09~22:34:13 공개 · 채널 동영상 714개",
+      "note": "56차 배치 2회차(EP.672~681 10편) · 12/30 21:30 공개 회차 → 실제 21:46:09~22:34:13 공개 · 9:16 세로 여자 프로 원포인트 스윙 · 56차 17/30편 진행(EP.665~681) · 55차 30/30편 완결(EP.635~664) 유지 · 길이: 충족 0편 / 미달 10편 — EP.676·679 9.541초 · EP.678·680 9.121초 · EP.677 8.801초 · EP.672 8.681초 · EP.673 8.641초 · EP.675 8.501초 · EP.674·681 8.421초(공개 표기 EP.674·681만 0:08·lengthSeconds 8, EP.676·679 0:10·lengthSeconds 10, 나머지 6편 0:09·lengthSeconds 9) · oEmbed 200·채널 귀속(UC0irykh4-AC9fSDAMyrcWAQ)·제목 일치·playabilityStatus OK(데스크톱 UA)·isUnlisted/isPrivate/isLiveContent false·249개국·isFamilySafe true · 채널 Shorts 최상단 노출(EP.681→680→…→672→671→…) · 실제 재생 10/10(9:16 · loop=true) · 재생 불가 0편 · EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시(공개 페이지 22:16:15 공개·재생 OK, 브라우저 첫 로드 정지→새로고침 후 정상 재생) · 중복 ID 0건(377개 ID 대조) · 채널 누적 714편(704+10)·구독자 65명·조회수 221,120회(4회 연속 동일) · 업로드 설정: 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리(공개 microformat Sports) · 자동 챕터·AI 표기·유료 프로모션·저작권·시청자층 등 스튜디오 설정은 공개 페이지로 확인 불가(미확인) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 오늘 누적 공개 41편 · 다음 12/31 09:00 회차 EP.682~691 예정",
+      "owner": "윈터",
+      "action_label": "공개 링크 문구 복사",
+      "action_text": "윈터, 12/30 21:30 회차 EP.672~681 10편 공개 확인했습니다.\n· EP.672 https://youtube.com/shorts/qPvmmbOwFRQ (21:46:09 · 0:09 · 실측 8.681초)\n· EP.673 https://youtube.com/shorts/K36MjGNMwpY (21:51:28 · 0:09 · 실측 8.641초)\n· EP.674 https://youtube.com/shorts/50S5v49ccJM (21:56:05 · 0:08 · 실측 8.421초)\n· EP.675 https://youtube.com/shorts/EO8ruF-rXJM (22:00:33 · 0:09 · 실측 8.501초)\n· EP.676 https://youtube.com/shorts/X536lqopPgQ (22:05:45 · 0:10 · 실측 9.541초)\n· EP.677 https://youtube.com/shorts/c6nEp1msEQ0 (22:16:15 · 0:09 · 실측 8.801초)\n· EP.678 https://youtube.com/shorts/iSBQvoRvkeU (22:20:45 · 0:09 · 실측 9.121초)\n· EP.679 https://youtube.com/shorts/Fu4-O_KSMI4 (22:25:21 · 0:10 · 실측 9.541초)\n· EP.680 https://youtube.com/shorts/_aFSOpyRS3E (22:29:49 · 0:09 · 실측 9.121초)\n· EP.681 https://youtube.com/shorts/VMdO6dy83mo (22:34:13 · 0:08 · 실측 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(9:16)·채널 페이지 동영상 714개(704+10)·구독자 65명·조회수 221,120회 확인. 56차 배치 2회차 EP.672~681 10편입니다(56차 17/30편 진행 · 55차 30/30편 완결 유지). 해시태그 5개 세트·하단 태그 92개(492/500자)·카테고리 Sports 확인됐고, 길이는 충족 0편 / 미달 10편(8.421~9.541초)이었습니다. 확인 프레임 기준 10편 모두 도입부 영문 핸들 오버레이와 노란 제목 자막이 보였고, GolfCart 로고는 7편(EP.672·676·677·678·679·680·681)에서 확인됐습니다. EP.674·675·677·679·680·681은 원본 측 외국어 문구·이름·워터마크(EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv'·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고)가 확인 프레임에 함께 보였습니다. 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645는 비공개 보존 확인했습니다. upload_data.md에 기록하고 대시보드 v1.2.77로 반영했습니다.\n내일 12/31 09:00 회차에서 EP.682~691 10편 진행 부탁드립니다."
+    },
+    {
+      "id": "ep663-671",
+      "priority": 2,
       "title": "EP.663~671 9편 공개 완료 (55차 5회차 마무리 + 56차 1회차 · 55차 30/30편 완결 · 56차 7/30편 진행 · 12/30 20:18~21:10 추가 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -773,7 +819,7 @@
     },
     {
       "id": "ep654-662",
-      "priority": 2,
+      "priority": 3,
       "title": "EP.654~662 9편 공개 완료 (55차 배치 4회차 · 55차 28/30편 진행 · 12/30 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -789,7 +835,7 @@
     },
     {
       "id": "ep644-653",
-      "priority": 3,
+      "priority": 4,
       "title": "EP.644~653 10편 공개 완료 (55차 배치 3회차 · 55차 19/30편 진행 · 12/30 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -805,7 +851,7 @@
     },
     {
       "id": "ep641-643",
-      "priority": 4,
+      "priority": 5,
       "title": "EP.641~643 3편 공개 완료 (55차 배치 2회차 · 55차 9/30편 진행 · 12/30 09:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -821,7 +867,7 @@
     },
     {
       "id": "ep631-640",
-      "priority": 5,
+      "priority": 6,
       "title": "EP.631~640 10편 공개 완료 (54차 배치 4회차 잔여 + 55차 배치 1회차 · 54차 28/30편 마감 · 55차 6/30편 · 12/29 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -837,7 +883,7 @@
     },
     {
       "id": "ep628-629",
-      "priority": 6,
+      "priority": 7,
       "title": "EP.628~629 2편 공개 완료 (54차 배치 4회차 · 54차 24/30편 진행 · 12/29 09:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -853,7 +899,7 @@
     },
     {
       "id": "ep626-627",
-      "priority": 7,
+      "priority": 8,
       "title": "EP.626~627 2편 공개 완료 (54차 배치 3회차 · 54차 22/30편 진행 · 12/28 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -869,7 +915,7 @@
     },
     {
       "id": "ep616-625",
-      "priority": 8,
+      "priority": 9,
       "title": "EP.616~625 10편 공개 완료 (54차 배치 2회차 · 54차 20/30편 진행 · 12/28 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -885,7 +931,7 @@
     },
     {
       "id": "ep606-615",
-      "priority": 9,
+      "priority": 10,
       "title": "EP.606~615 10편 공개 완료 (54차 배치 1회차 · 54차 10/30편 진행 · 12/27 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -901,7 +947,7 @@
     },
     {
       "id": "ep604",
-      "priority": 10,
+      "priority": 11,
       "title": "EP.604 1편 공개 완료 (53차 배치 7회차 · 53차 30/30편 완결 · 12/26 14:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -917,7 +963,7 @@
     },
     {
       "id": "ep594-603",
-      "priority": 11,
+      "priority": 12,
       "title": "EP.594~603 10편 공개 완료 (53차 배치 6회차 · 12/25 21:30 회차 · 53차 29/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -933,7 +979,7 @@
     },
     {
       "id": "ep584-593",
-      "priority": 12,
+      "priority": 13,
       "title": "EP.584~593 10편 공개 완료 (53차 배치 5회차 · 회당 10편 상향 첫 회차 · 12/25 19:00 회차 · 53차 19/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -949,7 +995,7 @@
     },
     {
       "id": "ep579-583",
-      "priority": 13,
+      "priority": 14,
       "title": "EP.579~583 5편 공개 완료 (53차 배치 4회차 · 12/25 16:30 회차 · 53차 9/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -965,7 +1011,7 @@
     },
     {
       "id": "ep578",
-      "priority": 14,
+      "priority": 15,
       "title": "EP.578 1편 공개 완료 (53차 배치 3회차 · 12/25 14:00 회차 · 53차 4/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -981,7 +1027,7 @@
     },
     {
       "id": "ep577",
-      "priority": 15,
+      "priority": 16,
       "title": "EP.577 1편 공개 완료 (53차 배치 2회차 · 12/25 09:07 회차 · 53차 3/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -997,7 +1043,7 @@
     },
     {
       "id": "ep575-576",
-      "priority": 16,
+      "priority": 17,
       "title": "EP.575~576 2편 공개 완료 (53차 배치 1회차 · 12/24 14:17·14:27 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1013,7 +1059,7 @@
     },
     {
       "id": "ep574",
-      "priority": 17,
+      "priority": 18,
       "title": "EP.574 1편 공개 완료 (52차 배치 7회차 · 52차 30/30편 완결 · 12/24 10:26 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1028,24 +1074,24 @@
       "action_text": "윈터, 12/24 10:26 회차 EP.574 1편 공개 확인했습니다(52차 30/30편 완결·채널 누적 609편 → 611편 시점). 하단 태그(keywords) 92개·492자는 공개 페이지 재조회로 확인했습니다. 유료 프로모션 '아니요'는 스튜디오 전용이라 미확인입니다."
     },
     {
-      "id": "ep672-681-progress",
-      "priority": 18,
-      "title": "골프카트 56차 EP.672~681 진행 대기 (12/30 21:30 회차 예정 · 56차 7/30편 진행)",
+      "id": "ep682-691-progress",
+      "priority": 19,
+      "title": "골프카트 56차 EP.682~691 진행 대기 (12/31 09:00 회차 예정 · 56차 17/30편 진행)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
       "stage": "회차 대기",
       "stage_key": "working",
       "progress": 0,
-      "due": "2026-12-30T21:30:00+09:00",
-      "due_label": "12/30 21:30 회차 예정 · EP.672~681 10편 · 56차 잔여 23편",
-      "note": "50차 28/28편(EP.487~514) 완료 · 51차 30/30편 완결(EP.515~544) · 52차 30/30편 완결(EP.545~574) · 53차 30/30편 완결(EP.575~604) · 54차 28/30편 마감(EP.606~634 중 EP.605·EP.630 제외) · 55차 30/30편 완결(EP.635~664) · 56차 7/30편 진행(EP.665~671 공개, 잔여 23편 EP.672~694) · 12/30 공개 31편(골프카트 31 + 내보험 0) · 12/29 최종 공개 12편은 이력 유지 · 오늘 09:00 회차: EP.641~643 3편 공개 · 16:30 회차: EP.644~653 10편 공개 · 19:00 회차: EP.654~662 9편 공개 · 20:18~21:10 추가 회차: EP.663~671 9편 공개(20:30:30~21:10:47 · 700편 돌파 · 누적 704편) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · 다음 회차(12/30 21:30 예정) EP.672~681 10편 진행 → 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS), 공개 21/40편 유지 · 업로드 대기 19편(EP.22~40) + 긴급 #134",
+      "due": "2026-12-31T09:00:00+09:00",
+      "due_label": "12/31 09:00 회차 예정 · EP.682~691 10편 · 56차 잔여 13편",
+      "note": "50차 28/28편(EP.487~514) 완료 · 51차 30/30편 완결(EP.515~544) · 52차 30/30편 완결(EP.545~574) · 53차 30/30편 완결(EP.575~604) · 54차 28/30편 마감(EP.606~634 중 EP.605·EP.630 제외) · 55차 30/30편 완결(EP.635~664) · 56차 17/30편 진행(EP.665~681 공개, 잔여 13편 EP.682~694) · 12/30 공개 41편(골프카트 41 + 내보험 0) · 12/29 최종 공개 12편은 이력 유지 · 오늘 09:00 회차: EP.641~643 3편 공개 · 16:30 회차: EP.644~653 10편 공개 · 19:00 회차: EP.654~662 9편 공개 · 20:18~21:10 추가 회차: EP.663~671 9편 공개(20:30:30~21:10:47) · 21:30 회차: EP.672~681 10편 공개(21:46:09~22:34:13 · 누적 714편) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · 다음 회차(12/31 09:00 예정) EP.682~691 10편 진행 → 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS), 공개 21/40편 유지 · 업로드 대기 19편(EP.22~40) + 긴급 #134",
       "owner": "윈터",
       "action_label": "진행 안내 문구 복사",
-      "action_text": "윈터, 12/30 추가 회차 EP.663~671 9편 확인했습니다(55차 30/30편 완결 · 56차 7/30편 진행 · 채널 누적 704편 · 12/30 공개 31편 · 재생 검증 227/227). 길이는 충족 0편 / 미달 9편(8.361~9.421초)이었습니다. 확인 프레임 기준 9편 모두 도입부 영문 핸들 오버레이·노란 제목 자막·GolfCart 로고가 보였고, EP.668은 원본 Instagram 프로필 태그 'hirutami715'가 함께 보였습니다. 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인했습니다. 21:30 회차에서 EP.672~681(56차 잔여 23편 EP.672~694) 이어 올리시면 회차마다 검증·기록하고 대시보드에 반영하겠습니다. 내보험사용법은 공개 21/40편 유지(대기 19편 + 긴급 #134)로 보고 있습니다."
+      "action_text": "윈터, 12/30 21:30 회차 EP.672~681 10편 확인했습니다(56차 17/30편 진행 · 채널 누적 714편 · 12/30 공개 41편 · 재생 검증 237/237). 길이는 충족 0편 / 미달 10편(8.421~9.541초)이었습니다. 확인 프레임 기준 10편 모두 도입부 영문 핸들 오버레이·노란 제목 자막이 보였고, GolfCart 로고는 7편(EP.672·676·677·678·679·680·681)에서 확인됐습니다. EP.677은 처리 지연 후 초안 저장→재진입 정상 게시를 확인했습니다. 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인했습니다. 12/31 09:00 회차에서 EP.682~691(56차 잔여 13편 EP.682~694) 이어 올리시면 회차마다 검증·기록하고 대시보드에 반영하겠습니다. 내보험사용법은 공개 21/40편 유지(대기 19편 + 긴급 #134)로 보고 있습니다."
     },
     {
       "id": "ep569-573",
-      "priority": 19,
+      "priority": 20,
       "title": "EP.569~573 5편 공개 완료 (52차 배치 6회차 · 12/23 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1061,7 +1107,7 @@
     },
     {
       "id": "ep564-568",
-      "priority": 20,
+      "priority": 21,
       "title": "EP.564~568 5편 공개 완료 (52차 배치 5회차 · 12/23 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1077,7 +1123,7 @@
     },
     {
       "id": "ep563",
-      "priority": 21,
+      "priority": 22,
       "title": "EP.563 1편 공개 완료 (52차 배치 4회차 · 12/23 09:00 회차 · EP.564 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1093,7 +1139,7 @@
     },
     {
       "id": "ep559-562",
-      "priority": 22,
+      "priority": 23,
       "title": "EP.559~562 4편 공개 완료 (52차 배치 3회차 · 12/22 21:30 분산 회차 · EP.563 초안)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1109,7 +1155,7 @@
     },
     {
       "id": "ep554-558",
-      "priority": 23,
+      "priority": 24,
       "title": "EP.554~558 5편 공개 완료 (52차 배치 2회차 · 12/22 19:00 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1125,7 +1171,7 @@
     },
     {
       "id": "ep549-553",
-      "priority": 24,
+      "priority": 25,
       "title": "EP.549~553 5편 공개 완료 (52차 배치 1회차 · 12/22 16:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1141,7 +1187,7 @@
     },
     {
       "id": "ep544-548",
-      "priority": 25,
+      "priority": 26,
       "title": "EP.544~548 5편 공개 완료 (51차 배치 9회차 → 51차 30/30편 완결 + 52차 시작 · 12/21 21:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1157,7 +1203,7 @@
     },
     {
       "id": "ep538",
-      "priority": 26,
+      "priority": 27,
       "title": "EP.538 1편 공개 완료 (51차 배치 7회차 · 12/21 14:00 분산 회차 · EP.539부터 전송 지연으로 조기 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1173,7 +1219,7 @@
     },
     {
       "id": "insurance-day7",
-      "priority": 27,
+      "priority": 28,
       "title": "내보험사용법 경제용어 7일차 3편 공개 완료 (이슈 #122 · 누적 21/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1189,7 +1235,7 @@
     },
     {
       "id": "ep533-537",
-      "priority": 28,
+      "priority": 29,
       "title": "EP.533~537 5편 전편 공개 완료 (51차 배치 6회차 · 12/20 21:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1205,7 +1251,7 @@
     },
     {
       "id": "ep522",
-      "priority": 29,
+      "priority": 30,
       "title": "EP.522 1편 전편 공개 완료 (51차 배치 3회차 · 12/20 오전 회차 · EP.523부터 전송 지연으로 조기 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1221,7 +1267,7 @@
     },
     {
       "id": "ep517-521",
-      "priority": 30,
+      "priority": 31,
       "title": "EP.517~521 5편 전편 공개 완료 (51차 배치 2회차 · 오늘 21:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1237,7 +1283,7 @@
     },
     {
       "id": "insurance-day6",
-      "priority": 31,
+      "priority": 32,
       "title": "내보험사용법 경제용어 6일차 3편 공개 완료 (이슈 #119 · 누적 18/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1253,7 +1299,7 @@
     },
     {
       "id": "ep512-516",
-      "priority": 32,
+      "priority": 33,
       "title": "EP.512~516 5편 전편 공개 완료 (50차 6회차 EP.512~514로 50차 완결 + 51차 시작 EP.515~516)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1269,7 +1315,7 @@
     },
     {
       "id": "ep507-511",
-      "priority": 33,
+      "priority": 34,
       "title": "EP.507~511 5편 전편 공개 완료 (50차 5회차 · 16:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1285,7 +1331,7 @@
     },
     {
       "id": "ep502-506",
-      "priority": 34,
+      "priority": 35,
       "title": "EP.502~506 5편 전편 공개 완료 (50차 4회차 · 14:00 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1301,7 +1347,7 @@
     },
     {
       "id": "ep497-501",
-      "priority": 35,
+      "priority": 36,
       "title": "EP.497~501 5편 전편 공개 완료 (50차 3회차 · 오늘 마감)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1317,7 +1363,7 @@
     },
     {
       "id": "insurance-day5",
-      "priority": 36,
+      "priority": 37,
       "title": "내보험사용법 경제용어 5일차 3편 공개 완료 (이슈 #116 · 누적 15/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1333,7 +1379,7 @@
     },
     {
       "id": "ep492-496",
-      "priority": 37,
+      "priority": 38,
       "title": "EP.492~496 5편 전편 공개 완료 (50차 2회차 · 해시태그 5개·태그 492/500자 적용)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1349,7 +1395,7 @@
     },
     {
       "id": "ep487-491",
-      "priority": 38,
+      "priority": 39,
       "title": "EP.487~491 5편 전편 공개 완료 (50차 1회차 · 한도 해제 후 첫 5편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1365,7 +1411,7 @@
     },
     {
       "id": "insurance-day4",
-      "priority": 39,
+      "priority": 40,
       "title": "내보험사용법 경제용어 4일차 3편 공개 완료 (EP.10~12 · 이슈 #113)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1381,7 +1427,7 @@
     },
     {
       "id": "ep455-484",
-      "priority": 40,
+      "priority": 41,
       "title": "EP.455~484 30편 전편 공개 완료 (48차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1397,7 +1443,7 @@
     },
     {
       "id": "insurance-day3",
-      "priority": 41,
+      "priority": 42,
       "title": "내보험사용법 경제용어 3일차 3편 공개 완료 (이슈 #112)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1413,7 +1459,7 @@
     },
     {
       "id": "ep425-454",
-      "priority": 42,
+      "priority": 43,
       "title": "EP.425~454 30편 전편 공개 완료 (47차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1429,7 +1475,7 @@
     },
     {
       "id": "ep395-424",
-      "priority": 43,
+      "priority": 44,
       "title": "EP.395~424 30편 전편 공개 완료 (46차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1445,7 +1491,7 @@
     },
     {
       "id": "insurance-day2-3",
-      "priority": 44,
+      "priority": 45,
       "title": "내보험사용법 경제용어 2일차 3편 공개 완료 (이슈 #109)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1461,7 +1507,7 @@
     },
     {
       "id": "insurance-day1-3",
-      "priority": 45,
+      "priority": 46,
       "title": "내보험사용법 경제용어 1일차 3편 공개 완료 (이슈 #106)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1477,7 +1523,7 @@
     },
     {
       "id": "golf-45-user5",
-      "priority": 46,
+      "priority": 47,
       "title": "골프카트 대표님 첨부 5편 공개 완료 (45차)",
       "kind": "쇼츠 · 산악 코스 생존법·바람 읽기",
       "channel": "골프카트",
@@ -1493,7 +1539,7 @@
     },
     {
       "id": "ep365-394",
-      "priority": 47,
+      "priority": 48,
       "title": "EP.365~394 30편 전편 공개 완료 (44차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1509,7 +1555,7 @@
     },
     {
       "id": "ep335-364",
-      "priority": 48,
+      "priority": 49,
       "title": "EP.335~364 30편 전편 공개 완료 (43차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1525,7 +1571,7 @@
     },
     {
       "id": "ep305-334",
-      "priority": 49,
+      "priority": 50,
       "title": "EP.305~334 30편 전편 공개 완료 (42차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1541,7 +1587,7 @@
     },
     {
       "id": "ep245-304",
-      "priority": 50,
+      "priority": 51,
       "title": "EP.245~304 60편 전편 공개 완료 (41차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1557,7 +1603,7 @@
     },
     {
       "id": "ep215-244",
-      "priority": 51,
+      "priority": 52,
       "title": "EP.215~244 30편 공개 완료",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1573,7 +1619,7 @@
     },
     {
       "id": "ep185-214",
-      "priority": 52,
+      "priority": 53,
       "title": "EP.185~214 30편 공개 완료",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1590,19 +1636,23 @@
   ],
   "upload_plan": {
     "title": "12/30 업로드 현황",
-    "channel": "골프 31편+내보험 0편 · 누적 골프 704·내보험 공개 21/40(40/40 제작·검수 완료)",
+    "channel": "골프 41편+내보험 0편 · 누적 골프 714·내보험 공개 21/40(40/40 제작·검수 완료)",
     "steps": [
       {
+        "time": "골프카트 56차 2회차",
+        "label": "EP.672~681 10편 공개 (21:46:09~22:34:13 · 0:08~0:10 · 실측 8.421~9.541초, 충족 0편 / 미달 10편 · 재생 OK 10/10(9:16 · loop=true) · 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 채널 동영상 714개·구독자 65명·조회수 221,120회 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf), GolfCart 로고 7편(EP.672·676·677·678·679·680·681), EP.674·675·677·679·680·681 원본 외국어·이름·워터마크 · EP.677 처리 지연 후 초안 저장→재진입 정상 게시 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지) — 56차 17/30편 진행"
+      },
+      {
+        "time": "골프카트 56차 2회차 경위",
+        "label": "12/30 21:30 공개 회차(21:41~22:34 진행, 실제 21:46:09~22:34:13 공개 · 메인 계정 측 스튜디오 직접 게시): EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시(유료 프로모션 재선택 확인) · 56차(EP.665~694) 17/30편 진행 · 55차(EP.635~664) 30/30편 완결 유지 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 오늘 누적 공개 41편 · 내일 12/31 09:00 회차 EP.682~691 예정"
+      },
+      {
         "time": "골프카트 55차 5회차 마무리·56차 1회차",
-        "label": "EP.663~671 9편 공개 (20:30:30~21:10:47 · 0:08~0:09 · 실측 8.361~9.421초, 충족 0편 / 미달 9편 · 재생 OK 9/9(9:16 · loop=true) · 해시태그 5개 세트 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 채널 동영상 704개(700편 돌파)·구독자 65명·조회수 221,120회 · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고, EP.668 원본 Instagram 프로필 태그 'hirutami715' · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지) — 55차 30/30편 완결 · 56차 7/30편 진행"
+        "label": "EP.663~671 9편 공개 유지 (20:30:30~21:10:47 · 실측 8.361~9.421초, 충족 0편 / 미달 9편 · 채널 동영상 704개 시점 · 55차 30/30편 완결 · 56차 1회차)"
       },
       {
-        "time": "골프카트 추가 회차 경위",
-        "label": "12/30 20:18~21:10 장재혁 님 직접 지시 추가 공개 회차(메인 계정 측 스튜디오 직접 게시): EP.662(jfvbc2NWl80, 20:24:56)는 직전 v1.2.75 반영분, 신규 EP.663~671 9편이 이번 반영분 · 55차(EP.635~664) 30/30편 완결 · 56차(EP.665~694) 7/30편 진행 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 오늘 누적 공개 31편"
-      },
-      {
-        "time": "다음 회차 (12/30 21:30 예정)",
-        "label": "골프카트 EP.672~681 10편 예정 (56차 잔여 23편 EP.672~694 · 회당 10편×하루 6회 루틴)"
+        "time": "다음 회차 (12/31 09:00 예정)",
+        "label": "골프카트 EP.682~691 10편 예정 (56차 잔여 13편 EP.682~694 · 회당 10편×하루 6회 루틴)"
       },
       {
         "time": "골프카트 55차 2회차",
@@ -1690,10 +1740,10 @@
       },
       {
         "time": "합계",
-        "label": "12/30 공개 31편(골프 31 + 내보험 0) · 12/29 최종 공개 12편은 이력 유지 · 골프카트 누적 704편(700편 돌파) · 내보험 공개 21/40편·40/40편 제작·검수 완료 · 54차 28/30편 마감(EP.605·EP.630 제외) · 55차 30/30편 완결 · 56차 7/30편 진행 · 재생 검증 227/227"
+        "label": "12/30 공개 41편(골프 41 + 내보험 0) · 12/29 최종 공개 12편은 이력 유지 · 골프카트 누적 714편 · 내보험 공개 21/40편·40/40편 제작·검수 완료 · 54차 28/30편 마감(EP.605·EP.630 제외) · 55차 30/30편 완결 · 56차 17/30편 진행 · 재생 검증 237/237"
       }
     ],
-    "note": "골프카트 EP.663~671 9편 oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 9/9(실측 8.361~9.421초 · 9:16 · loop=true) · 10~13초 기준 충족 0편·미달 9편(EP.669·671 0:08·lengthSeconds 8, 나머지 7편 0:09·lengthSeconds 9) · isUnlisted/isPrivate/isLiveContent false · 249개국·isFamilySafe true · 채널 페이지 동영상 704개(695+9, 700편 돌파)·구독자 65명·조회수 221,120회 · 중복 ID 0건(368개 ID 대조) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자·카테고리 Sports 확인 · 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고 · EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이 · EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장) · 스튜디오 전용 설정(저작권·자동 챕터·AI 변경된 콘텐츠 표기·유료 프로모션·시청자층)은 공개 페이지로 확인 불가(미확인) · 55차 배치 5회차 마무리(EP.663~664)+56차 배치 1회차(EP.665~671) → 55차 30/30편 완결(EP.635~664)·56차 7/30편 진행·54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 오늘 누적 공개 31편 · 다음 회차(12/30 21:30 예정) EP.672~681 10편(56차 잔여 23편 EP.672~694) · 내보험사용법 공개 21/40편 유지·40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명) · 재생 불가·처리 정체 0편 · 재생 검증 227/227(골프 215 + 내보험 12)"
+    "note": "골프카트 EP.672~681 10편 oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(실측 8.421~9.541초 · 9:16 · loop=true) · 10~13초 기준 충족 0편·미달 10편(EP.674·681 0:08·lengthSeconds 8, EP.676·679 0:10·lengthSeconds 10, 나머지 6편 0:09·lengthSeconds 9) · isUnlisted/isPrivate/isLiveContent false · 249개국·isFamilySafe true · 채널 페이지 동영상 714개(704+10)·구독자 65명·조회수 221,120회(4회 연속 동일) · 중복 ID 0건(377개 ID 대조) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자·카테고리 Sports 확인 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고 · EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시(공개 페이지 22:16:15 공개·재생 OK, 브라우저 첫 로드 정지→새로고침 후 정상 재생) · 스튜디오 전용 설정(저작권·자동 챕터·AI 변경된 콘텐츠 표기·유료 프로모션·시청자층)은 공개 페이지로 확인 불가(미확인) · 56차 배치 2회차(EP.672~681) → 56차 17/30편 진행(EP.665~681)·55차 30/30편 완결(EP.635~664) 유지·54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 오늘 누적 공개 41편 · 다음 회차(12/31 09:00 예정) EP.682~691 10편(56차 잔여 13편 EP.682~694) · 내보험사용법 공개 21/40편 유지·40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명) · 재생 불가·처리 정체 0편 · 재생 검증 237/237(골프 225 + 내보험 12)"
   },
   "decisions": [],
   "schedule": [
@@ -1822,9 +1872,9 @@
   "shortcuts": [
     {
       "label": "골프카트",
-      "sub": "누적 704편 (12/30 공개 31편 · 50차 28/28편 완료 · 51차 30/30편 완결 · 52차 30/30편 완결 · 53차 30/30편 완결 · 54차 28/30편 마감 · 55차 30/30편 완결 · 56차 7/30편 진행)",
+      "sub": "누적 714편 (12/30 공개 41편 · 50차 28/28편 완료 · 51차 30/30편 완결 · 52차 30/30편 완결 · 53차 30/30편 완결 · 54차 28/30편 마감 · 55차 30/30편 완결 · 56차 17/30편 진행)",
       "icon": "🎬",
-      "href": "https://youtube.com/shorts/hcK5thwij5U",
+      "href": "https://youtube.com/shorts/VMdO6dy83mo",
       "external": true
     },
     {
@@ -1865,7 +1915,7 @@
   ],
   "notes": {
     "disclosure": "공개 브랜드·채널·작업 상태만 담았습니다. 전화번호·이메일 원문·주소·계좌는 넣지 않습니다.",
-    "source": "2026-12-30 21:15~21:30 KST 확인(골프카트 EP.663~671 20:30:30~21:10:47 KST 공개, oEmbed 200 9/9·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA)·isUnlisted/isPrivate/isLiveContent false·lengthSeconds EP.663~668·670 9·EP.669·671 8·실제 재생 9/9(8.361~9.421초 · 9:16 · loop=true), 지역 249개국·isFamilySafe true, 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자, 카테고리 microformat Sports, 확인 프레임: 9편 노란 제목 자막 + 9편 도입부 영문 핸들 오버레이(EP.663 @chaewoo_golf·664 @kwang_golf_·665 @1_rikako·666 @callawaygolf·667 @golfplusth·668 @footjoy.japan·669 @cdahyunlee·670 @ryan.broderick.pga·671 @womensgolfday), 9편 모두 GolfCart 로고, EP.668 원본 Instagram 프로필 태그 'hirutami715'(Minami Hiruta) 오버레이, EP.667 골프백 'QUANTUM'·EP.670 티 마커 'CME Group'(원본 현장), 설명란 184~217자·출처 instagram/@chaewoo_golf·@kwang_golf_·@1_rikako·@callawaygolf·@golfplusth·@footjoy.japan·@cdahyunlee·@ryan.broderick.pga·@womensgolfday, 골프카트 채널 동영상 704개(700편 돌파)·구독자 65명·조회수 221,120회(평문 HTTP about 200·브라우저 about 다이얼로그 일치, 가입일 2026. 11. 30.), 55차 배치 5회차 마무리 + 56차 배치 1회차(EP.663~671 9편) → 55차 30/30편 완결(EP.635~664)·56차 7/30편 진행·54차 28/30편 마감(EP.605·EP.630 제외) 유지·12/30 공개 31편(골프 31 + 내보험 0)·오늘 누적 공개 31편 · 12/30 20:18~21:10 장재혁 님 직접 지시 추가 공개 회차(EP.662는 직전 v1.2.75 반영) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 다음 회차 12/30 21:30 예정 EP.672~681 10편(56차 잔여 23편 EP.672~694) · 내보험사용법 12/26 12:28 EP.40 v2(이슈 #142) 2차 PASS → 40/40편 제작·검수 완료(공개 21/40편 유지·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명·조회수 11,077회, 12/20 22:51 확인) · 12/29 최종 공개 12편은 이력 유지·재생 검증 227/227 · 12/29 v1.2.69에서 배경·6인 착장을 북촌 윈터 테라코타 아틀리에 & 에메랄드·크림 이어엔드 살롱으로 교체(여성 5인 치마·원피스: 설윤 에메랄드 그린 벨벳 테일러드 재킷·크림 새틴 미디 머메이드 스커트·블랙 스틸레토 힐, 카리나 샴페인 골드 홀터넥 슬림 니트·다크 브라운 레더 롱 슬릿 스커트·골드 스트랩 힐, 윈터 레몬 크림 케이블 크롭 가디건·체크 플리츠 미니 스커트·화이트 삭스·브라운 로퍼, 안유진 네이비 트위드 재킷·아이보리 주름 미디 스커트·얇은 골드 안경·블랙 펌프스, 미연 로즈 베이지 앙고라 니트 미니 플레어 원피스·진주 리본 헤어핀·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 더블 브레스티드 캐시미어 수트·크림 실크 셔츠(노타이)·브라운 더비 슈즈), v1.2.70·v1.2.71은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.72에서 배경·6인 착장을 반포 한강뷰 글래스 파빌리온 & 실버·버건디 이어엔드 라운지로 교체(여성 5인 치마·원피스: 설윤 아이보리 크롭 트위드 재킷·실버 새틴 미디 스커트·실버 스트랩 힐, 카리나 딥 버건디 랩 미니 원피스·시어 블랙 타이츠·블랙 앵클부츠, 윈터 더스티 로즈 니트 가디건·화이트 플리츠 미디 스커트·화이트 삭스·베이지 로퍼, 안유진 네이비 더블 테일러드 재킷·체크 A라인 미니 스커트·블랙 롱부츠·얇은 골드 안경, 미연 샴페인 핑크 펄 트위드 크롭 재킷·미니 스커트 셋업·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 그레이 더블브레스트 울 코트·버건디 캐시미어 터틀넥·블랙 슬랙스) · 12/30 v1.2.73은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.74는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.75는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.76은 배경·의상·레이아웃 무변경, 운영 수치만 갱신",
-    "next_update": "GitHub 이슈는 페이지에서 3분마다 자동 갱신됩니다. 골프카트 12/30 20:18~21:10 추가 회차 EP.663~671 9편이 공개돼 55차(EP.635~664)가 30/30편 완결되고 56차(EP.665~694)가 7/30편 진행이 됐습니다(EP.663~671 20:30:30~21:10:47 · 채널 동영상 704개(700편 돌파)·구독자 65명·조회수 221,120회). 실측 길이는 8.361~9.421초로 충족 0편 / 미달 9편입니다. 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)은 비공개 보존입니다. 오늘 누적 공개 31편입니다. 다음 12/30 21:30 회차에서 EP.672~681 10편 예정입니다(56차 잔여 23편 EP.672~694). 내보험사용법은 40/40편 제작·검수가 완료됐고 공개는 21/40편 유지(업로드 대기 19편 EP.22~40 + 긴급 #134)입니다."
+    "source": "2026-12-30 22:39~22:46 KST 확인(골프카트 EP.672~681 21:46:09~22:34:13 KST 공개, oEmbed 200 10/10·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA)·isUnlisted/isPrivate/isLiveContent false·lengthSeconds EP.672·673·675·677·678·680 9·EP.674·681 8·EP.676·679 10·실제 재생 10/10(8.421~9.541초 · 9:16 · loop=true), 지역 249개국·isFamilySafe true, 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)·하단 태그(keywords) 92개·492/500자, 카테고리 microformat Sports, 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.672 @ginaadityya·673 @suimi_3776·674 @pettygolf·675 @malama_sty·676 @lpga_korea·677 @_golferman_·678 @sayu_pinscher·679 @jlpga_stepuptour·680 @mygolfjourneytv·681 @mooki.golf) · GolfCart 로고 EP.672·676·677·678·679·680·681 7편(EP.673·674·675 확인 프레임에 없음) · 원본 외국어·이름 표시 EP.674 'IN THIS TOWN, NOBODY IS LOCKED IN'·EP.675 'UTの調子が良かった日'·EP.677 '都玲華'·EP.679 '辻 梨恵 Rio TSUJI'·EP.680 'mygolfjourneytv' 워터마크·EP.681 'Pure Iron Tempo'·'LYDIA KO'·'SUPER SLOW-MO'·LPGA 로고, 설명란 179~217자·출처 instagram/@ginaadityya·@suimi_3776·@pettygolf·@malama_sty·@lpga_korea·@_golferman_·@sayu_pinscher·@jlpga_stepuptour·@mygolfjourneytv·@mooki.golf, 골프카트 채널 동영상 714개·구독자 65명·조회수 221,120회(4회 연속 동일 · 평문 HTTP about 200·브라우저 about 다이얼로그 일치, 가입일 2026. 11. 30.), 56차 배치 2회차(EP.672~681 10편) → 56차 17/30편 진행(EP.665~681)·55차 30/30편 완결(EP.635~664) 유지·54차 28/30편 마감(EP.605·EP.630 제외) 유지·12/30 공개 41편(골프 41 + 내보험 0)·오늘 누적 공개 41편 · 12/30 21:30 공개 회차(21:41~22:34 진행 · 메인 계정 측 스튜디오 직접 게시 · EP.677은 상대 보고 기준 처리 지연으로 초안 저장 후 재진입해 정상 게시, 공개 페이지 22:16:15 공개·재생 OK) · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 다음 회차 12/31 09:00 예정 EP.682~691 10편(56차 잔여 13편 EP.682~694) · 내보험사용법 12/26 12:28 EP.40 v2(이슈 #142) 2차 PASS → 40/40편 제작·검수 완료(공개 21/40편 유지·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명·조회수 11,077회, 12/20 22:51 확인) · 12/29 최종 공개 12편은 이력 유지·재생 검증 237/237 · 12/29 v1.2.69에서 배경·6인 착장을 북촌 윈터 테라코타 아틀리에 & 에메랄드·크림 이어엔드 살롱으로 교체(여성 5인 치마·원피스: 설윤 에메랄드 그린 벨벳 테일러드 재킷·크림 새틴 미디 머메이드 스커트·블랙 스틸레토 힐, 카리나 샴페인 골드 홀터넥 슬림 니트·다크 브라운 레더 롱 슬릿 스커트·골드 스트랩 힐, 윈터 레몬 크림 케이블 크롭 가디건·체크 플리츠 미니 스커트·화이트 삭스·브라운 로퍼, 안유진 네이비 트위드 재킷·아이보리 주름 미디 스커트·얇은 골드 안경·블랙 펌프스, 미연 로즈 베이지 앙고라 니트 미니 플레어 원피스·진주 리본 헤어핀·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 더블 브레스티드 캐시미어 수트·크림 실크 셔츠(노타이)·브라운 더비 슈즈), v1.2.70·v1.2.71은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.72에서 배경·6인 착장을 반포 한강뷰 글래스 파빌리온 & 실버·버건디 이어엔드 라운지로 교체(여성 5인 치마·원피스: 설윤 아이보리 크롭 트위드 재킷·실버 새틴 미디 스커트·실버 스트랩 힐, 카리나 딥 버건디 랩 미니 원피스·시어 블랙 타이츠·블랙 앵클부츠, 윈터 더스티 로즈 니트 가디건·화이트 플리츠 미디 스커트·화이트 삭스·베이지 로퍼, 안유진 네이비 더블 테일러드 재킷·체크 A라인 미니 스커트·블랙 롱부츠·얇은 골드 안경, 미연 샴페인 핑크 펄 트위드 크롭 재킷·미니 스커트 셋업·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 그레이 더블브레스트 울 코트·버건디 캐시미어 터틀넥·블랙 슬랙스) · 12/30 v1.2.73은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.74는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.75는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.76은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.77은 배경·의상·레이아웃 무변경, 운영 수치만 갱신",
+    "next_update": "GitHub 이슈는 페이지에서 3분마다 자동 갱신됩니다. 골프카트 12/30 21:30 회차 EP.672~681 10편이 공개돼 56차(EP.665~694)가 17/30편 진행이 됐습니다(EP.672~681 21:46:09~22:34:13 · 채널 동영상 714개·구독자 65명·조회수 221,120회). 실측 길이는 8.421~9.541초로 충족 0편 / 미달 10편입니다. EP.677은 처리 지연으로 초안 저장 후 재진입해 정상 게시됐고, 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)은 비공개 보존입니다. 오늘 누적 공개 41편입니다. 다음 12/31 09:00 회차에서 EP.682~691 10편 예정입니다(56차 잔여 13편 EP.682~694). 내보험사용법은 40/40편 제작·검수가 완료됐고 공개는 21/40편 유지(업로드 대기 19편 EP.22~40 + 긴급 #134)입니다."
   }
 }
