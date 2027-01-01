@@ -1,6 +1,6 @@
 {
-  "version": "1.2.84",
-  "generated_at": "2027-01-01T14:25:00+09:00",
+  "version": "1.2.85",
+  "generated_at": "2027-01-01T17:25:00+09:00",
   "scene_date": "2027-01-01T08:30:00+09:00",
   "timezone": "Asia/Seoul",
   "title": "APEX AI OFFICE",
@@ -13,16 +13,16 @@
     {
       "id": "today",
       "label": "01/01 공개",
-      "value": "1편",
-      "sub": "골프카트 1편(14:00 회차 57차 4회차 EP.722 1편 · 14:06:09 KST · 실측 8.421초 → 10~13초 기준 미달) + 내보험사용법 0편 · 57차 28/30편 진행(EP.695~722, 잔여 2편 EP.723~724) · 56차 30/30편 완결(EP.665~694) 유지 · 55차 30/30편 완결 유지 · 12/31 공개 40편 이력 유지 · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인 · 다음 오늘 16:30 회차(루틴) 예정 · 설명란 마지막 해시태그가 '#골프카'로 1자 누락",
+      "value": "11편",
+      "sub": "골프카트 11편(14:00 회차 57차 4회차 EP.722 1편 + 16:30 회차 57차 5회차·58차 1회차 EP.723~732 10편 · 16:36:46~17:09:21 KST · 실측 8.421~10.321초 → 10~13초 기준 충족 2편(EP.724·EP.731) / 미달 8편) + 내보험사용법 0편 · 57차 30/30편 완결(EP.695~724) · 58차 8/30편 진행(EP.725~732, 잔여 22편 EP.733~754) · 56차 30/30편 완결 유지 · 55차 30/30편 완결 유지 · 12/31 공개 40편 이력 유지 · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지 · EP.722 오전 잔류 초안(pdFE6c7gkP4) 삭제 상태 재확인 · 설명란 해시태그 5개 세트 온전('#골프카트' 잘림 재발 없음) · 다음 오늘 19:00 회차(루틴) 예정",
       "target": "queue",
       "tone": "green"
     },
     {
       "id": "total",
       "label": "골프카트 누적",
-      "value": "755편",
-      "sub": "채널 페이지 동영상 755개 · 구독자 65명 · 조회수 221,610회 · 50차 28/28편 완료 + 51차 EP.515~544 30/30편 완결 + 52차 EP.545~574 30/30편 완결 + 53차 EP.575~604 30/30편 완결 + 54차 EP.606~634 중 EP.605·EP.630 제외 28/30편 마감 + 55차 EP.635~664 30/30편 완결 + 56차 EP.665~694 30/30편 완결 + 57차 EP.695~722 28편 진행(28/30편) · 내보험사용법 공개 21/40편 · 40/40편 제작/검수 완료(19편 EP.22~40 + 긴급 #134 업로드 대기)",
+      "value": "765편",
+      "sub": "채널 페이지 동영상 765개 · 구독자 65명 · 조회수 221,610회 · 50차 28/28편 완료 + 51차 EP.515~544 30/30편 완결 + 52차 EP.545~574 30/30편 완결 + 53차 EP.575~604 30/30편 완결 + 54차 EP.606~634 중 EP.605·EP.630 제외 28/30편 마감 + 55차 EP.635~664 30/30편 완결 + 56차 EP.665~694 30/30편 완결 + 57차 EP.695~724 30/30편 완결 + 58차 EP.725~732 8편 진행(8/30편) · 내보험사용법 공개 21/40편 · 40/40편 제작/검수 완료(19편 EP.22~40 + 긴급 #134 업로드 대기)",
       "target": "queue",
       "tone": "blue"
     },
@@ -37,8 +37,8 @@
     {
       "id": "exceptions",
       "label": "재생 검증",
-      "value": "278/278",
-      "sub": "playabilityStatus OK · 재생 불가 0편 · 골프카트 266편(EP.455~722, EP.605·EP.630 제외) + 내보험사용법 12편(EP.10~21) 공개 페이지 검증",
+      "value": "288/288",
+      "sub": "playabilityStatus OK · 재생 불가 0편 · 골프카트 276편(EP.455~732, EP.605·EP.630 제외) + 내보험사용법 12편(EP.10~21) 공개 페이지 검증",
       "target": "decisions",
       "tone": "green"
     }
@@ -57,7 +57,7 @@
       "id": "women-pro",
       "order": 2,
       "title": "여자 프로·아마추어·인스타 소재",
-      "desc": "EP.138~ 여자 프로 중심으로 전환. LPGA·KLPGA·JLPGA·LET 공식 영상과 국내 인스타(@handle) 릴스를 쓰고, 설명란에 원본 출처와 계정 링크를 표기합니다. EP.155~184 30편은 박송이·이시온·정유진·김동휘·공미정·장원주 프로 원포인트 스윙, EP.185~274·EP.305~484 각 배치 30편·EP.485~486 2편·EP.487~514 28편(50차 완료)과 EP.515~544 30편(51차 완결)·EP.545~574 30편(52차 완결)·EP.575~604 30편(53차 완결)·EP.606~634 28편(54차 마감·EP.605·EP.630 제외)·EP.635~640 6편·EP.641~643 3편·EP.644~653 10편·EP.654~662 9편(55차 완결)·EP.663~671 9편·EP.672~681 10편·EP.682~691 10편·EP.692~694 3편(56차 완결)·EP.695~701 7편·EP.702~711 10편·EP.712~721 10편·EP.722 1편(57차 진행) 및 EP.276~304 29편은 국내 인스타 여자 프로·아마추어 릴스 원포인트 스윙입니다.",
+      "desc": "EP.138~ 여자 프로 중심으로 전환. LPGA·KLPGA·JLPGA·LET 공식 영상과 국내 인스타(@handle) 릴스를 쓰고, 설명란에 원본 출처와 계정 링크를 표기합니다. EP.155~184 30편은 박송이·이시온·정유진·김동휘·공미정·장원주 프로 원포인트 스윙, EP.185~274·EP.305~484 각 배치 30편·EP.485~486 2편·EP.487~514 28편(50차 완료)과 EP.515~544 30편(51차 완결)·EP.545~574 30편(52차 완결)·EP.575~604 30편(53차 완결)·EP.606~634 28편(54차 마감·EP.605·EP.630 제외)·EP.635~640 6편·EP.641~643 3편·EP.644~653 10편·EP.654~662 9편(55차 완결)·EP.663~671 9편·EP.672~681 10편·EP.682~691 10편·EP.692~694 3편(56차 완결)·EP.695~701 7편·EP.702~711 10편·EP.712~721 10편·EP.722 1편·EP.723~724 2편(57차 완결)·EP.725~732 8편(58차 진행) 및 EP.276~304 29편은 국내 인스타 여자 프로·아마추어 릴스 원포인트 스윙입니다.",
       "badge": "소재 기준",
       "tone": "green",
       "owner": "카리나 발굴 · 윈터 제작"
@@ -88,34 +88,40 @@
       "name": "CEO",
       "role": "CEO · 최종 승인",
       "badge": "CEO",
-      "status": "01/01 골프 1편 공개 · 골프 누적 755편 · 57차 28/30편 진행 · 재생 검증 278/278",
+      "status": "01/01 골프 11편 공개 · 골프 누적 765편 · 57차 30/30편 완결 · 58차 8/30편 진행 · 재생 검증 288/288",
       "status_tone": "green",
       "tag": "모든 업로드와 결제의 최종 결정권자입니다. 검수 끝난 편은 확인 없이 올라가고, 포맷·정책처럼 되돌리기 어려운 건만 이 화면에 모입니다.",
       "image": "assets/img/char-boss.webp",
       "stats": [
         {
           "label": "01/01 공개",
-          "value": "1편"
+          "value": "11편"
         },
         {
           "label": "채널 누적",
-          "value": "755편"
+          "value": "765편"
         },
         {
           "label": "내보험 공개",
           "value": "21/40편"
         },
         {
-          "label": "57차",
-          "value": "28/30편"
+          "label": "58차",
+          "value": "8/30편"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.722 1편 공개·검증 완료 (57차 28/30편 진행 · 01/01 14:00 회차 · 14:06:09 KST 공개)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · EP.722 14:06:09 공개(01/01 14:00 회차) · 57차 28/30편 진행(EP.695~722, 잔여 2편 EP.723~724) · 채널 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610 +193) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 중복 ID 0건(427개 ID 대조) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인('업로더가 삭제한 동영상' ERROR) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 1편",
+          "title": "골프카트 EP.723~732 10편 공개·검증 완료 (57차 30/30편 완결 · 58차 8/30편 진행 · 01/01 16:30 회차 · 16:36:46~17:09:21 KST 공개)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421~10.321초(EP.724 10.101초·EP.731 10.321초 → 10~13초 기준 충족 2편 / 미달 8편 — EP.723·725·726·727·728·729·730·732 8.421초, 공개 표기 EP.723·725~730·732 0:08, EP.724·731 0:10) · EP.723~732 16:36:46~17:09:21 공개(01/01 16:30 회차) · EP.723~724 2편으로 57차 30/30편 완결(EP.695~724) · EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754) · 채널 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) · 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 10/10 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(430개 ID 대조) · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · EP.722 오전 잔류 초안(pdFE6c7gkP4) '업로더가 삭제한 동영상' 재확인(ERROR·oEmbed 403) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 11편",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.722 1편 공개·검증 완료 유지 (57차 28/30편 진행 · 01/01 14:00 회차 · 14:06:09 KST 공개)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · EP.722 14:06:09 공개(01/01 14:00 회차) · 57차 28/30편 진행(EP.695~722, 잔여 2편 EP.723~724) · 채널 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610 +193) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 중복 ID 0건(427개 ID 대조) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인('업로더가 삭제한 동영상' ERROR) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 1편",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.712~721 10편 공개·검증 완료 유지 (57차 27/30편 진행 · 12/31 21:30 회차 · 21:45:04~22:17:49 KST 공개)",
@@ -136,12 +142,6 @@
           "tone": "blue"
         },
         {
-          "title": "골프카트 EP.682~691 10편 공개·검증 완료 유지 (56차 배치 3회차 · 12/31 14:19:47~15:19:23 KST 공개 · 56차 27/30편 진행)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true) · 실측 8.421~10.021초(EP.691 10.021초(기준 충족)·EP.682·689 9.501초·EP.686·687·688·690 8.801초·EP.685 8.641초·EP.683·684 8.421초 → 충족 1편(EP.691) / 미달 9편) · EP.682~691 14:19:47~15:19:23 공개(12/31 14:00 회차·오늘 09:00·11:30 회차 공개 0편 중단 뒤 재시도) · 56차 27/30편 진행(EP.665~691) · 55차 30/30편 완결 유지 · 채널 동영상 724개·구독자 65명·조회수 221,417회(221,120회에서 갱신) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(387개 ID 대조) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.682 @caitlyn.hgolfs·683 @golf.butsimple·684 @scordbyhannah·685 @theswingregistry·686 @rikako__54·687 @golfnetwork·688 @dream55golf·689 @letgolf·690 @natsuki.kuribayashi·691 @miyu_go.lf) · 인비디오 GolfCart 로고 없음 · 원본 문구·그래픽 EP.682 'Walk up, hit shot, surprised with said shot'·EP.683 'Feet shoulder-width / Slight knee flex / Arms hanging free, not reaching'·EP.684 'Golf is my therapy / also me playing golf:'·EP.685 PIF SAUDI LADIES INTERNATIONAL 현장 사인·EP.687 방송 스코어보드 '-4'·EP.688 하단 오렌지색 라인·EP.690 실내 타석 배경 소형 사인 · 설명란↔확인 프레임 차이 EP.682 '블루 상의·골드 스커트'→검정 패딩 조끼·골드(베이지) 톱·검정 레깅스·EP.683 '흰 캡'→레드 바이저·EP.686 '흰 캡'→네이비 니트 비니·EP.690 '흰 캡'→모자 없음(포니테일) · Instagram 워터마크 없음 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 스튜디오 전용 설정은 공개 페이지로 확인 불가(미확인) · 오늘 누적 공개 10편 · 다음 12/31 16:30 회차 EP.692~701",
-          "badge": "유지",
-          "tone": "blue"
-        },
-        {
           "title": "내보험사용법 40/40편 제작·검수 완료 (12/26 12:28 EP.40 v2 이슈 #142 2차 PASS) · 공개 21/40편 유지",
           "meta": "7일차 EP.19~21 공개 유지(이슈 #122 종료 · 누적 21/40편 · 채널 42개) · 업로드 대기 19편(EP.22~40) + 긴급 #134",
           "badge": "완료",
@@ -157,7 +157,7 @@
         {
           "label": "오늘 브리핑 복사",
           "type": "copy",
-          "value": "대표님, 01-01 14:25 기준입니다.\n· 골프카트 14:00 회차 EP.722 1편 공개 완료 (14:06:09 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 1/1(9:16) · 실측 8.421초) → 57차 28/30편 진행(EP.695~722, 잔여 2편 EP.723~724)\n· 채널 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610, +193) · 오늘 누적 공개 1편(골프 1 + 내보험 0) · 12/31 공개 40편 이력 유지\n· 길이: 10~13초 기준 미달 — 공개 표기 0:08·lengthSeconds 8·실측 8.421초\n· 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) — 데스크톱·모바일 HTML 모두 동일 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(427개 ID 대조)\n· 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지 · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 상태 확인(09:00·11:30 회차 공개 0편)\n· 확인 프레임: 도입부 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3·클럽 목록(원본)\n· 설명란↔확인 프레임 차이: 설명란 '베이지 스커트'→확인 프레임 아이보리(화이트)빛 스커트로 보임\n· 57차 EP.695~722 28/30편 진행(잔여 2편 EP.723~724) · 다음 오늘 16:30 회차(루틴) 예정 · 56차 30/30편 완결 유지 · 55차 30/30편 완결 유지\n· 50차 28/28편·51차 30/30편·52차 30/30편·53차 30/30편 완결 유지 · 내보험사용법 공개 21/40편 · 40/40편 제작·검수 완료\n· 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 미확인\n· 재생 불가 0편 · 재생 검증 278/278 (골프카트 266편 EP.455~722·EP.605·EP.630 제외 + 내보험사용법 12편 EP.10~21)"
+          "value": "대표님, 01-01 17:25 기준입니다.\n· 골프카트 16:30 회차 EP.723~732 10편 공개 완료 (16:36:46~17:09:21 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 10/10(9:16) · 실측 8.421~10.321초) → EP.723~724 2편으로 57차 30/30편 완결(EP.695~724), EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754)\n· 채널 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) · 오늘 누적 공개 11편(골프 11 + 내보험 0) · 12/31 공개 40편 이력 유지\n· 길이: 10~13초 기준 충족 2편(EP.724 10.101초·EP.731 10.321초) / 미달 8편(EP.723·725·726·727·728·729·730·732 8.421초)\n· 설명란 해시태그 5개 세트 `#골프 #골프자세 #골프스윙 #여자골프 #골프카트` 10/10 온전 — EP.722의 '#골프카' 잘림 재발 없음 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(430개 ID 대조)\n· 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지 · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 재확인\n· 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막 · 인비디오 GolfCart 로고 없음 · EP.726 원본 영문 문구 'My mind : / \"I golf to clear my mind\"' · EP.732 'Winter golf in Japan 🇯🇵 >>>' · EP.731 'PIF'·'aramco' 사인\n· 설명란↔확인 프레임 차이: EP.727 '실내 타석'→지붕 있는 야간 실외 타석 · EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 짙은 네이비) · EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘 · EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치)\n· 57차 EP.695~724 30/30편 완결 · 58차 EP.725~732 8/30편 진행(잔여 22편 EP.733~754) · 다음 오늘 19:00 회차(루틴) 예정 · 56차 30/30편 완결 유지 · 55차 30/30편 완결 유지\n· 50차 28/28편·51차 30/30편·52차 30/30편·53차 30/30편 완결 유지 · 내보험사용법 공개 21/40편 · 40/40편 제작·검수 완료\n· 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 미확인\n· 재생 불가 0편 · 재생 검증 288/288 (골프카트 276편 EP.455~732·EP.605·EP.630 제외 + 내보험사용법 12편 EP.10~21)"
         }
       ]
     },
@@ -167,34 +167,40 @@
       "name": "설윤",
       "role": "수석비서 · 전달/관리",
       "badge": "수석비서",
-      "status": "EP.722 검증 · 278/278 · 57차 28/30편 진행 · 다음 오늘 16:30 회차",
+      "status": "EP.723~732 검증 · 288/288 · 57차 30/30편 완결 · 58차 8/30편 진행 · 다음 오늘 19:00 회차",
       "status_tone": "green",
       "tag": "대표 지시를 작업으로 바꾸고, 윈터에 전달하며, 진행·승인·보고를 관리합니다. 이 대시보드의 실시간 이슈 연동도 설윤이 만들고 있습니다.",
       "image": "assets/img/char-apex.webp",
       "stats": [
         {
           "label": "재생 검증",
-          "value": "278/278"
+          "value": "288/288"
         },
         {
           "label": "채널 누적",
-          "value": "755편"
+          "value": "765편"
         },
         {
-          "label": "57차",
-          "value": "28/30편"
+          "label": "58차",
+          "value": "8/30편"
         },
         {
           "label": "데이터 기준",
-          "value": "14:25"
+          "value": "17:25"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.722 1편 검증 · 57차 28/30편 진행 (보존 초안 5건 비공개 유지·오전 잔류 1건 삭제 확인)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · EP.722 14:06:09 공개 · 해시태그 5개 중 마지막이 '#골프카'로 1자 누락 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(427개 ID 대조) · 채널 Shorts 최상단 노출(EP.722→721→…→712→711→…, 보존 초안·삭제 초안 없음, 보고 외 추가 공개 영상 없음) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 오전 잔류 EP.722 초안(pdFE6c7gkP4) '업로더가 삭제한 동영상'(ERROR) · 채널 동영상 755개·구독자 65명·조회수 221,610회 · verify_ep722.json",
+          "title": "골프카트 EP.723~732 10편 검증 · 57차 30/30편 완결 · 58차 8/30편 진행 (보존 초안 5건 비공개 유지·오전 잔류 1건 삭제 재확인)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421~10.321초(EP.724 10.101초·EP.731 10.321초 → 충족 2편 / 미달 8편) · EP.723~732 16:36:46~17:09:21 공개 · 해시태그 5개 세트 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(430개 ID 대조) · 채널 Shorts 최상단 노출(EP.732→731→…→723→722→…, 보존 초안 없음, 보고 외 추가 공개 영상 없음) · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · EP.722 오전 잔류 초안(pdFE6c7gkP4) '업로더가 삭제한 동영상' 재확인(ERROR) · 채널 동영상 765개·구독자 65명·조회수 221,610회 · verify_ep723_732.json",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.722 1편 검증 · 57차 28/30편 진행 (보존 초안 5건 비공개 유지·오전 잔류 1건 삭제 확인)",
+          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK · isUnlisted/isPrivate/isLiveContent false · 실제 재생 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · EP.722 14:06:09 공개 · 해시태그 5개 중 마지막이 '#골프카'로 1자 누락 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(427개 ID 대조) · 채널 Shorts 최상단 노출(EP.722→721→…→712→711→…, 보존 초안·삭제 초안 없음, 보고 외 추가 공개 영상 없음) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 오전 잔류 EP.722 초안(pdFE6c7gkP4) '업로더가 삭제한 동영상'(ERROR) · 채널 동영상 755개·구독자 65명·조회수 221,610회 · verify_ep722.json",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.712~721 10편 검증 · 57차 27/30편 진행 (보존 초안 4건 비공개 유지 확인)",
@@ -215,20 +221,14 @@
           "tone": "blue"
         },
         {
-          "title": "골프카트 EP.682~691 10편 검증 · 56차 27/30편 진행 (보존 초안 4건 비공개 유지 확인)",
-          "meta": "oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK(데스크톱 UA) · isUnlisted/isPrivate/isLiveContent false · 실제 재생 10/10(9:16 · loop=true) · 실측 8.421~10.021초(EP.691 10.021초(기준 충족)·EP.682·689 9.501초·EP.686·687·688·690 8.801초·EP.685 8.641초·EP.683·684 8.421초 · 충족 1편(EP.691) / 미달 9편) · EP.682~691 14:19:47~15:19:23 공개 · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 중복 ID 0건(387개 ID 대조) · 채널 Shorts 최상단 노출(EP.691→690→…→682→681→…, 보존 초안 없음, 보고 외 추가 공개 영상 없음) · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.682 @caitlyn.hgolfs·683 @golf.butsimple·684 @scordbyhannah·685 @theswingregistry·686 @rikako__54·687 @golfnetwork·688 @dream55golf·689 @letgolf·690 @natsuki.kuribayashi·691 @miyu_go.lf) · 인비디오 GolfCart 로고 없음 · 원본 문구·그래픽 EP.682 'Walk up, hit shot, surprised with said shot'·EP.683 'Feet shoulder-width / Slight knee flex / Arms hanging free, not reaching'·EP.684 'Golf is my therapy / also me playing golf:'·EP.685 PIF SAUDI LADIES INTERNATIONAL 현장 사인·EP.687 방송 스코어보드 '-4'·EP.688 하단 오렌지색 라인·EP.690 실내 타석 배경 소형 사인 · 설명란↔확인 프레임 차이 EP.682 '블루 상의·골드 스커트'→검정 패딩 조끼·골드(베이지) 톱·검정 레깅스·EP.683 '흰 캡'→레드 바이저·EP.686 '흰 캡'→네이비 니트 비니·EP.690 '흰 캡'→모자 없음(포니테일) · Instagram 워터마크 없음 · EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 채널 동영상 724개·구독자 65명·조회수 221,417회 · verify_ep682_691.json",
-          "badge": "유지",
-          "tone": "blue"
-        },
-        {
-          "title": "upload_data.md 57차 배치 4회차 기록",
-          "meta": "EP.722 1편 · 14:06:09 공개 · 실측 8.421초(10~13초 기준 미달) · 57차 28/30편 진행(잔여 2편 EP.723~724) · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지·오전 잔류 pdFE6c7gkP4 삭제 명시 · 설명란 마지막 해시태그 '#골프카' 1자 누락·설명란↔확인 프레임 '베이지 스커트'→아이보리(화이트)빛 명시 · 채널 누적 755편·구독자 65명·조회수 221,610회 · 중복 ID 0건(427개 ID 대조) · keywords 92개·492자 · 스튜디오 전용 설정 미확인 메모 · 01/01 공개 1편·재생 검증 278/278 메모 · 2434~2452행",
+          "title": "upload_data.md 57차 배치 5회차·58차 배치 1회차 기록",
+          "meta": "EP.723~732 10편 · 16:36:46~17:09:21 공개 · 실측 8.421~10.321초(충족 2편 EP.724·EP.731 / 미달 8편) · 57차 30/30편 완결(EP.695~724)·58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754) · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 유지·EP.722 오전 잔류 pdFE6c7gkP4 삭제 재확인 명시 · 설명란 해시태그 5개 세트 온전('#골프카트' 잘림 재발 없음)·설명란↔확인 프레임 EP.727·728·730·732 차이 명시 · 채널 누적 765편·구독자 65명·조회수 221,610회 · 중복 ID 0건(430개 ID 대조) · keywords 92개·492자 · 스튜디오 전용 설정 미확인 메모 · 01/01 공개 11편·재생 검증 288/288 메모 · 2453~2480행",
           "badge": "완료",
           "tone": "green"
         },
         {
-          "title": "다음: 오늘 16:30 회차(루틴) · 57차 28/30편 진행(잔여 2편 EP.723~724) · 내보험 40/40편 제작·검수 완료(공개 21/40편)",
-          "meta": "57차 28/30편 진행(EP.695~722 공개, 잔여 2편 EP.723~724) · 56차 30/30편 완결(EP.665~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지 · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 삭제 확인(오늘 09:00·11:30 회차 공개 0편) · 01/01 14:00 회차 EP.722 1편 공개 · 다음 오늘 16:30 회차(루틴)에서 57차 잔여 2편(EP.723~724)과 58차 이어서 예정 · 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료, 공개 21/40편·업로드 대기 19편(EP.22~40) + 긴급 #134",
+          "title": "다음: 오늘 19:00 회차(루틴) · 58차 8/30편 진행(잔여 22편 EP.733~754) · 내보험 40/40편 제작·검수 완료(공개 21/40편)",
+          "meta": "58차 8/30편 진행(EP.725~732 공개, 잔여 22편 EP.733~754) · 57차 30/30편 완결(EP.695~724) · 56차 30/30편 완결(EP.665~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 5건(EP.723 h_4JuOvjWMs·EP.662초안 3HVKCqmlmIw·EP.605 j0_fHgtis38·EP.630 nEXrfN3x2Ao·옛 EP.645 HFbqNEe4uGE) 비공개 유지 · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 삭제 확인 · 01/01 16:30 회차 EP.723~732 10편 공개(16:36:46~17:09:21) · 다음 오늘 19:00 회차(루틴)에서 58차 이어서 EP.733~742(10편) 예정 · 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료, 공개 21/40편·업로드 대기 19편(EP.22~40) + 긴급 #134",
           "badge": "진행 중",
           "tone": "gold"
         }
@@ -242,7 +242,7 @@
         {
           "label": "상태 메모 복사",
           "type": "copy",
-          "value": "[설윤] 01-01 14:25 기준\n· 골프카트 EP.722 1편 공개 (14:06:09 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 1/1(9:16 · 8.421초)) → 채널 누적 755편(동영상 755개·구독자 65명·조회수 221,610회 · 221,417→221,610 +193)\n· 57차 28/30편 진행(EP.695~722, 잔여 2편 EP.723~724) · 56차 30/30편 완결(EP.665~694) 유지 · 55차 30/30편 완결(EP.635~664) 유지 · 54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 53차 30/30편 완결(EP.575~604) 유지 · 01/01 공개 1편(골프 1 + 내보험 0) · 12/31 공개 40편 이력 유지 · 50차 28/28편·51차 30/30편·52차 30/30편 완결\n· 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR) 확인\n· 길이: 미달(공개 표기 0:08·lengthSeconds 8·실측 8.421초) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 하단 태그(keywords) 92개·492/500자 · 중복 ID 0건(427개 ID 대조) · 확인 프레임: 도입부 영문 핸들 오버레이 'GOLF @gyul__sim'·중반 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게'·인비디오 GolfCart 로고 없음·실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3·클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트 · 스튜디오 전용 설정은 공개 페이지로 확인 불가\n· 채널 Shorts 최상단 EP.722→721→…→712→711→… · 보고 외 추가 공개 영상 없음 · 오늘 누적 공개 1편 · 다음 오늘 16:30 회차(루틴): 57차 잔여 2편(EP.723~724) + 58차 이어서 예정\n· 재생 불가 0편 · 재생 검증 278/278(골프 266 + 내보험 12) · 내보험사용법 40/40편 제작·검수 완료·공개 21/40편 유지·대기 19편(EP.22~40)+긴급 #134"
+          "value": "[설윤] 01-01 17:25 기준\n· 골프카트 EP.723~732 10편 공개 (16:36:46~17:09:21 KST · oEmbed 200·채널 귀속·playabilityStatus OK·실제 재생 10/10(9:16 · 8.421~10.321초)) → 채널 누적 765편(동영상 765개·구독자 65명·조회수 221,610회 · 14:18 값과 동일)\n· EP.723~724 2편으로 57차 30/30편 완결(EP.695~724) · EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754) · 56차 30/30편 완결(EP.665~694) 유지 · 55차 30/30편 완결(EP.635~664) 유지 · 54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 53차 30/30편 완결(EP.575~604) 유지 · 01/01 공개 11편(골프 11 + 내보험 0) · 12/31 공개 40편 이력 유지 · 50차 28/28편·51차 30/30편·52차 30/30편 완결\n· 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR) 재확인\n· 길이: 충족 2편(EP.724 10.101초·EP.731 10.321초) / 미달 8편(EP.723·725·726·727·728·729·730·732 8.421초) · 설명란 해시태그 5개 세트 온전('#골프카트' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 중복 ID 0건(430개 ID 대조) · 확인 프레임: 10편 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막 · 인비디오 GolfCart 로고 없음 · EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco' 사인(원본) · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→야간 실외 타석·EP.728 '블랙 스커트'→블랙 롱팬츠(캡 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트 · 스튜디오 전용 설정은 공개 페이지로 확인 불가\n· 채널 Shorts 최상단 EP.732→731→…→723→722→… · 보고 외 추가 공개 영상 없음 · 오늘 누적 공개 11편 · 다음 오늘 19:00 회차(루틴): 58차 이어서 EP.733~742(10편) 예정\n· 재생 불가 0편 · 재생 검증 288/288(골프 276 + 내보험 12) · 내보험사용법 40/40편 제작·검수 완료·공개 21/40편 유지·대기 19편(EP.22~40)+긴급 #134"
         }
       ]
     },
@@ -276,8 +276,8 @@
       ],
       "items": [
         {
-          "title": "EP.485~514 원포인트 소재(50차 완료) + EP.515~544 51차 완결 · EP.545~574 52차 완결 · EP.575~604 53차 완결 · EP.606~640 54차 28/30 마감 · 55차 30/30 완결 · 56차 30/30편 완결 · 57차 28/30",
-          "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~604 공개(53차 30/30편 완결, @suzumao_golf · @miyu_akiyama · @mibuki__.39 · @usacafegolf · @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf · @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753 · @eunjinn.swing · @chirina_golf · @karen_miyamoto1 · @angelgolfz · @ishii_sara_32 · @nattiegolf · @remi.golf · @mikiko_shiota · @haruca_0707 · @l_ina_0511 · @sayo_swing) · EP.606~615 10편 공개(54차 1회차, @a.ya.ka0301 · @pikaru_3 · @yabuuchi.yui · @naru_8221 · @taylorsrixon · @yuuna_sakaguchi · @ggyuuu_gooolf · @maaya_official87 · @fuma_natsuki_ · @aynnnnnn14) · EP.616~625 10편 공개(54차 2회차, @_aisumi_ · @katiee.luu · @saaya98__golf · @bebegolf36 · @akane18akane · @llim_215 · @aki_stagolf · @golf_chankana · @golfswing._.yeonjoo · @nam.kaa) · EP.626~627 2편 공개(54차 3회차, @im_ddo_ · @jinyu_golf) · EP.628~629 2편 공개(54차 4회차, @seohyeon._.golf · @swinglog_golf) · EP.631~640 10편 공개(54차 잔여·55차 1회차, @jessica_golflife · @jihoon_design · @yurigolfer · @jangpro_golf · @b_k9510 · @j.golf_ · @tibia_sa · @s.eon.a · @ht_sshin · @limhaeun___) · EP.641~643 3편 공개(55차 2회차, @seoheeeeeeeya_ · @hyeyooi · @gaexn__golf) · EP.644~653 10편 공개(55차 3회차, @hyeondoong · @jae_hee__choi · @peachraena · @h_golf__ · @scy_gollin2 · @j_._golf · @goldxbi · @parldong · @golf.leah · @ann_0_2_) · EP.654~662 9편 공개(55차 4회차, @suyeon_pro · @golfxmi · @kang.sangyoon · @eunah_onthegreen · @yyangbuddy · @__tladusdn__ · @jiankim_325 · @chxe_xxo · @kim1j_golf) · EP.663~671 9편 공개(55차 5회차 마무리·56차 1회차, @chaewoo_golf · @kwang_golf_ · @1_rikako · @callawaygolf · @golfplusth · @footjoy.japan · @cdahyunlee · @ryan.broderick.pga · @womensgolfday) · EP.672~681 10편 공개(56차 2회차, @ginaadityya · @suimi_3776 · @pettygolf · @malama_sty · @lpga_korea · @_golferman_ · @sayu_pinscher · @jlpga_stepuptour · @mygolfjourneytv · @mooki.golf) · EP.682~691 10편 공개(56차 3회차, @caitlyn.hgolfs · @golf.butsimple · @scordbyhannah · @theswingregistry · @rikako__54 · @golfnetwork · @dream55golf · @letgolf · @natsuki.kuribayashi · @miyu_go.lf) · EP.692~701 10편 공개(56차 4회차·57차 1회차, @moekosuda63 · @golfcoach_mat · @szegolfs · @s2500_golf · @je0ng1one · @story_monsterg · @__bany_ · @_subni_s2 · @golf_gahyun · @yejoon0722) · EP.702~711 10편 공개(57차 2회차, @2gwang_pro · @jinsun_sunnygolf · @_shinwon.x_x · @queen_lsy_61 · @seo0_0__2 · @hyun._.juuuu · @song.j.y_ · @yeonnybunny · @golfcider_jopro · @swinglog_2925) · EP.712~721 10편 공개(57차 3회차, @ssmnni._ · @crownhyj · @yang_coach_go · @jh_klpga · @swinglab_golf · @jjun.golf · @choyejin_pro · @shqxn__ · @golfsootory · @1onoz_golf) · EP.722 1편 공개(57차 4회차, @gyul__sim) · 12/26분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
+          "title": "EP.485~514 원포인트 소재(50차 완료) + EP.515~544 51차 완결 · EP.545~574 52차 완결 · EP.575~604 53차 완결 · EP.606~640 54차 28/30 마감 · 55차 30/30 완결 · 56차 30/30편 완결 · 57차 30/30편 완결 · 58차 8/30편 진행",
+          "meta": "여자 스윙 11차 · 국내 인스타 여자 프로·아마추어 + JLPGA 공식 · EP.485~514 공개 완료(50차 28/28편) · EP.515~544 공개(51차 30/30편 완결) · EP.545~574 공개(52차 30/30편 완결) · EP.575~604 공개(53차 30/30편 완결, @suzumao_golf · @miyu_akiyama · @mibuki__.39 · @usacafegolf · @_fjkchan_ · @amunoc · @wtglgolf · @osaruchan_golfmemo · @_alice.golf · @yuka____golf · @sakura_yokomine · @kanapi__golf · @xxrui_93 · @vai_hck · @minaaachin · @ayumi4_5 · @kotonochan.golf · @78nawachan · @t_n753 · @eunjinn.swing · @chirina_golf · @karen_miyamoto1 · @angelgolfz · @ishii_sara_32 · @nattiegolf · @remi.golf · @mikiko_shiota · @haruca_0707 · @l_ina_0511 · @sayo_swing) · EP.606~615 10편 공개(54차 1회차, @a.ya.ka0301 · @pikaru_3 · @yabuuchi.yui · @naru_8221 · @taylorsrixon · @yuuna_sakaguchi · @ggyuuu_gooolf · @maaya_official87 · @fuma_natsuki_ · @aynnnnnn14) · EP.616~625 10편 공개(54차 2회차, @_aisumi_ · @katiee.luu · @saaya98__golf · @bebegolf36 · @akane18akane · @llim_215 · @aki_stagolf · @golf_chankana · @golfswing._.yeonjoo · @nam.kaa) · EP.626~627 2편 공개(54차 3회차, @im_ddo_ · @jinyu_golf) · EP.628~629 2편 공개(54차 4회차, @seohyeon._.golf · @swinglog_golf) · EP.631~640 10편 공개(54차 잔여·55차 1회차, @jessica_golflife · @jihoon_design · @yurigolfer · @jangpro_golf · @b_k9510 · @j.golf_ · @tibia_sa · @s.eon.a · @ht_sshin · @limhaeun___) · EP.641~643 3편 공개(55차 2회차, @seoheeeeeeeya_ · @hyeyooi · @gaexn__golf) · EP.644~653 10편 공개(55차 3회차, @hyeondoong · @jae_hee__choi · @peachraena · @h_golf__ · @scy_gollin2 · @j_._golf · @goldxbi · @parldong · @golf.leah · @ann_0_2_) · EP.654~662 9편 공개(55차 4회차, @suyeon_pro · @golfxmi · @kang.sangyoon · @eunah_onthegreen · @yyangbuddy · @__tladusdn__ · @jiankim_325 · @chxe_xxo · @kim1j_golf) · EP.663~671 9편 공개(55차 5회차 마무리·56차 1회차, @chaewoo_golf · @kwang_golf_ · @1_rikako · @callawaygolf · @golfplusth · @footjoy.japan · @cdahyunlee · @ryan.broderick.pga · @womensgolfday) · EP.672~681 10편 공개(56차 2회차, @ginaadityya · @suimi_3776 · @pettygolf · @malama_sty · @lpga_korea · @_golferman_ · @sayu_pinscher · @jlpga_stepuptour · @mygolfjourneytv · @mooki.golf) · EP.682~691 10편 공개(56차 3회차, @caitlyn.hgolfs · @golf.butsimple · @scordbyhannah · @theswingregistry · @rikako__54 · @golfnetwork · @dream55golf · @letgolf · @natsuki.kuribayashi · @miyu_go.lf) · EP.692~701 10편 공개(56차 4회차·57차 1회차, @moekosuda63 · @golfcoach_mat · @szegolfs · @s2500_golf · @je0ng1one · @story_monsterg · @__bany_ · @_subni_s2 · @golf_gahyun · @yejoon0722) · EP.702~711 10편 공개(57차 2회차, @2gwang_pro · @jinsun_sunnygolf · @_shinwon.x_x · @queen_lsy_61 · @seo0_0__2 · @hyun._.juuuu · @song.j.y_ · @yeonnybunny · @golfcider_jopro · @swinglog_2925) · EP.712~721 10편 공개(57차 3회차, @ssmnni._ · @crownhyj · @yang_coach_go · @jh_klpga · @swinglab_golf · @jjun.golf · @choyejin_pro · @shqxn__ · @golfsootory · @1onoz_golf) · EP.722 1편 공개(57차 4회차, @gyul__sim) · EP.723~732 10편 공개(57차 5회차·58차 1회차, @yeilm.swing.note · @ruri_pro · @harunaaaaaa_tommy · @yourpaceofplay · @girlswhogolf.co · @gucci0310m · @elinasinz · @agustinramli · @esther_hen · @adachen28) · 12/26분 EP.815~844 Part 1 리서치 완료(정면 계열 100%, 중복 0건) → 제작 배치 2개 착수·Part 2 리서치 진행 중",
           "badge": "완료",
           "tone": "green"
         },
@@ -313,40 +313,46 @@
       "name": "윈터",
       "role": "PD · 제작·업로드",
       "badge": "PD",
-      "status": "01/01 골프 1편 공개 · 골프 누적 755편 · 57차 28/30편 진행",
+      "status": "01/01 골프 11편 공개 · 골프 누적 765편 · 57차 30/30편 완결 · 58차 8/30편 진행",
       "status_tone": "green",
       "tag": "대표님 메인 계정의 개인 비서입니다. 승인된 영상을 만들고, 검수·수정이 끝난 편은 골프카트에 바로 자동 업로드한 뒤 완성본과 링크를 보내옵니다.",
       "image": "assets/img/char-tulong.webp",
       "stats": [
         {
           "label": "01/01 공개",
-          "value": "1편"
+          "value": "11편"
         },
         {
           "label": "채널 누적",
-          "value": "755편"
+          "value": "765편"
         },
         {
           "label": "내보험 공개",
           "value": "21/40편"
         },
         {
-          "label": "57차",
-          "value": "28/30편"
+          "label": "58차",
+          "value": "8/30편"
         }
       ],
       "items": [
         {
-          "title": "골프카트 EP.722 1편 공개 · 57차 28/30편 진행 (01/01 14:00 회차 · 14:06:09 공개)",
-          "meta": "스튜디오 직접 게시 14:06:09 · 9:16 세로 · 공개 표기 0:08·lengthSeconds 8·실측 8.421초 → 10~13초 기준 미달 · oEmbed 200·재생 OK 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 755개·구독자 65명·조회수 221,610회 · EP.722 1편이 57차 28/30편 진행(EP.695~724, 잔여 2편 EP.723~724) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 출처 instagram/@gyul__sim",
+          "title": "골프카트 EP.723~732 10편 공개 · 57차 30/30편 완결 · 58차 8/30편 진행 (01/01 16:30 회차 · 16:36:46~17:09:21 공개)",
+          "meta": "스튜디오 직접 게시 16:36:46~17:09:21 · 9:16 세로 · lengthSeconds EP.723·725~730·732 8, EP.724·731 10 · 실측 8.421~10.321초 → 10~13초 기준 충족 2편(EP.724 10.101초·EP.731 10.321초) / 미달 8편 · oEmbed 200·재생 OK 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 설명란 해시태그 5개 세트 온전(#골프 #골프자세 #골프스윙 #여자골프 #골프카트 · EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 765개·구독자 65명·조회수 221,610회(14:18 값과 동일) · EP.723~724 2편으로 57차 30/30편 완결(EP.695~724), EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754) · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 출처 instagram/@yeilm.swing.note·@ruri_pro·@harunaaaaaa_tommy·@yourpaceofplay·@girlswhogolf.co·@gucci0310m·@elinasinz·@agustinramli·@esther_hen·@adachen28",
           "badge": "공개",
           "tone": "green"
         },
         {
-          "title": "다음: 오늘 16:30 회차(루틴) 예정 · 보존 초안 5건 비공개 유지·오전 잔류 EP.722 초안 삭제 확인",
-          "meta": "보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR·oEmbed 403·Shorts 탭 미노출) 확인 · 01/01 09:00·11:30 회차 공개 0편 → 14:00 회차에서 EP.722 1편 공개(14:06:09) · 상대 보고: EP.722 oEmbed 200·제목 일치·작성자 '골프카트'·하단 태그 92개(492/500자)·카테고리 스포츠 · 다음 오늘 16:30 회차(루틴): 57차 잔여 2편(EP.723~724) + 58차 이어서 예정 · 오늘 누적 공개 1편",
+          "title": "다음: 오늘 19:00 회차(루틴) 예정 · 보존 초안 5건 비공개 유지·EP.722 오전 잔류 초안 삭제 재확인 · 설명란 해시태그 5개 세트 온전 확인",
+          "meta": "보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR·oEmbed 403·Shorts 탭 미노출) 재확인 · 01/01 16:30 회차에서 EP.723~732 10편 공개(16:36:46~17:09:21) · 상대 보고: 10편 oEmbed 200·제목 일치·작성자 '골프카트'·설명란 해시태그 5개 세트·하단 태그 92개(492/500자)·카테고리 스포츠 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→야간 실외 타석·EP.728 '블랙 스커트'→블랙 롱팬츠·EP.730 '핑크 상의'→흰빛 파스텔·EP.732 제목 '화이트 스커트'→베이지(크림) 스커트 안내 필요 · 다음 오늘 19:00 회차(루틴): 58차 이어서 EP.733~742(10편) 예정 · 오늘 누적 공개 11편",
           "badge": "진행 중",
           "tone": "gold"
+        },
+        {
+          "title": "골프카트 EP.722 1편 공개 · 57차 28/30편 진행 유지 (01/01 14:00 회차 · 14:06:09 공개)",
+          "meta": "스튜디오 직접 게시 14:06:09 · 9:16 세로 · 공개 표기 0:08·lengthSeconds 8·실측 8.421초 → 10~13초 기준 미달 · oEmbed 200·재생 OK 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 755개·구독자 65명·조회수 221,610회 · EP.722 1편이 57차 28/30편 진행(EP.695~724, 잔여 2편 EP.723~724) · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 출처 instagram/@gyul__sim",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.712~721 10편 공개 · 57차 27/30편 진행 유지 (12/31 21:30 회차 · 21:45:04~22:17:49 공개)",
@@ -367,12 +373,6 @@
           "tone": "blue"
         },
         {
-          "title": "골프카트 EP.682~691 10편 공개 · 56차 27/30편 진행 유지 (12/31 14:00 회차 · 14:19:47~15:19:23 공개)",
-          "meta": "스튜디오 직접 게시 14:19:47~15:19:23 · 9:16 세로 · 실측 8.421~10.021초(EP.691 10.021초(기준 충족)·EP.682·689 9.501초·EP.686·687·688·690 8.801초·EP.685 8.641초·EP.683·684 8.421초·공개 표기 EP.683·684만 0:08, EP.685·686·687·688·690 0:09, EP.682·689·691 0:10→lengthSeconds 10) → 충족 1편(EP.691) / 미달 9편 · oEmbed 200·재생 OK 10/10(9:16 · loop=true) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 채널 동영상 724개·구독자 65명·조회수 221,417회 · 오늘 09:00 회차(임시 jc_Mc1skDQw)·11:30 회차(임시 TGFKLKgjfR4) 공개 0편 중단 뒤 14:00 회차 재시도로 10편 전체 공개 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.682 @caitlyn.hgolfs·683 @golf.butsimple·684 @scordbyhannah·685 @theswingregistry·686 @rikako__54·687 @golfnetwork·688 @dream55golf·689 @letgolf·690 @natsuki.kuribayashi·691 @miyu_go.lf) · 인비디오 GolfCart 로고 없음 · 원본 문구·그래픽 EP.682 'Walk up, hit shot, surprised with said shot'·EP.683 'Feet shoulder-width / Slight knee flex / Arms hanging free, not reaching'·EP.684 'Golf is my therapy / also me playing golf:'·EP.685 PIF SAUDI LADIES INTERNATIONAL 현장 사인·EP.687 방송 스코어보드 '-4'·EP.688 하단 오렌지색 라인·EP.690 실내 타석 배경 소형 사인 · 설명란↔확인 프레임 차이 EP.682 '블루 상의·골드 스커트'→검정 패딩 조끼·골드(베이지) 톱·검정 레깅스·EP.683 '흰 캡'→레드 바이저·EP.686 '흰 캡'→네이비 니트 비니·EP.690 '흰 캡'→모자 없음(포니테일) · Instagram 워터마크 없음 · 출처 instagram/@caitlyn.hgolfs·@golf.butsimple·@scordbyhannah·@theswingregistry·@rikako__54·@golfnetwork·@dream55golf·@letgolf·@natsuki.kuribayashi·@miyu_go.lf",
-          "badge": "유지",
-          "tone": "blue"
-        },
-        {
           "title": "내보험사용법 40/40편 제작·검수 완료 · 공개 21/40편 유지 (EP.40 v2 이슈 #142 2차 PASS · 12/26 12:28)",
           "meta": "공개 21/40편(7일차 EP.19~21 · 이슈 #122 종료 · 채널 42개) · 업로드 대기 19편(EP.22~40) + 긴급 #134 · 8·9일차 EP.22~27 6편은 장재혁 님(@jangjaehyeog4) PC 확인 대기",
           "badge": "완료",
@@ -388,7 +388,7 @@
         {
           "label": "윈터에 보낼 메모 복사",
           "type": "copy",
-          "value": "윈터, 01/01 14:00 회차 골프카트 EP.722 1편 공개 확인했습니다.\n· EP.722 https://youtube.com/shorts/RSbyjAXvz4w (14:06:09 · 0:08 · 실측 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 1/1(9:16 · loop=true)·채널 페이지 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610, +193) 확인, upload_data.md에 57차 배치 4회차로 기록하고 대시보드 v1.2.84(01/01 공개 1편·골프카트 누적 755편·57차 28/30편 진행·재생 검증 278/278)로 반영했습니다.\n하단 태그 92개(492/500자)·카테고리 Sports는 확인됐고, 길이는 공개 표기 0:08·실측 8.421초로 10~13초 기준 미달입니다. 다만 이번 편은 설명란 마지막 해시태그가 '#골프카'로 1자 잘려 있습니다(고정 세트 '#골프카트'의 '트' 누락, 데스크톱·모바일 페이지 모두 동일). 확인 프레임 기준 도입부에 영문 핸들 오버레이 'GOLF @gyul__sim', 중반에 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게'가 보였고, 인비디오 GolfCart 로고는 확인 프레임에 없었습니다. 설명란 '베이지 스커트'는 확인 프레임에서 아이보리(화이트)빛 스커트로 보였습니다. 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 공개 페이지로 확인할 수 없어 미확인으로 남겼습니다.\n보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)는 비공개 보존 유지 확인했습니다. 오전 잔류 초안 pdFE6c7gkP4는 '업로더가 삭제한 동영상'으로 확인됐고, 오늘 09:00·11:30 회차에서는 공개된 영상이 없었습니다. 57차 28/30편 진행이고 잔여 2편(EP.723~724)입니다. 다음 16:30 회차에서 이어서 진행 부탁드립니다."
+          "value": "윈터, 01/01 16:30 회차 골프카트 EP.723~732 10편 공개 확인했습니다.\n· EP.723 https://youtube.com/shorts/BqVLOPYL_FM (16:36:46 · 0:08 · 실측 8.421초) · EP.724 https://youtube.com/shorts/SAbvmVwBB44 (16:40:17 · 0:10 · 10.101초) · EP.725 https://youtube.com/shorts/qNauP5L5ito (16:43:53 · 0:08 · 8.421초) · EP.726 https://youtube.com/shorts/Gf7bxX-dqfk (16:47:29 · 0:08 · 8.421초) · EP.727 https://youtube.com/shorts/JPC_IoFzDB0 (16:51:11 · 0:08 · 8.421초) · EP.728 https://youtube.com/shorts/97CtykZMgIY (16:54:42 · 0:08 · 8.421초) · EP.729 https://youtube.com/shorts/vSj3BWBYETg (16:58:13 · 0:08 · 8.421초) · EP.730 https://youtube.com/shorts/55hUvYEQveg (17:01:41 · 0:08 · 8.421초) · EP.731 https://youtube.com/shorts/Af7YWMuFa_M (17:05:29 · 0:10 · 10.321초) · EP.732 https://youtube.com/shorts/wsEmiMbaS50 (17:09:21 · 0:08 · 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(9:16 · loop=true)·채널 페이지 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) 확인, upload_data.md에 57차 배치 5회차·58차 배치 1회차로 기록하고 대시보드 v1.2.85(01/01 공개 11편·골프카트 누적 765편·57차 30/30편 완결·58차 8/30편 진행·재생 검증 288/288)로 반영했습니다.\n설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)는 10편 모두 온전하게 들어갔습니다(EP.722 '#골프카' 잘림 재발 없음). 하단 태그 92개(492/500자)·카테고리 Sports 확인됐고, 길이는 EP.724(10.101초)·EP.731(10.321초) 2편이 10~13초 기준 충족, 나머지 8편은 8.421초로 미달입니다. 확인 프레임 기준 10편 모두 도입부 영문 핸들 오버레이와 중반 노란 제목 자막이 보였고 인비디오 GolfCart 로고는 없었습니다. 다만 설명란과 화면이 다른 편이 있습니다 — EP.727 '실내 타석'은 지붕 있는 야간 실외 타석(필드 조명 보임)으로, EP.728 '블랙 스커트'는 블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)로, EP.730 '핑크 상의'는 흰빛 파스텔에 하늘도 흐렸고, EP.732는 제목 '화이트 스커트'와 달리 확인 프레임상 베이지(크림)빛 스커트(설명란은 베이지로 일치)였습니다. 다음 편부터 설명란·제목과 실제 화면을 맞춰 주세요. 스튜디오 전용 설정(저작권·자동 챕터·AI 표기·유료 프로모션·시청자층)은 공개 페이지로 확인할 수 없어 미확인으로 남겼습니다.\n보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)는 비공개 보존 유지 확인했고, EP.722 오전 잔류 초안 pdFE6c7gkP4는 '업로더가 삭제한 동영상'으로 다시 확인됐습니다. 이번 10편으로 57차 30/30편 완결(EP.695~724)이고 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754)입니다. 다음 19:00 회차에서 58차 이어서 EP.733~742(10편) 부탁드립니다."
         }
       ]
     },
@@ -458,33 +458,39 @@
       "icon": "🎬",
       "name": "골프카트",
       "role": "YouTube 쇼츠 채널",
-      "status": "57차 EP.695~722 28/30편 진행 · 누적 755편 · 56차 30/30편 완결 · 55차 30/30편 완결 · 54차 28/30편 마감",
+      "status": "57차 EP.695~724 30/30편 완결 · 58차 EP.725~732 8/30편 진행 · 누적 765편 · 56차 30/30편 완결 · 55차 30/30편 완결 · 54차 28/30편 마감",
       "status_tone": "green",
       "tag": "여자 프로·아마추어 스윙과 골프 레슨·레전드 장면을 9:16 쇼츠로 만드는 메인 채널입니다. EP.155부터 9:16 풀스크린 원포인트 스윙 포맷(10~13초)으로 운영합니다.",
       "stats": [
         {
           "label": "채널 누적",
-          "value": "755편"
+          "value": "765편"
         },
         {
           "label": "01/01 공개",
-          "value": "1편"
+          "value": "11편"
         },
         {
-          "label": "57차",
-          "value": "28/30편"
+          "label": "58차",
+          "value": "8/30편"
         },
         {
           "label": "재생 검증",
-          "value": "278/278"
+          "value": "288/288"
         }
       ],
       "items": [
         {
-          "title": "EP.722 1편 공개 (57차 4회차 · 01/01 14:00 회차 · 57차 28/30편 진행)",
-          "meta": "14:06:09 · 9:16 세로 · 공개 표기 0:08·lengthSeconds 8·실측 8.421초 → 10~13초 기준 미달 · 재생 OK 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 채널 동영상 755개·구독자 65명·조회수 221,610회(221,417→221,610) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 보존 초안 5건 EP.723·EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인 · 출처 instagram/@gyul__sim",
+          "title": "EP.723~732 10편 공개 (57차 5회차·58차 1회차 · 01/01 16:30 회차 · 57차 30/30편 완결 · 58차 8/30편 진행)",
+          "meta": "16:36:46~17:09:21 · 9:16 세로 · lengthSeconds EP.723·725~730·732 8, EP.724·731 10 · 실측 8.421~10.321초 → 10~13초 기준 충족 2편(EP.724 10.101초·EP.731 10.321초) / 미달 8편 · 재생 OK 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 채널 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) · 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 보존 초안 5건 EP.723·EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · EP.722 오전 잔류 초안(pdFE6c7gkP4) 삭제 재확인 · 출처 instagram/@yeilm.swing.note·@ruri_pro·@harunaaaaaa_tommy·@yourpaceofplay·@girlswhogolf.co·@gucci0310m·@elinasinz·@agustinramli·@esther_hen·@adachen28",
           "badge": "공개",
           "tone": "green"
+        },
+        {
+          "title": "EP.722 1편 공개 유지 (57차 4회차 · 01/01 14:00 회차 · 57차 28/30편 진행)",
+          "meta": "14:06:09 · 9:16 세로 · 공개 표기 0:08·lengthSeconds 8·실측 8.421초 → 10~13초 기준 미달 · 재생 OK 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 채널 동영상 755개·구독자 65명·조회수 221,610회(221,417→221,610) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 보존 초안 5건 EP.723·EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인 · 출처 instagram/@gyul__sim",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "EP.712~721 10편 공개 유지 (57차 3회차 · 12/31 21:30 회차 · 57차 27/30편 진행)",
@@ -503,19 +509,13 @@
           "meta": "16:46:00~17:33:41 · 9:16 세로 · 충족 1편(EP.694 10.021초) / 미달 9편 — EP.693 9.361초 · EP.692·695 8.801초 · EP.696 8.501초 · EP.697·698·699 8.421초 · EP.700 8.361초 · EP.701 8.181초(공개 표기 EP.697·698·699·700·701만 0:08, EP.692·693·695·696 0:09, EP.694 0:10) · 재생 OK 10/10(9:16 · loop=true) · 채널 동영상 734개·구독자 65명·조회수 221,417회(15:31 값과 동일) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.692 @moekosuda63·693 @golfcoach_mat·694 @szegolfs·695 @s2500_golf·696 @je0ng1one·697 @story_monsterg·698 @__bany_·699 @_subni_s2·700 @golf_gahyun·701 @yejoon0722) · 인비디오 GolfCart 로고 없음 · 원본 측 화면 EP.696 실외 연습장 현장 배너 '虎山高爾夫練習場 HuShan Golf Driving Range'·골프백 'MUSING'·뒤편 사람들·EP.694 도심 아파트 숲 배경·EP.701 야간 조명 · 설명란↔확인 프레임 차이 EP.694 '검정 원피스'→검정 반소매 상의·검정 스커트로 보임·EP.695 '화이트 캡'→짙은 남색 'F' 캡(제목 '맑은 페어웨이'↔흐린 하늘)·EP.697 '화이트 캡'→짙은 남색(검정) 캡·EP.701 '화이트 상의·그린 스커트'→흰 소매·네이비 조끼 상의, 짙은 회색(네이비) 긴 바지(그린 스커트 미확인) · Instagram 워터마크 없음 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 출처 instagram/@moekosuda63·@golfcoach_mat·@szegolfs·@s2500_golf·@je0ng1one·@story_monsterg·@__bany_·@_subni_s2·@golf_gahyun·@yejoon0722",
           "badge": "유지",
           "tone": "blue"
-        },
-        {
-          "title": "EP.682~691 10편 공개 유지 (56차 배치 3회차 · 12/31 14:00 회차 · 56차 27/30편 진행)",
-          "meta": "14:19:47~15:19:23 · 9:16 세로 · 충족 1편(EP.691 10.021초) / 미달 9편 — EP.682·689 9.501초 · EP.686·687·688·690 8.801초 · EP.685 8.641초 · EP.683·684 8.421초(공개 표기 EP.683·684만 0:08, EP.685·686·687·688·690 0:09, EP.682·689·691 0:10) · 재생 OK 10/10(9:16 · loop=true) · 채널 동영상 724개·구독자 65명·조회수 221,417회(221,120회에서 갱신) · 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 오늘 09:00·11:30 회차 공개 0편 중단 뒤 14:00 회차 재시도로 10편 전체 공개 · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.682 @caitlyn.hgolfs·683 @golf.butsimple·684 @scordbyhannah·685 @theswingregistry·686 @rikako__54·687 @golfnetwork·688 @dream55golf·689 @letgolf·690 @natsuki.kuribayashi·691 @miyu_go.lf) · 인비디오 GolfCart 로고 없음 · 원본 문구·그래픽 EP.682 'Walk up, hit shot, surprised with said shot'·EP.683 'Feet shoulder-width / Slight knee flex / Arms hanging free, not reaching'·EP.684 'Golf is my therapy / also me playing golf:'·EP.685 PIF SAUDI LADIES INTERNATIONAL 현장 사인·EP.687 방송 스코어보드 '-4'·EP.688 하단 오렌지색 라인·EP.690 실내 타석 배경 소형 사인 · 설명란↔확인 프레임 차이 EP.682 '블루 상의·골드 스커트'→검정 패딩 조끼·골드(베이지) 톱·검정 레깅스·EP.683 '흰 캡'→레드 바이저·EP.686 '흰 캡'→네이비 니트 비니·EP.690 '흰 캡'→모자 없음(포니테일) · Instagram 워터마크 없음 · 보존 초안 EP.662초안·EP.605·EP.630·옛 EP.645 비공개 유지 · 출처 instagram/@caitlyn.hgolfs·@golf.butsimple·@scordbyhannah·@theswingregistry·@rikako__54·@golfnetwork·@dream55golf·@letgolf·@natsuki.kuribayashi·@miyu_go.lf",
-          "badge": "유지",
-          "tone": "blue"
         }
       ],
       "actions": [
         {
           "label": "최근 공개 영상 열기",
           "type": "link",
-          "value": "https://youtube.com/shorts/RSbyjAXvz4w"
+          "value": "https://youtube.com/shorts/wsEmiMbaS50"
         },
         {
           "label": "업로드 규칙 복사",
@@ -662,7 +662,7 @@
       "role": "에디터 · 검수",
       "badge": "에디터",
       "image": "assets/img/char-instinct.webp",
-      "status": "검수 완료 · 업로드 예외 0건 · 재생 검증 278/278 · 57차 28/30편 진행",
+      "status": "검수 완료 · 업로드 예외 0건 · 재생 검증 288/288 · 57차 30/30편 완결 · 58차 8/30편 진행",
       "status_tone": "green",
       "tag": "완성본을 업로드하기 전에 사실관계, 표현 강도, 채널 규칙, 저작권·2차 변형 기준까지 최종 1회 확인하는 에디터입니다.",
       "stats": [
@@ -685,10 +685,16 @@
       ],
       "items": [
         {
-          "title": "골프카트 EP.722 재생 확인 · 57차 28/30편 진행",
-          "meta": "01/01 · playabilityStatus OK 1/1 · 실제 재생 1/1(9:16 · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · loop=true · 예외 0편 · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 채널 동영상 755개 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인",
+          "title": "골프카트 EP.723~732 재생 확인 · 57차 30/30편 완결 · 58차 8/30편 진행",
+          "meta": "01/01 · playabilityStatus OK 10/10 · 실제 재생 10/10(9:16 · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421~10.321초(EP.724 10.101초·EP.731 10.321초 → 10~13초 기준 충족 2편 / 미달 8편) · loop=true · 예외 0편 · 설명란 해시태그 5개 세트 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 채널 동영상 765개 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · EP.722 오전 잔류 초안(pdFE6c7gkP4) 삭제 재확인",
           "badge": "완료",
           "tone": "green"
+        },
+        {
+          "title": "골프카트 EP.722 재생 확인 · 57차 28/30편 진행",
+          "meta": "01/01 · playabilityStatus OK 1/1 · 실제 재생 1/1(9:16 · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421초(공개 표기 0:08·lengthSeconds 8 → 10~13초 기준 미달) · loop=true · 예외 0편 · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 채널 동영상 755개 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인",
+          "badge": "유지",
+          "tone": "blue"
         },
         {
           "title": "골프카트 EP.712~721 재생 확인 · 57차 27/30편 진행",
@@ -709,14 +715,8 @@
           "tone": "blue"
         },
         {
-          "title": "골프카트 EP.682~691 재생 확인 · 56차 27/30편 진행",
-          "meta": "12/31 · playabilityStatus OK 10/10 · 실제 재생 10/10(9:16) · 실측 8.421~10.021초(EP.691 10.021초(기준 충족)·EP.682·689 9.501초·EP.686·687·688·690 8.801초·EP.685 8.641초·EP.683·684 8.421초 · 공개 표기 EP.683·684만 0:08 · 충족 1편(EP.691) / 미달 9편) · loop=true · 예외 0편 · 해시태그 5개 세트 확인 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 확인 프레임: 10편 노란 제목 자막 + 10편 도입부 영문 핸들 오버레이(EP.682 @caitlyn.hgolfs·683 @golf.butsimple·684 @scordbyhannah·685 @theswingregistry·686 @rikako__54·687 @golfnetwork·688 @dream55golf·689 @letgolf·690 @natsuki.kuribayashi·691 @miyu_go.lf) · 인비디오 GolfCart 로고 없음 · 원본 문구·그래픽 EP.682 'Walk up, hit shot, surprised with said shot'·EP.683 'Feet shoulder-width / Slight knee flex / Arms hanging free, not reaching'·EP.684 'Golf is my therapy / also me playing golf:'·EP.685 PIF SAUDI LADIES INTERNATIONAL 현장 사인·EP.687 방송 스코어보드 '-4'·EP.688 하단 오렌지색 라인·EP.690 실내 타석 배경 소형 사인 · 설명란↔확인 프레임 차이 EP.682 '블루 상의·골드 스커트'→검정 패딩 조끼·골드(베이지) 톱·검정 레깅스·EP.683 '흰 캡'→레드 바이저·EP.686 '흰 캡'→네이비 니트 비니·EP.690 '흰 캡'→모자 없음(포니테일) · Instagram 워터마크 없음 · 채널 동영상 724개 · 보존 초안 EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존",
-          "badge": "유지",
-          "tone": "blue"
-        },
-        {
-          "title": "다음: 오늘 16:30 회차(루틴) 예정 · 57차 28/30편 진행",
-          "meta": "57차 28/30편 진행(EP.695~722 공개, 잔여 2편 EP.723~724) · 56차 30/30편 완결(EP.665~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 보존 · 오전 잔류 EP.722 초안(pdFE6c7gkP4) 삭제 확인 · 01/01 09:00·11:30 회차 공개 0편 → 14:00 회차 EP.722 1편 공개(14:06:09) · 다음 오늘 16:30 회차(루틴)에서 57차 잔여 2편(EP.723~724) + 58차 이어서 예정 · 공개분부터 재생 확인 · 오늘 누적 공개 1편",
+          "title": "다음: 오늘 19:00 회차(루틴) 예정 · 58차 8/30편 진행",
+          "meta": "58차 8/30편 진행(EP.725~732 공개, 잔여 22편 EP.733~754) · 57차 30/30편 완결(EP.695~724) · 56차 30/30편 완결(EP.665~694) · 55차 30/30편 완결(EP.635~664) · 54차 28/30편 마감(EP.605·EP.630 제외) · 보존 초안 5건(EP.723·EP.662초안·EP.605·EP.630·옛 EP.645) 비공개 보존 · EP.722 오전 잔류 초안(pdFE6c7gkP4) 삭제 재확인 · 01/01 16:30 회차 EP.723~732 10편 공개(16:36:46~17:09:21) · 다음 오늘 19:00 회차(루틴)에서 58차 이어서 EP.733~742(10편) 예정 · 공개분부터 재생 확인 · 오늘 누적 공개 11편",
           "badge": "진행 중",
           "tone": "gold"
         },
@@ -798,8 +798,24 @@
   ],
   "queue": [
     {
-      "id": "ep722",
+      "id": "ep723-732",
       "priority": 1,
+      "title": "EP.723~732 10편 공개 완료 (57차 30/30편 완결 · 58차 8/30편 진행 · 01/01 16:30 회차)",
+      "kind": "쇼츠 · 원포인트 스윙",
+      "channel": "골프카트",
+      "stage": "공개 완료",
+      "stage_key": "published",
+      "progress": 100,
+      "due": "2027-01-01T16:36:46+09:00",
+      "due_label": "01/01 16:36:46~17:09:21 공개 · 채널 동영상 765개",
+      "note": "57차 배치 5회차·58차 배치 1회차(EP.723~732 10편 → EP.723~724 2편으로 57차 30/30편 완결, EP.725~732 8편으로 58차 8/30편 진행, EP.725~754) · 01/01 16:30 공개 회차 → 실제 16:36:46~17:09:21 공개 · 9:16 세로 여자 프로 원포인트 스윙 · 56차 30/30편 완결(EP.665~694) 유지 · 55차 30/30편 완결 유지 · 길이: 실측 8.421~10.321초 — EP.724 10.101초·EP.731 10.321초 → 10~13초 기준 충족 2편 / 미달 8편(EP.723·725·726·727·728·729·730·732 8.421초) · oEmbed 200·채널 귀속(UC0irykh4-AC9fSDAMyrcWAQ)·제목 일치·playabilityStatus OK·isUnlisted/isPrivate/isLiveContent false·249개국·isFamilySafe true · 채널 Shorts 최상단 노출(EP.732→731→…→723→722→721→…) · 보고 외 추가 공개 영상 없음 · 실제 재생 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 재생 불가 0편 · 중복 ID 0건(430개 ID 대조) · 채널 누적 765편(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) · 업로드 설정: 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 10/10 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리(공개 microformat Sports) · 자동 챕터·AI 표기·유료 프로모션·저작권·시청자층 등 스튜디오 설정은 공개 페이지로 확인 불가(미확인) · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED) · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 재확인 · 오늘 누적 공개 11편 · 다음 오늘 19:00 회차(루틴) 예정",
+      "owner": "윈터",
+      "action_label": "공개 링크 문구 복사",
+      "action_text": "윈터, 01/01 16:30 회차 EP.723~732 10편 공개 확인했습니다.\n· EP.723 https://youtube.com/shorts/BqVLOPYL_FM (16:36:46 · 0:08 · 8.421초) · EP.724 https://youtube.com/shorts/SAbvmVwBB44 (16:40:17 · 0:10 · 10.101초) · EP.725 https://youtube.com/shorts/qNauP5L5ito (16:43:53 · 0:08 · 8.421초) · EP.726 https://youtube.com/shorts/Gf7bxX-dqfk (16:47:29 · 0:08 · 8.421초) · EP.727 https://youtube.com/shorts/JPC_IoFzDB0 (16:51:11 · 0:08 · 8.421초) · EP.728 https://youtube.com/shorts/97CtykZMgIY (16:54:42 · 0:08 · 8.421초) · EP.729 https://youtube.com/shorts/vSj3BWBYETg (16:58:13 · 0:08 · 8.421초) · EP.730 https://youtube.com/shorts/55hUvYEQveg (17:01:41 · 0:08 · 8.421초) · EP.731 https://youtube.com/shorts/Af7YWMuFa_M (17:05:29 · 0:10 · 10.321초) · EP.732 https://youtube.com/shorts/wsEmiMbaS50 (17:09:21 · 0:08 · 8.421초)\noEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(9:16)·채널 페이지 동영상 765개(755+10)·구독자 65명·조회수 221,610회 확인. EP.723~724 2편으로 57차 30/30편 완결, EP.725~732 8편으로 58차 8/30편 진행(잔여 22편 EP.733~754)입니다. 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)는 10편 모두 온전합니다('#골프카' 잘림 재발 없음). 길이는 EP.724(10.101초)·EP.731(10.321초) 2편이 기준 충족, 나머지 8편은 8.421초로 미달이었습니다. 확인 프레임 기준 10편 모두 도입부 영문 핸들 오버레이와 중반 노란 제목 자막이 보였고 인비디오 GolfCart 로고는 없었습니다. 설명란↔화면 차이: EP.727 '실내 타석'→야간 실외 타석 · EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 짙은 네이비) · EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘 · EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트. 보존 초안 EP.723·EP.662초안·EP.605·EP.630·옛 EP.645는 비공개 보존 확인, EP.722 오전 잔류 초안 pdFE6c7gkP4는 '업로더가 삭제한 동영상' 재확인. upload_data.md에 기록하고 대시보드 v1.2.85로 반영했습니다.\n다음 19:00 회차에서 58차 이어서 EP.733~742(10편) 부탁드립니다."
+    },
+    {
+      "id": "ep722",
+      "priority": 2,
       "title": "EP.722 1편 공개 완료 (57차 28/30편 진행 · 01/01 14:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -815,7 +831,7 @@
     },
     {
       "id": "ep712-721",
-      "priority": 2,
+      "priority": 3,
       "title": "EP.712~721 10편 공개 완료 (57차 27/30편 진행 · 12/31 21:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -831,7 +847,7 @@
     },
     {
       "id": "ep702-711",
-      "priority": 3,
+      "priority": 4,
       "title": "EP.702~711 10편 공개 완료 (57차 17/30편 진행 · 12/31 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -847,7 +863,7 @@
     },
     {
       "id": "ep692-701",
-      "priority": 4,
+      "priority": 5,
       "title": "EP.692~701 10편 공개 완료 (56차 30/30편 완결 · 57차 7/30편 진행 · 12/31 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -863,7 +879,7 @@
     },
     {
       "id": "ep682-691",
-      "priority": 5,
+      "priority": 6,
       "title": "EP.682~691 10편 공개 완료 (56차 배치 3회차 · 56차 27/30편 진행 · 12/31 14:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -879,7 +895,7 @@
     },
     {
       "id": "ep672-681",
-      "priority": 6,
+      "priority": 7,
       "title": "EP.672~681 10편 공개 완료 (56차 배치 2회차 · 56차 17/30편 진행 · 12/30 21:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -895,7 +911,7 @@
     },
     {
       "id": "ep663-671",
-      "priority": 7,
+      "priority": 8,
       "title": "EP.663~671 9편 공개 완료 (55차 5회차 마무리 + 56차 1회차 · 55차 30/30편 완결 · 56차 7/30편 진행 · 12/30 20:18~21:10 추가 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -911,7 +927,7 @@
     },
     {
       "id": "ep654-662",
-      "priority": 8,
+      "priority": 9,
       "title": "EP.654~662 9편 공개 완료 (55차 배치 4회차 · 55차 28/30편 진행 · 12/30 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -927,7 +943,7 @@
     },
     {
       "id": "ep644-653",
-      "priority": 9,
+      "priority": 10,
       "title": "EP.644~653 10편 공개 완료 (55차 배치 3회차 · 55차 19/30편 진행 · 12/30 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -943,7 +959,7 @@
     },
     {
       "id": "ep641-643",
-      "priority": 10,
+      "priority": 11,
       "title": "EP.641~643 3편 공개 완료 (55차 배치 2회차 · 55차 9/30편 진행 · 12/30 09:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -959,7 +975,7 @@
     },
     {
       "id": "ep631-640",
-      "priority": 11,
+      "priority": 12,
       "title": "EP.631~640 10편 공개 완료 (54차 배치 4회차 잔여 + 55차 배치 1회차 · 54차 28/30편 마감 · 55차 6/30편 · 12/29 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -975,7 +991,7 @@
     },
     {
       "id": "ep628-629",
-      "priority": 12,
+      "priority": 13,
       "title": "EP.628~629 2편 공개 완료 (54차 배치 4회차 · 54차 24/30편 진행 · 12/29 09:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -991,7 +1007,7 @@
     },
     {
       "id": "ep626-627",
-      "priority": 13,
+      "priority": 14,
       "title": "EP.626~627 2편 공개 완료 (54차 배치 3회차 · 54차 22/30편 진행 · 12/28 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1007,7 +1023,7 @@
     },
     {
       "id": "ep616-625",
-      "priority": 14,
+      "priority": 15,
       "title": "EP.616~625 10편 공개 완료 (54차 배치 2회차 · 54차 20/30편 진행 · 12/28 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1023,7 +1039,7 @@
     },
     {
       "id": "ep606-615",
-      "priority": 15,
+      "priority": 16,
       "title": "EP.606~615 10편 공개 완료 (54차 배치 1회차 · 54차 10/30편 진행 · 12/27 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1039,7 +1055,7 @@
     },
     {
       "id": "ep604",
-      "priority": 16,
+      "priority": 17,
       "title": "EP.604 1편 공개 완료 (53차 배치 7회차 · 53차 30/30편 완결 · 12/26 14:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1055,7 +1071,7 @@
     },
     {
       "id": "ep594-603",
-      "priority": 17,
+      "priority": 18,
       "title": "EP.594~603 10편 공개 완료 (53차 배치 6회차 · 12/25 21:30 회차 · 53차 29/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1071,7 +1087,7 @@
     },
     {
       "id": "ep584-593",
-      "priority": 18,
+      "priority": 19,
       "title": "EP.584~593 10편 공개 완료 (53차 배치 5회차 · 회당 10편 상향 첫 회차 · 12/25 19:00 회차 · 53차 19/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1087,7 +1103,7 @@
     },
     {
       "id": "ep579-583",
-      "priority": 19,
+      "priority": 20,
       "title": "EP.579~583 5편 공개 완료 (53차 배치 4회차 · 12/25 16:30 회차 · 53차 9/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1103,7 +1119,7 @@
     },
     {
       "id": "ep578",
-      "priority": 20,
+      "priority": 21,
       "title": "EP.578 1편 공개 완료 (53차 배치 3회차 · 12/25 14:00 회차 · 53차 4/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1119,7 +1135,7 @@
     },
     {
       "id": "ep577",
-      "priority": 21,
+      "priority": 22,
       "title": "EP.577 1편 공개 완료 (53차 배치 2회차 · 12/25 09:07 회차 · 53차 3/30편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1135,7 +1151,7 @@
     },
     {
       "id": "ep575-576",
-      "priority": 22,
+      "priority": 23,
       "title": "EP.575~576 2편 공개 완료 (53차 배치 1회차 · 12/24 14:17·14:27 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1151,7 +1167,7 @@
     },
     {
       "id": "ep574",
-      "priority": 23,
+      "priority": 24,
       "title": "EP.574 1편 공개 완료 (52차 배치 7회차 · 52차 30/30편 완결 · 12/24 10:26 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1166,24 +1182,24 @@
       "action_text": "윈터, 12/24 10:26 회차 EP.574 1편 공개 확인했습니다(52차 30/30편 완결·채널 누적 609편 → 611편 시점). 하단 태그(keywords) 92개·492자는 공개 페이지 재조회로 확인했습니다. 유료 프로모션 '아니요'는 스튜디오 전용이라 미확인입니다."
     },
     {
-      "id": "ep723-731-progress",
-      "priority": 24,
-      "title": "골프카트 57차 EP.723~724 + 58차 EP.725~731 진행 대기 (01/01 16:30 회차 예정 · 57차 28/30편 진행)",
+      "id": "ep733-742-progress",
+      "priority": 25,
+      "title": "골프카트 58차 EP.733~742 10편 진행 대기 (01/01 19:00 회차 예정 · 58차 8/30편 진행 · 잔여 22편 EP.733~754)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
       "stage": "회차 대기",
       "stage_key": "working",
       "progress": 0,
-      "due": "2027-01-01T16:30:00+09:00",
-      "due_label": "01/01 16:30 회차 예정(루틴) · 57차 잔여 2편 EP.723~724 + 58차 이어서",
-      "note": "50차 28/28편(EP.487~514) 완료 · 51차 30/30편 완결(EP.515~544) · 52차 30/30편 완결(EP.545~574) · 53차 30/30편 완결(EP.575~604) · 54차 28/30편 마감(EP.606~634 중 EP.605·EP.630 제외) · 55차 30/30편 완결(EP.635~664) · 56차 30/30편 완결(EP.665~694: 배치 1회차 EP.665~671 7편 · 2회차 EP.672~681 10편 · 3회차 EP.682~691 10편 · 4회차 EP.692~694 3편) · 57차 28/30편 진행(EP.695~722 공개: 1회차 EP.695~701 7편 · 2회차 EP.702~711 10편 · 3회차 EP.712~721 10편 · 4회차 EP.722 1편, 잔여 2편 EP.723~724) · 01/01 공개 1편(14:00 회차 EP.722 1편 + 내보험 0) · 12/31 공개 40편 이력 유지 · 09:00·11:30 회차 공개 0편 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 확인 · 다음 회차(오늘 16:30 루틴)에서 57차 잔여 2편(EP.723~724)과 58차를 이어서 진행 → 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS), 공개 21/40편 유지 · 업로드 대기 19편(EP.22~40) + 긴급 #134",
+      "due": "2027-01-01T19:00:00+09:00",
+      "due_label": "01/01 19:00 회차 예정(루틴) · 58차 EP.733~742(10편) 이어서",
+      "note": "50차 28/28편(EP.487~514) 완료 · 51차 30/30편 완결(EP.515~544) · 52차 30/30편 완결(EP.545~574) · 53차 30/30편 완결(EP.575~604) · 54차 28/30편 마감(EP.606~634 중 EP.605·EP.630 제외) · 55차 30/30편 완결(EP.635~664) · 56차 30/30편 완결(EP.665~694) · 57차 30/30편 완결(EP.695~724: 1회차 EP.695~701 7편 · 2회차 EP.702~711 10편 · 3회차 EP.712~721 10편 · 4회차 EP.722 1편 · 5회차 EP.723~724 2편) · 58차 8/30편 진행(EP.725~732 공개: 1회차 EP.725~732 8편, 잔여 22편 EP.733~754) · 01/01 공개 11편(14:00 회차 EP.722 1편 + 16:30 회차 EP.723~732 10편 + 내보험 0) · 12/31 공개 40편 이력 유지 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 확인 · 다음 회차(오늘 19:00 루틴)에서 58차 이어서 EP.733~742(10편) 진행 → 공개되는 대로 URL을 받아 같은 방식으로 검증·기록 · 내보험사용법 40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS), 공개 21/40편 유지 · 업로드 대기 19편(EP.22~40) + 긴급 #134",
       "owner": "윈터",
       "action_label": "진행 안내 문구 복사",
-      "action_text": "윈터, 01/01 14:00 회차 EP.722 1편 확인했습니다(57차 28/30편 진행 · 채널 누적 755편 · 01/01 공개 1편 · 재생 검증 278/278). 길이는 공개 표기 0:08·실측 8.421초로 10~13초 기준 미달이었고, 설명란 마지막 해시태그가 '#골프카'로 1자 잘려 있으니 다음 편부터 '#골프카트'로 온전히 들어가게 확인 부탁드립니다. 확인 프레임 기준 도입부 영문 핸들 오버레이 'GOLF @gyul__sim'·중반 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게'가 보였고, 인비디오 GolfCart 로고는 확인 프레임에 없었습니다. 보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인했고, 오전 잔류 pdFE6c7gkP4는 삭제된 상태였습니다. 다음 16:30 회차에서 57차 잔여 2편(EP.723~724)과 58차 이어 올리시면 회차마다 검증·기록하고 대시보드에 반영하겠습니다. 내보험사용법은 공개 21/40편 유지(대기 19편 + 긴급 #134)로 보고 있습니다."
+      "action_text": "윈터, 01/01 16:30 회차 EP.723~732 10편 확인했습니다(57차 30/30편 완결 · 58차 8/30편 진행 · 채널 누적 765편 · 01/01 공개 11편 · 재생 검증 288/288). 설명란 해시태그 5개 세트는 10편 모두 온전했습니다('#골프카' 잘림 재발 없음). 길이는 EP.724(10.101초)·EP.731(10.321초) 2편이 기준 충족, 나머지 8편은 8.421초로 미달이었습니다. 설명란과 화면이 다른 편이 있으니 다음 편부터 맞춰 주세요 — EP.727 '실내 타석'→야간 실외 타석 · EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 짙은 네이비) · EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘 · EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트. 보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존 확인했고, EP.722 오전 잔류 pdFE6c7gkP4는 삭제된 상태였습니다. 다음 19:00 회차에서 58차 이어서 EP.733~742(10편) 올리시면 회차마다 검증·기록하고 대시보드에 반영하겠습니다. 내보험사용법은 공개 21/40편 유지(대기 19편 + 긴급 #134)로 보고 있습니다."
     },
     {
       "id": "ep569-573",
-      "priority": 25,
+      "priority": 26,
       "title": "EP.569~573 5편 공개 완료 (52차 배치 6회차 · 12/23 19:00 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1199,7 +1215,7 @@
     },
     {
       "id": "ep564-568",
-      "priority": 26,
+      "priority": 27,
       "title": "EP.564~568 5편 공개 완료 (52차 배치 5회차 · 12/23 16:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1215,7 +1231,7 @@
     },
     {
       "id": "ep563",
-      "priority": 27,
+      "priority": 28,
       "title": "EP.563 1편 공개 완료 (52차 배치 4회차 · 12/23 09:00 회차 · EP.564 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1231,7 +1247,7 @@
     },
     {
       "id": "ep559-562",
-      "priority": 28,
+      "priority": 29,
       "title": "EP.559~562 4편 공개 완료 (52차 배치 3회차 · 12/22 21:30 분산 회차 · EP.563 초안)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1247,7 +1263,7 @@
     },
     {
       "id": "ep554-558",
-      "priority": 29,
+      "priority": 30,
       "title": "EP.554~558 5편 공개 완료 (52차 배치 2회차 · 12/22 19:00 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1263,7 +1279,7 @@
     },
     {
       "id": "ep549-553",
-      "priority": 30,
+      "priority": 31,
       "title": "EP.549~553 5편 공개 완료 (52차 배치 1회차 · 12/22 16:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1279,7 +1295,7 @@
     },
     {
       "id": "ep544-548",
-      "priority": 31,
+      "priority": 32,
       "title": "EP.544~548 5편 공개 완료 (51차 배치 9회차 → 51차 30/30편 완결 + 52차 시작 · 12/21 21:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1295,7 +1311,7 @@
     },
     {
       "id": "ep538",
-      "priority": 32,
+      "priority": 33,
       "title": "EP.538 1편 공개 완료 (51차 배치 7회차 · 12/21 14:00 분산 회차 · EP.539부터 전송 지연으로 조기 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1311,7 +1327,7 @@
     },
     {
       "id": "insurance-day7",
-      "priority": 33,
+      "priority": 34,
       "title": "내보험사용법 경제용어 7일차 3편 공개 완료 (이슈 #122 · 누적 21/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1327,7 +1343,7 @@
     },
     {
       "id": "ep533-537",
-      "priority": 34,
+      "priority": 35,
       "title": "EP.533~537 5편 전편 공개 완료 (51차 배치 6회차 · 12/20 21:30 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1343,7 +1359,7 @@
     },
     {
       "id": "ep522",
-      "priority": 35,
+      "priority": 36,
       "title": "EP.522 1편 전편 공개 완료 (51차 배치 3회차 · 12/20 오전 회차 · EP.523부터 전송 지연으로 조기 중단)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1359,7 +1375,7 @@
     },
     {
       "id": "ep517-521",
-      "priority": 36,
+      "priority": 37,
       "title": "EP.517~521 5편 전편 공개 완료 (51차 배치 2회차 · 오늘 21:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1375,7 +1391,7 @@
     },
     {
       "id": "insurance-day6",
-      "priority": 37,
+      "priority": 38,
       "title": "내보험사용법 경제용어 6일차 3편 공개 완료 (이슈 #119 · 누적 18/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1391,7 +1407,7 @@
     },
     {
       "id": "ep512-516",
-      "priority": 38,
+      "priority": 39,
       "title": "EP.512~516 5편 전편 공개 완료 (50차 6회차 EP.512~514로 50차 완결 + 51차 시작 EP.515~516)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1407,7 +1423,7 @@
     },
     {
       "id": "ep507-511",
-      "priority": 39,
+      "priority": 40,
       "title": "EP.507~511 5편 전편 공개 완료 (50차 5회차 · 16:30 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1423,7 +1439,7 @@
     },
     {
       "id": "ep502-506",
-      "priority": 40,
+      "priority": 41,
       "title": "EP.502~506 5편 전편 공개 완료 (50차 4회차 · 14:00 분산 회차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1439,7 +1455,7 @@
     },
     {
       "id": "ep497-501",
-      "priority": 41,
+      "priority": 42,
       "title": "EP.497~501 5편 전편 공개 완료 (50차 3회차 · 오늘 마감)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1455,7 +1471,7 @@
     },
     {
       "id": "insurance-day5",
-      "priority": 42,
+      "priority": 43,
       "title": "내보험사용법 경제용어 5일차 3편 공개 완료 (이슈 #116 · 누적 15/40편)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1471,7 +1487,7 @@
     },
     {
       "id": "ep492-496",
-      "priority": 43,
+      "priority": 44,
       "title": "EP.492~496 5편 전편 공개 완료 (50차 2회차 · 해시태그 5개·태그 492/500자 적용)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1487,7 +1503,7 @@
     },
     {
       "id": "ep487-491",
-      "priority": 44,
+      "priority": 45,
       "title": "EP.487~491 5편 전편 공개 완료 (50차 1회차 · 한도 해제 후 첫 5편)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1503,7 +1519,7 @@
     },
     {
       "id": "insurance-day4",
-      "priority": 45,
+      "priority": 46,
       "title": "내보험사용법 경제용어 4일차 3편 공개 완료 (EP.10~12 · 이슈 #113)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1519,7 +1535,7 @@
     },
     {
       "id": "ep455-484",
-      "priority": 46,
+      "priority": 47,
       "title": "EP.455~484 30편 전편 공개 완료 (48차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1535,7 +1551,7 @@
     },
     {
       "id": "insurance-day3",
-      "priority": 47,
+      "priority": 48,
       "title": "내보험사용법 경제용어 3일차 3편 공개 완료 (이슈 #112)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1551,7 +1567,7 @@
     },
     {
       "id": "ep425-454",
-      "priority": 48,
+      "priority": 49,
       "title": "EP.425~454 30편 전편 공개 완료 (47차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1567,7 +1583,7 @@
     },
     {
       "id": "ep395-424",
-      "priority": 49,
+      "priority": 50,
       "title": "EP.395~424 30편 전편 공개 완료 (46차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1583,7 +1599,7 @@
     },
     {
       "id": "insurance-day2-3",
-      "priority": 50,
+      "priority": 51,
       "title": "내보험사용법 경제용어 2일차 3편 공개 완료 (이슈 #109)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1599,7 +1615,7 @@
     },
     {
       "id": "insurance-day1-3",
-      "priority": 51,
+      "priority": 52,
       "title": "내보험사용법 경제용어 1일차 3편 공개 완료 (이슈 #106)",
       "kind": "쇼츠 · 경제용어",
       "channel": "내보험사용법",
@@ -1615,7 +1631,7 @@
     },
     {
       "id": "golf-45-user5",
-      "priority": 52,
+      "priority": 53,
       "title": "골프카트 대표님 첨부 5편 공개 완료 (45차)",
       "kind": "쇼츠 · 산악 코스 생존법·바람 읽기",
       "channel": "골프카트",
@@ -1631,7 +1647,7 @@
     },
     {
       "id": "ep365-394",
-      "priority": 53,
+      "priority": 54,
       "title": "EP.365~394 30편 전편 공개 완료 (44차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1647,7 +1663,7 @@
     },
     {
       "id": "ep335-364",
-      "priority": 54,
+      "priority": 55,
       "title": "EP.335~364 30편 전편 공개 완료 (43차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1663,7 +1679,7 @@
     },
     {
       "id": "ep305-334",
-      "priority": 55,
+      "priority": 56,
       "title": "EP.305~334 30편 전편 공개 완료 (42차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1679,7 +1695,7 @@
     },
     {
       "id": "ep245-304",
-      "priority": 56,
+      "priority": 57,
       "title": "EP.245~304 60편 전편 공개 완료 (41차)",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1695,7 +1711,7 @@
     },
     {
       "id": "ep215-244",
-      "priority": 57,
+      "priority": 58,
       "title": "EP.215~244 30편 공개 완료",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1711,7 +1727,7 @@
     },
     {
       "id": "ep185-214",
-      "priority": 58,
+      "priority": 59,
       "title": "EP.185~214 30편 공개 완료",
       "kind": "쇼츠 · 원포인트 스윙",
       "channel": "골프카트",
@@ -1728,19 +1744,23 @@
   ],
   "upload_plan": {
     "title": "01/01 업로드 현황",
-    "channel": "골프 1편+내보험 0편 · 누적 골프 755·내보험 공개 21/40(40/40 제작·검수 완료)",
+    "channel": "골프 11편+내보험 0편 · 누적 골프 765·내보험 공개 21/40(40/40 제작·검수 완료)",
     "steps": [
+      {
+        "time": "골프카트 57차 5회차·58차 1회차",
+        "label": "EP.723~732 10편 공개 (16:36:46~17:09:21 · 0:08~0:10 · 실측 8.421~10.321초, 충족 2편(EP.724 10.101초·EP.731 10.321초) / 미달 8편 · 재생 OK 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 온전(EP.722 '#골프카' 잘림 재발 없음) · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 채널 동영상 765개(755+10)·구독자 65명·조회수 221,610회 · 확인 프레임: 10편 도입부 영문 핸들 오버레이 + 중반 노란 제목 자막 · 인비디오 GolfCart 로고 없음 · 설명란↔확인 프레임 차이 EP.727·728·730·732 · 보존 초안 5건 비공개 유지) — EP.723~724 2편으로 57차 30/30편 완결 · EP.725~732 8편으로 58차 8/30편 진행"
+      },
+      {
+        "time": "골프카트 57차 5회차·58차 1회차 경위",
+        "label": "01/01 16:30 공개 회차(실제 16:36:46~17:09:21 공개 · 메인 계정 측 스튜디오 직접 게시): EP.723~724 2편으로 57차(EP.695~724) 30/30편 완결, EP.725~732 8편으로 58차(EP.725~754) 8/30편 진행(잔여 22편 EP.733~754) · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · EP.722 오전 잔류 초안 pdFE6c7gkP4 삭제 상태 재확인 · 오늘 누적 공개 11편(골프 11 + 내보험 0) · 다음 오늘 19:00 회차(루틴) 예정"
+      },
+      {
+        "time": "다음 회차 (오늘 19:00 예정 루틴)",
+        "label": "골프카트 58차 이어서 EP.733~742 10편 예정 (58차 잔여 22편 EP.733~754 · 회당 10편×하루 6회 루틴 · 19:00 회차)"
+      },
       {
         "time": "골프카트 57차 4회차",
         "label": "EP.722 1편 공개 (14:06:09 · 0:08 · 실측 8.421초 → 10~13초 기준 미달 · 재생 OK 1/1(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락 · 하단 태그(keywords) 92개·492/500자 · 카테고리 Sports · 채널 동영상 755개·구독자 65명·조회수 221,610회 · 확인 프레임: 도입부 영문 핸들 오버레이 'GOLF @gyul__sim'·중반 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게'·인비디오 GolfCart 로고 없음·실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3·클럽 목록 · 설명란 '베이지 스커트'↔아이보리(화이트)빛 스커트 · 보존 초안 5건 비공개 유지·오전 잔류 EP.722 초안 삭제 확인) — 57차 28/30편 진행"
-      },
-      {
-        "time": "골프카트 57차 4회차 경위",
-        "label": "01/01 14:00 공개 회차(실제 14:06:09 공개 · 메인 계정 측 스튜디오 직접 게시): 오늘 09:00·11:30 회차는 공개 0편, 오전 잔류 초안 pdFE6c7gkP4는 '업로더가 삭제한 동영상' 확인 · EP.722 1편이 57차(EP.695~724) 28/30편 진행(잔여 2편 EP.723~724) · 56차(EP.665~694) 30/30편 완결 유지 · 55차(EP.635~664) 30/30편 완결 유지 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 유지(oEmbed 403·LOGIN_REQUIRED) · 오늘 누적 공개 1편 · 다음 오늘 16:30 회차(루틴) 예정"
-      },
-      {
-        "time": "다음 회차 (오늘 16:30 예정 루틴)",
-        "label": "골프카트 57차 잔여 2편(EP.723~724) + 58차 이어서 예정 (회당 10편×하루 6회 루틴 · 16:30 회차)"
       },
       {
         "time": "골프카트 57차 3회차",
@@ -1852,10 +1872,10 @@
       },
       {
         "time": "합계",
-        "label": "01/01 공개 1편(골프 1 + 내보험 0) · 12/31 공개 40편 이력 유지 · 골프카트 누적 755편 · 내보험 공개 21/40편·40/40편 제작·검수 완료 · 54차 28/30편 마감(EP.605·EP.630 제외) · 55차 30/30편 완결 · 56차 30/30편 완결 · 57차 28/30편 진행 · 재생 검증 278/278"
+        "label": "01/01 공개 11편(골프 11 + 내보험 0) · 12/31 공개 40편 이력 유지 · 골프카트 누적 765편 · 내보험 공개 21/40편·40/40편 제작·검수 완료 · 54차 28/30편 마감(EP.605·EP.630 제외) · 55차 30/30편 완결 · 56차 30/30편 완결 · 57차 30/30편 완결 · 58차 8/30편 진행 · 재생 검증 288/288"
       }
     ],
-    "note": "골프카트 EP.722 1편 oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 1/1(실측 8.421초 · 9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 10~13초 기준 미달(공개 표기 0:08·lengthSeconds 8·실측 8.421초) · isUnlisted/isPrivate/isLiveContent false · 249개국·isFamilySafe true · 채널 페이지 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610 +193) · 중복 ID 0건(427개 ID 대조) · 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐)·하단 태그(keywords) 92개·492/500자·카테고리 Sports 확인 · 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음 · 스튜디오 전용 설정(저작권·자동 챕터·AI 변경된 콘텐츠 표기·유료 프로모션·시청자층)은 공개 페이지로 확인 불가(미확인) · 57차 배치 4회차(EP.722 1편 → 57차 28/30편 진행, EP.695~724)·56차 30/30편 완결(EP.665~694) 유지·55차 30/30편 완결(EP.635~664) 유지·54차 28/30편 마감(EP.605·EP.630 제외) 유지 · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상' 확인(oEmbed 403·playabilityStatus ERROR·Shorts 탭 미노출) · 오늘 누적 공개 1편 · 다음 회차(오늘 16:30 예정 루틴)에서 57차 잔여 2편(EP.723~724) + 58차 이어서 예정 · 내보험사용법 공개 21/40편 유지·40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명) · 재생 불가·처리 정체 0편 · 재생 검증 278/278(골프 266 + 내보험 12)"
+    "note": "골프카트 EP.723~732 10편 oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·실제 재생 10/10(9:16 · loop=true · 720×1280 샘플 · streamingData 1080×1920) · 실측 8.421~10.321초(EP.724 10.101초·EP.731 10.321초 충족 2편 / 미달 8편) · isUnlisted/isPrivate/isLiveContent false · 249개국·isFamilySafe true · EP.723~732 16:36:46~17:09:21 공개(01/01 16:30 회차) · EP.723~724 2편으로 57차 30/30편 완결(EP.695~724) · EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754) · 채널 페이지 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일) · 중복 ID 0건(430개 ID 대조) · 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 10/10 온전(EP.722 '#골프카' 잘림 재발 없음)·하단 태그(keywords) 92개·492/500자·카테고리 Sports 확인 · 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음 · 스튜디오 전용 설정(저작권·자동 챕터·AI 변경된 콘텐츠 표기·유료 프로모션·시청자층)은 공개 페이지로 확인 불가(미확인) · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(oEmbed 403·LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · EP.722 오전 잔류 초안(pdFE6c7gkP4) '업로더가 삭제한 동영상' 재확인(oEmbed 403·playabilityStatus ERROR·Shorts 탭 미노출) · 01/01 공개 11편(골프 11 + 내보험 0) · 다음 회차 오늘 19:00 예정(루틴): 58차 이어서 EP.733~742(10편) 예정 · 내보험사용법 공개 21/40편 유지·40/40편 제작·검수 완료(12/26 12:28 EP.40 v2 이슈 #142 2차 PASS·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명) · 재생 불가·처리 정체 0편 · 재생 검증 288/288(골프 276 + 내보험 12)"
   },
   "decisions": [],
   "schedule": [
@@ -1984,9 +2004,9 @@
   "shortcuts": [
     {
       "label": "골프카트",
-      "sub": "누적 755편 (01/01 공개 1편 · 50차 28/28편 완료 · 51차 30/30편 완결 · 52차 30/30편 완결 · 53차 30/30편 완결 · 54차 28/30편 마감 · 55차 30/30편 완결 · 56차 30/30편 완결 · 57차 28/30편 진행)",
+      "sub": "누적 765편 (01/01 공개 11편 · 50차 28/28편 완료 · 51차 30/30편 완결 · 52차 30/30편 완결 · 53차 30/30편 완결 · 54차 28/30편 마감 · 55차 30/30편 완결 · 56차 30/30편 완결 · 57차 30/30편 완결 · 58차 8/30편 진행)",
       "icon": "🎬",
-      "href": "https://youtube.com/shorts/RSbyjAXvz4w",
+      "href": "https://youtube.com/shorts/wsEmiMbaS50",
       "external": true
     },
     {
@@ -2027,7 +2047,7 @@
   ],
   "notes": {
     "disclosure": "공개 브랜드·채널·작업 상태만 담았습니다. 전화번호·이메일 원문·주소·계좌는 넣지 않습니다.",
-    "source": "2027-01-01 14:18~14:20 KST 확인(골프카트 EP.722 14:06:09 KST 공개, oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·isUnlisted/isPrivate/isLiveContent false·lengthSeconds 8·실제 재생 1/1(8.421초 · 9:16 · 720×1280 샘플 · streamingData 1080×1920 · loop=true), 지역 249개국·isFamilySafe true, 설명란 해시태그 5개 중 마지막이 '#골프카'로 1자 누락(고정 세트 '#골프카트'의 '트' 빠짐)·하단 태그(keywords) 92개·492/500자, 카테고리 microformat Sports, 확인 프레임: 도입부(t=0.05) 영문 핸들 오버레이 'GOLF @gyul__sim' · 중반(t=4.6) 노란 제목 자막 '화이트 상의, 실내 스크린에서 톱이 길게' · 인비디오 GolfCart 로고 없음 · 실내 스크린 스탯 그래픽 68.2·-4.1·1.8·3.7·115.5·126.3과 클럽 목록(원본) · 설명란↔확인 프레임 차이 '베이지 스커트'→아이보리(화이트)빛 스커트로 보임 · Instagram 워터마크 없음, 설명란 193자·출처 instagram/@gyul__sim(https://www.instagram.com/reel/DgrrZXky1xx/), 골프카트 채널 동영상 755개(754+1)·구독자 65명·조회수 221,610회(221,417→221,610 +193 · 평문 HTTP about 200·브라우저 about 다이얼로그 일치, 가입일 2026. 11. 30.), 57차 배치 4회차(EP.722 1편) → 57차 28/30편 진행(EP.695~724)·56차 30/30편 완결(EP.665~694) 유지·55차 30/30편 완결(EP.635~664) 유지·54차 28/30편 마감(EP.605·EP.630 제외) 유지·01/01 공개 1편(골프 1 + 내보험 0)·12/31 공개 40편 이력 유지 · 01/01 14:00 공개 회차(실제 14:06:09 공개 · 메인 계정 측 스튜디오 직접 게시 · 오늘 09:00·11:30 회차 공개 0편) · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · 오전 잔류 EP.722 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR·Shorts 탭 미노출) 확인 · 다음 회차 오늘 16:30 예정(루틴) 57차 잔여 2편 EP.723~724 + 58차 이어서 · 내보험사용법 12/26 12:28 EP.40 v2(이슈 #142) 2차 PASS → 40/40편 제작·검수 완료(공개 21/40편 유지·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명·조회수 11,077회, 12/20 22:51 확인) · 12/30 최종 공개 41편은 이력 유지·재생 검증 278/278 · 12/29 v1.2.69에서 배경·6인 착장을 북촌 윈터 테라코타 아틀리에 & 에메랄드·크림 이어엔드 살롱으로 교체(여성 5인 치마·원피스: 설윤 에메랄드 그린 벨벳 테일러드 재킷·크림 새틴 미디 머메이드 스커트·블랙 스틸레토 힐, 카리나 샴페인 골드 홀터넥 슬림 니트·다크 브라운 레더 롱 슬릿 스커트·골드 스트랩 힐, 윈터 레몬 크림 케이블 크롭 가디건·체크 플리츠 미니 스커트·화이트 삭스·브라운 로퍼, 안유진 네이비 트위드 재킷·아이보리 주름 미디 스커트·얇은 골드 안경·블랙 펌프스, 미연 로즈 베이지 앙고라 니트 미니 플레어 원피스·진주 리본 헤어핀·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 더블 브레스티드 캐시미어 수트·크림 실크 셔츠(노타이)·브라운 더비 슈즈), v1.2.70·v1.2.71은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.72에서 배경·6인 착장을 반포 한강뷰 글래스 파빌리온 & 실버·버건디 이어엔드 라운지로 교체(여성 5인 치마·원피스: 설윤 아이보리 크롭 트위드 재킷·실버 새틴 미디 스커트·실버 스트랩 힐, 카리나 딥 버건디 랩 미니 원피스·시어 블랙 타이츠·블랙 앵클부츠, 윈터 더스티 로즈 니트 가디건·화이트 플리츠 미디 스커트·화이트 삭스·베이지 로퍼, 안유진 네이비 더블 테일러드 재킷·체크 A라인 미니 스커트·블랙 롱부츠·얇은 골드 안경, 미연 샴페인 핑크 펄 트위드 크롭 재킷·미니 스커트 셋업·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 그레이 더블브레스트 울 코트·버건디 캐시미어 터틀넥·블랙 슬랙스) · 12/30 v1.2.73은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.74는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.75는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.76은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.77은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.78에서 배경·6인 착장을 서울 스카이라인 카운트다운 루프탑 & 샴페인골드·에메랄드 피날레로 교체(여성 5인 치마·원피스: 설윤 샴페인 골드 새틴 미디 원피스·블랙 숏 볼레로 자켓·골드 스트랩 힐, 카리나 에메랄드 그린 벨벳 랩 미디 원피스·진주 이어링·블랙 슬링백 힐, 윈터 아이보리 트위드 크롭 자켓·블랙 플리츠 미니스커트·블랙 앵클부츠, 안유진 미드나잇 네이비 오프숄더 시스 미디 드레스·실버 클러치·실버 힐·얇은 골드 안경, 미연 로즈골드 시퀸 니트 가디건·딥 크림 튤 미디 스커트·메리제인 힐, 대표님·CEO 차콜 블랙 벨벳 턱시도 자켓·블랙 터틀넥·골드 포켓스퀘어·슬림 블랙 팬츠·블랙 더비 슈즈) · 12/31 v1.2.79은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.80은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.81은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.82는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 01-01 v1.2.83에서 배경·6인 착장을 2027 새해 일출 모던 한옥 테라스 & 모던 한복으로 교체(여성 5인 치마·원피스: 설윤 아이보리 실크 모던 저고리·딥 버건디 롱 허리치마·골드 노리개, 카리나 블랙 레이스 시스루 모던 저고리·샴페인 골드 자수 미디 플리츠 스커트, 윈터 파스텔 핑크 크롭 모던 저고리·아이보리 오간자 플레어 미디 스커트, 안유진 딥 네이비 오프숄더 모던 한복 원피스 드레스·실버 노리개, 미연 라일락 니트 모던 저고리 가디건·크림 플레어 미디 스커트, 대표님·CEO 차콜 네이비 모던 한복 두루마기 코트·아이보리 셔츠·차콜 슬랙스) · 01-01 v1.2.84는 배경·의상·레이아웃 무변경, 운영 수치만 갱신",
-    "next_update": "GitHub 이슈는 페이지에서 3분마다 자동 갱신됩니다. 골프카트 01/01 14:00 회차 EP.722 1편이 공개돼 57차(EP.695~724)가 28/30편 진행이 됐습니다(EP.722 14:06:09 · 채널 동영상 755개·구독자 65명·조회수 221,610회). 실측 길이는 8.421초로 10~13초 기준 미달이고, 설명란 마지막 해시태그가 '#골프카'로 1자 누락됐습니다. 오늘 01/01 누적 공개 1편(14:00 회차 EP.722 1편)이고, 오전 09:00·11:30 회차는 공개 0편이며 오전 잔류 초안 pdFE6c7gkP4는 삭제된 상태입니다. 보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)은 비공개 보존입니다. 다음 오늘 16:30 회차(루틴)에서 57차 잔여 2편(EP.723~724)과 58차를 이어서 예정입니다. 내보험사용법은 40/40편 제작·검수가 완료됐고 공개는 21/40편 유지(업로드 대기 19편 EP.22~40 + 긴급 #134)입니다."
+    "source": "2027-01-01 17:13~17:20 KST 확인(골프카트 EP.723~732 16:36:46~17:09:21 KST 공개, oEmbed 200·채널 귀속·제목 일치·playabilityStatus OK·isUnlisted/isPrivate/isLiveContent false·lengthSeconds 8~10·실제 재생 10/10(8.421~10.321초 · 9:16 · 720×1280 샘플 · streamingData 1080×1920 · loop=true), 지역 249개국·isFamilySafe true, 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트) 10/10 온전(EP.722 '#골프카' 잘림 재발 없음)·하단 태그(keywords) 92개·492/500자, 카테고리 microformat Sports, 확인 프레임: 10편 모두 도입부 영문 핸들 오버레이(EP.723 @yeilm.swing.note·724 @ruri_pro·725 @harunaaaaaa_tommy·726 @yourpaceofplay·727 @girlswhogolf.co·728 @gucci0310m·729 @elinasinz·730 @agustinramli·731 @esther_hen·732 @adachen28) + 중반 노란 제목 자막(EP.723 '야간 연습장, 화이트 캡의 깔끔한 피니시'·724 '슬로모션으로 본 스윙, 한 줄로 이어집니다'·725 '화이트 캡, 맑은 필드에서 깔끔한 피니시'·726 '마음 비우는 스윙, 피니시까지 깔끔히'·727 '실내 타석, 스트라이프 상의 깔끔한 스윙'·728 '벙커 샷, 모래 위에서도 피니시가 깔끔'·729 '틸 상의, 호수 배경에서 깔끔한 피니시'·730 '핑크 상의, 맑은 필드에서 높은 피니시'·731 '톱에서 길게 멈췄다, 임팩트는 단숨에'·732 '후지산 배경, 겨울 필드의 깔끔한 피니시') · 인비디오 GolfCart 로고 없음 · 원본 측 문구·표시 EP.726 'My mind : / \"I golf to clear my mind\"'·EP.732 'Winter golf in Japan 🇯🇵 >>>'·EP.731 'PIF'·'aramco'·'50'·'100' 사인·EP.728 연습장 트럭·배너 · 설명란↔확인 프레임 차이 EP.727 '실내 타석'→지붕 있는 야간 실외 타석(필드 조명 보임)·EP.728 '블랙 스커트'→블랙 롱팬츠(캡도 화이트가 아닌 짙은 네이비)·EP.730 '핑크 상의'→흰빛 파스텔·'맑은'→흐린 하늘·EP.732 제목 '화이트 스커트'→베이지(크림)빛 스커트(설명란은 베이지로 일치) · Instagram 워터마크 없음, 설명란 198~207자(EP.723 201·724 198·725 204·726 205·727 203·728 202·729 201·730 201·731 200·732 207)·출처 instagram/@yeilm.swing.note·@ruri_pro·@harunaaaaaa_tommy·@yourpaceofplay·@girlswhogolf.co·@gucci0310m·@elinasinz·@agustinramli·@esther_hen·@adachen28, 골프카트 채널 동영상 765개(755+10)·구독자 65명·조회수 221,610회(14:18 값과 동일 · 평문 HTTP about 200·브라우저 about 다이얼로그 일치, 가입일 2026. 11. 30.), 57차 배치 5회차·58차 배치 1회차(EP.723~732 10편) → EP.723~724 2편으로 57차 30/30편 완결(EP.695~724)·EP.725~732 8편으로 58차 8/30편 진행(EP.725~754, 잔여 22편 EP.733~754)·56차 30/30편 완결(EP.665~694) 유지·55차 30/30편 완결(EP.635~664) 유지·54차 28/30편 마감(EP.605·EP.630 제외) 유지·01/01 공개 11편(골프 11 + 내보험 0)·12/31 공개 40편 이력 유지 · 01/01 16:30 공개 회차(실제 16:36:46~17:09:21 공개 · 메인 계정 측 스튜디오 직접 게시) · 보존 초안 5건 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE) 비공개 보존(LOGIN_REQUIRED '비공개 동영상'·Shorts 탭 미노출) · EP.722 오전 잔류 초안(pdFE6c7gkP4)은 '업로더가 삭제한 동영상'(ERROR·Shorts 탭 미노출) 재확인 · 다음 회차 오늘 19:00 예정(루틴) 58차 이어서 EP.733~742(10편) · 내보험사용법 12/26 12:28 EP.40 v2(이슈 #142) 2차 PASS → 40/40편 제작·검수 완료(공개 21/40편 유지·업로드 대기 19편 EP.22~40 + 긴급 #134·채널 동영상 42개·구독자 7명·조회수 11,077회, 12/20 22:51 확인) · 12/30 최종 공개 41편은 이력 유지·재생 검증 288/288 · 12/29 v1.2.69에서 배경·6인 착장을 북촌 윈터 테라코타 아틀리에 & 에메랄드·크림 이어엔드 살롱으로 교체(여성 5인 치마·원피스: 설윤 에메랄드 그린 벨벳 테일러드 재킷·크림 새틴 미디 머메이드 스커트·블랙 스틸레토 힐, 카리나 샴페인 골드 홀터넥 슬림 니트·다크 브라운 레더 롱 슬릿 스커트·골드 스트랩 힐, 윈터 레몬 크림 케이블 크롭 가디건·체크 플리츠 미니 스커트·화이트 삭스·브라운 로퍼, 안유진 네이비 트위드 재킷·아이보리 주름 미디 스커트·얇은 골드 안경·블랙 펌프스, 미연 로즈 베이지 앙고라 니트 미니 플레어 원피스·진주 리본 헤어핀·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 더블 브레스티드 캐시미어 수트·크림 실크 셔츠(노타이)·브라운 더비 슈즈), v1.2.70·v1.2.71은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.72에서 배경·6인 착장을 반포 한강뷰 글래스 파빌리온 & 실버·버건디 이어엔드 라운지로 교체(여성 5인 치마·원피스: 설윤 아이보리 크롭 트위드 재킷·실버 새틴 미디 스커트·실버 스트랩 힐, 카리나 딥 버건디 랩 미니 원피스·시어 블랙 타이츠·블랙 앵클부츠, 윈터 더스티 로즈 니트 가디건·화이트 플리츠 미디 스커트·화이트 삭스·베이지 로퍼, 안유진 네이비 더블 테일러드 재킷·체크 A라인 미니 스커트·블랙 롱부츠·얇은 골드 안경, 미연 샴페인 핑크 펄 트위드 크롭 재킷·미니 스커트 셋업·아이보리 스웨이드 앵클부츠, 대표님·CEO 차콜 그레이 더블브레스트 울 코트·버건디 캐시미어 터틀넥·블랙 슬랙스) · 12/30 v1.2.73은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.74는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.75는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.76은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/30 v1.2.77은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.78에서 배경·6인 착장을 서울 스카이라인 카운트다운 루프탑 & 샴페인골드·에메랄드 피날레로 교체(여성 5인 치마·원피스: 설윤 샴페인 골드 새틴 미디 원피스·블랙 숏 볼레로 자켓·골드 스트랩 힐, 카리나 에메랄드 그린 벨벳 랩 미디 원피스·진주 이어링·블랙 슬링백 힐, 윈터 아이보리 트위드 크롭 자켓·블랙 플리츠 미니스커트·블랙 앵클부츠, 안유진 미드나잇 네이비 오프숄더 시스 미디 드레스·실버 클러치·실버 힐·얇은 골드 안경, 미연 로즈골드 시퀸 니트 가디건·딥 크림 튤 미디 스커트·메리제인 힐, 대표님·CEO 차콜 블랙 벨벳 턱시도 자켓·블랙 터틀넥·골드 포켓스퀘어·슬림 블랙 팬츠·블랙 더비 슈즈) · 12/31 v1.2.79은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.80은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.81은 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 12/31 v1.2.82는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 01-01 v1.2.83에서 배경·6인 착장을 2027 새해 일출 모던 한옥 테라스 & 모던 한복으로 교체(여성 5인 치마·원피스: 설윤 아이보리 실크 모던 저고리·딥 버건디 롱 허리치마·골드 노리개, 카리나 블랙 레이스 시스루 모던 저고리·샴페인 골드 자수 미디 플리츠 스커트, 윈터 파스텔 핑크 크롭 모던 저고리·아이보리 오간자 플레어 미디 스커트, 안유진 딥 네이비 오프숄더 모던 한복 원피스 드레스·실버 노리개, 미연 라일락 니트 모던 저고리 가디건·크림 플레어 미디 스커트, 대표님·CEO 차콜 네이비 모던 한복 두루마기 코트·아이보리 셔츠·차콜 슬랙스) · 01-01 v1.2.84는 배경·의상·레이아웃 무변경, 운영 수치만 갱신 · 01-01 v1.2.85는 배경·의상·레이아웃 무변경, 운영 수치만 갱신",
+    "next_update": "GitHub 이슈는 페이지에서 3분마다 자동 갱신됩니다. 골프카트 01/01 16:30 회차 EP.723~732 10편이 공개돼 EP.723~724 2편으로 57차(EP.695~724)가 30/30편 완결, EP.725~732 8편으로 58차(EP.725~754)가 8/30편 진행이 됐습니다(16:36:46~17:09:21 · 채널 동영상 765개·구독자 65명·조회수 221,610회). 실측 길이는 8.421~10.321초로 EP.724(10.101초)·EP.731(10.321초) 2편이 10~13초 기준 충족, 나머지 8편은 미달입니다. 설명란 해시태그 5개 세트(#골프 #골프자세 #골프스윙 #여자골프 #골프카트)는 10편 모두 온전해 EP.722의 '#골프카' 잘림이 재발하지 않았고, 설명란↔화면 차이는 EP.727(실내 타석→야간 실외 타석)·EP.728(블랙 스커트→블랙 롱팬츠)·EP.730(핑크 상의→흰빛 파스텔)·EP.732(제목 화이트 스커트→베이지 스커트)입니다. 오늘 01/01 누적 공개 11편(14:00 EP.722 1편 + 16:30 EP.723~732 10편)입니다. 보존 초안 EP.723(h_4JuOvjWMs)·EP.662초안(3HVKCqmlmIw)·EP.605(j0_fHgtis38)·EP.630(nEXrfN3x2Ao)·옛 EP.645(HFbqNEe4uGE)은 비공개 보존이며, EP.722 오전 잔류 pdFE6c7gkP4는 삭제된 상태입니다. 다음 오늘 19:00 회차(루틴)에서 58차 이어서 EP.733~742(10편) 예정입니다. 내보험사용법은 40/40편 제작·검수가 완료됐고 공개는 21/40편 유지(업로드 대기 19편 EP.22~40 + 긴급 #134)입니다."
   }
 }
